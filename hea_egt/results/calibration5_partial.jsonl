@@ -1,0 +1,336 @@
+{"name": "Al1 Co1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 22.614718675613403}
+{"name": "Al1 Co1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 4.117348670959473}
+{"name": "Al1 Co0.426 Cr0.383 Cu0.106 Fe0.106 Ni0.106", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 21.844557285308838}
+{"name": "Al1 Co0.426 Cr0.383 Cu0.106 Fe0.106 Ni0.106", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": false, "seconds": 12.147905111312866}
+{"name": "Al1 Co0.667 Cr0.667 Fe0.667 Ni0.667 Ti0.667", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 40.24312901496887}
+{"name": "Al1 Co0.667 Cr0.667 Fe0.667 Ni0.667 Ti0.667", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 9.143439054489136}
+{"name": "Mo0.333 Nb0.333 Ti0.333 V1 Zr0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.455322265625}
+{"name": "Mo0.333 Nb0.333 Ti0.333 V1 Zr0.333", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.201690435409546}
+{"name": "Al1 Hf1 Ta1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 2.7160708904266357}
+{"name": "Al1 Hf1 Ta1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.3999254703521729}
+{"name": "Al1 Cr1 Mo1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7629413604736328}
+{"name": "Al1 Cr1 Mo1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7059977054595947}
+{"name": "Al0.278 Co0.556 Cr0.556 Cu0.556 Fe0.556 Ni0.556 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2+HCP", "pred": "HCP", "match": false, "certified": true, "seconds": 41.416919469833374}
+{"name": "Al0.278 Co0.556 Cr0.556 Cu0.556 Fe0.556 Ni0.556 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+HCP+LIQ", "pred": "FCC+HCP+LIQ", "match": false, "certified": true, "seconds": 6.265554666519165}
+{"name": "Mo1 Nb1 Ta1 V1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7993888854980469}
+{"name": "Mo1 Nb1 Ta1 V1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.771857738494873}
+{"name": "Al0.75 Mo1 Nb1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7783324718475342}
+{"name": "Al0.75 Mo1 Nb1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7884829044342041}
+{"name": "Mo1 Nb0.769 Ti0.769 V0.231 Zr0.769", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8016135692596436}
+{"name": "Mo1 Nb0.769 Ti0.769 V0.231 Zr0.769", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7787234783172607}
+{"name": "Hf1 Mo0.75 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7347307205200195}
+{"name": "Hf1 Mo0.75 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.4085855484008789}
+{"name": "Al1 Co1 Cr1 Cu1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 29.22279977798462}
+{"name": "Al1 Co1 Cr1 Cu1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 5.158186197280884}
+{"name": "Nb1 Ta1 V1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.28458738327026367}
+{"name": "Nb1 Ta1 V1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7897460460662842}
+{"name": "Al1 Nb1 Ta0.5 Ti1 Zr0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9643003940582275}
+{"name": "Al1 Nb1 Ta0.5 Ti1 Zr0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.7439212799072266}
+{"name": "Hf1 Ta1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.6560041904449463}
+{"name": "Hf1 Ta1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7355978488922119}
+{"name": "Al0.25 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.384575366973877}
+{"name": "Al0.25 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8712270259857178}
+{"name": "Mo1 Nb1 Ti1 V0.25 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7456095218658447}
+{"name": "Mo1 Nb1 Ti1 V0.25 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7761399745941162}
+{"name": "Al0.885 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 14.685911178588867}
+{"name": "Al0.885 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.7252743244171143}
+{"name": "Mo1 Nb1 Ta1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.165680170059204}
+{"name": "Mo1 Nb1 Ta1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.34156274795532227}
+{"name": "Al1 Co1 Cr1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 10.261624336242676}
+{"name": "Al1 Co1 Cr1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 5.631665945053101}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 35.08265995979309}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.4", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.5253651142120361}
+{"name": "Al1 Cr0.767 Fe0.767 Ni0.767", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 13.657138109207153}
+{"name": "Al1 Cr0.767 Fe0.767 Ni0.767", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9786252975463867}
+{"name": "Al1 Mo1 Nb1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.4510784149169922}
+{"name": "Al1 Mo1 Nb1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8342928886413574}
+{"name": "Hf1 Mo1 Nb1 Ta1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7555968761444092}
+{"name": "Hf1 Mo1 Nb1 Ta1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7759227752685547}
+{"name": "Mo1 Nb1 Ta1 Ti0.5 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8781137466430664}
+{"name": "Mo1 Nb1 Ta1 Ti0.5 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8022251129150391}
+{"name": "Al1 Co0.833 Cr0.833 Fe0.833 Ni0.833 Ti0.667", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 14.207172155380249}
+{"name": "Al1 Co0.833 Cr0.833 Fe0.833 Ni0.833 Ti0.667", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 6.989789724349976}
+{"name": "Cr1 Mo1 Nb1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7135012149810791}
+{"name": "Cr1 Mo1 Nb1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.676713228225708}
+{"name": "Co1 Cr1 Mo1 Nb1 Ti0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8514955043792725}
+{"name": "Co1 Cr1 Mo1 Nb1 Ti0.4", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9927988052368164}
+{"name": "Hf1 Mo1 Nb1 Ta1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.4681522846221924}
+{"name": "Hf1 Mo1 Nb1 Ta1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.699934720993042}
+{"name": "Al1 Co1 Fe1 Ni1 Ti1 V1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2+LIQ", "pred": "B2+LIQ", "match": false, "certified": false, "seconds": 40.15217900276184}
+{"name": "Al1 Co1 Fe1 Ni1 Ti1 V1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2+LIQ", "pred": "B2+LIQ", "match": false, "certified": false, "seconds": 12.301260948181152}
+{"name": "Al1 Co0.8 Cr0.8 Fe0.8 Mn0.8 Ni0.8", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 7.419022560119629}
+{"name": "Al1 Co0.8 Cr0.8 Fe0.8 Mn0.8 Ni0.8", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.701833724975586}
+{"name": "Mo1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8528726100921631}
+{"name": "Mo1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.1452412605285645}
+{"name": "Al0.4 Hf0.6 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.5412037372589111}
+{"name": "Al0.4 Hf0.6 Nb1 Ta1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9314639568328857}
+{"name": "Al1 Nb1 Ta1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.3954555988311768}
+{"name": "Al1 Nb1 Ta1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.6211495399475098}
+{"name": "Nb1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7228779792785645}
+{"name": "Nb1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8172135353088379}
+{"name": "Al1 Co0.556 Cr0.556 Fe0.556 Ni0.556 Ti0.111", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 10.49623727798462}
+{"name": "Al1 Co0.556 Cr0.556 Fe0.556 Ni0.556 Ti0.111", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 6.1077563762664795}
+{"name": "Al1 Nb1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.660736083984375}
+{"name": "Al1 Nb1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.6276798248291016}
+{"name": "Mo1 Nb0.588 Ti0.588 V0.588 Zr0.588", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8327624797821045}
+{"name": "Mo1 Nb0.588 Ti0.588 V0.588 Zr0.588", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8105626106262207}
+{"name": "Hf0.25 Nb0.5 Ti1 V0.5 Zr0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8011167049407959}
+{"name": "Hf0.25 Nb0.5 Ti1 V0.5 Zr0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.49227309226989746}
+{"name": "Al1 Co1 Cr1 Fe1 Ni1 Ti0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 13.036423683166504}
+{"name": "Al1 Co1 Cr1 Fe1 Ni1 Ti0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 8.107391357421875}
+{"name": "Nb1 Ta1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.0368094444274902}
+{"name": "Nb1 Ta1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7780237197875977}
+{"name": "Mo0.5 Nb0.5 Ti0.5 V1 Zr0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.861039400100708}
+{"name": "Mo0.5 Nb0.5 Ti0.5 V1 Zr0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.744434118270874}
+{"name": "Nb1 Ta1 Ti1 V1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.39774489402771}
+{"name": "Nb1 Ta1 Ti1 V1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.3617997169494629}
+{"name": "Mo0.5 Nb1 Ti1 V0.3 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7322683334350586}
+{"name": "Mo0.5 Nb1 Ti1 V0.3 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.1440949440002441}
+{"name": "Al0.357 Co0.714 Cr0.714 Cu0.714 Fe0.714 Ni0.714 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2+HCP", "pred": "HCP", "match": false, "certified": true, "seconds": 50.413886070251465}
+{"name": "Al0.357 Co0.714 Cr0.714 Cu0.714 Fe0.714 Ni0.714 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 2.1623921394348145}
+{"name": "Mo1 Nb1 Re0.5 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.3658030033111572}
+{"name": "Mo1 Nb1 Re0.5 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.28118419647216797}
+{"name": "Nb1 Ti1 V1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7675747871398926}
+{"name": "Nb1 Ti1 V1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7363321781158447}
+{"name": "Al0.333 Nb0.667 Ta0.533 Ti1 V0.133 Zr0.667", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9794082641601562}
+{"name": "Al0.333 Nb0.667 Ta0.533 Ti1 V0.133 Zr0.667", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.979407787322998}
+{"name": "Al1 Mo0.5 Nb1 Ta0.5 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 2.329651117324829}
+{"name": "Al1 Mo0.5 Nb1 Ta0.5 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8022825717926025}
+{"name": "Mo1 Nb1 Ta1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.5635404586791992}
+{"name": "Mo1 Nb1 Ta1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7244467735290527}
+{"name": "Al0.312 Co0.625 Cr0.625 Cu0.625 Fe0.625 Ni0.625 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2+HCP", "pred": "HCP", "match": false, "certified": true, "seconds": 41.36051344871521}
+{"name": "Al0.312 Co0.625 Cr0.625 Cu0.625 Fe0.625 Ni0.625 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 2.2618331909179688}
+{"name": "Al1 Fe1 Ni1 Ti1 V1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 4.108099699020386}
+{"name": "Al1 Fe1 Ni1 Ti1 V1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2+LIQ", "pred": "B2+LIQ", "match": false, "certified": true, "seconds": 9.749171018600464}
+{"name": "Nb0.5 Ti0.5 V1 Zr0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.2655622959136963}
+{"name": "Nb0.5 Ti0.5 V1 Zr0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7745175361633301}
+{"name": "Al0.417 Co0.833 Cr0.833 Cu0.833 Fe0.833 Ni0.833 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2+HCP", "pred": "HCP", "match": false, "certified": true, "seconds": 48.3884961605072}
+{"name": "Al0.417 Co0.833 Cr0.833 Cu0.833 Fe0.833 Ni0.833 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 1.9082505702972412}
+{"name": "Al0.214 Nb0.714 Ta0.571 Ti1 V0.143 Zr0.929", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 2.395861864089966}
+{"name": "Al0.214 Nb0.714 Ta0.571 Ti1 V0.143 Zr0.929", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.7517147064208984}
+{"name": "Mo1 Nb0.769 Ti0.769 V0.769 Zr0.769", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7327499389648438}
+{"name": "Mo1 Nb0.769 Ti0.769 V0.769 Zr0.769", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7652440071105957}
+{"name": "Al1 Co1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 14.098640441894531}
+{"name": "Al1 Co1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.3915338516235352}
+{"name": "Al0.35 Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 7.7236034870147705}
+{"name": "Al0.35 Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.092069387435913}
+{"name": "Mo1 Nb1 Ta1 Ti1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.2265193462371826}
+{"name": "Mo1 Nb1 Ta1 Ti1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8216965198516846}
+{"name": "Mo1 Nb1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.905426025390625}
+{"name": "Mo1 Nb1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.508091926574707}
+{"name": "Mo1 Nb1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.0655560493469238}
+{"name": "Mo1 Nb1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.3144350051879883}
+{"name": "Mo1 Nb1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.5096240043640137}
+{"name": "Mo1 Nb1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8449528217315674}
+{"name": "Cr1 Nb1 Ti1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.4860653877258301}
+{"name": "Cr1 Nb1 Ti1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.6818790435791016}
+{"name": "Nb1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.5932588577270508}
+{"name": "Nb1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.0387187004089355}
+{"name": "Al1 Nb1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8265588283538818}
+{"name": "Al1 Nb1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.7404489517211914}
+{"name": "Al0.25 Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.7904472351074219}
+{"name": "Al0.25 Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.7723042964935303}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.6", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 39.73892784118652}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.6", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.9026744365692139}
+{"name": "Al1 Mo1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.8456473350524902}
+{"name": "Al1 Mo1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.6768629550933838}
+{"name": "Al1 Hf1 Nb1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 2.6570112705230713}
+{"name": "Al1 Hf1 Nb1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.6679279804229736}
+{"name": "Mo1 Nb1 Ta1 Ti1 V1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.2842981815338135}
+{"name": "Mo1 Nb1 Ta1 Ti1 V1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8484251499176025}
+{"name": "Mo0.7 Nb1 Ti1 V0.3 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.8484253883361816}
+{"name": "Mo0.7 Nb1 Ti1 V0.3 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.6940853595733643}
+{"name": "Al0.25 Mo1 Nb1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7452354431152344}
+{"name": "Al0.25 Mo1 Nb1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7397010326385498}
+{"name": "Nb1 Ta1 Ti1 W1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.1825685501098633}
+{"name": "Nb1 Ta1 Ti1 W1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7314090728759766}
+{"name": "Al0.5 Nb1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.762007474899292}
+{"name": "Al0.5 Nb1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.34307003021240234}
+{"name": "Al0.25 Co0.5 Cr0.5 Cu0.5 Fe0.5 Ni0.5 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2+HCP", "pred": "HCP", "match": false, "certified": true, "seconds": 40.44819664955139}
+{"name": "Al0.25 Co0.5 Cr0.5 Cu0.5 Fe0.5 Ni0.5 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "FCC+HCP+LIQ", "pred": "FCC+HCP+LIQ", "match": false, "certified": true, "seconds": 7.174801826477051}
+{"name": "Al1 Co0.333 Cr0.333 Fe0.333 Ni0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 6.381408929824829}
+{"name": "Al1 Co0.333 Cr0.333 Fe0.333 Ni0.333", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 8.24105453491211}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.75", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 36.633323669433594}
+{"name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.75", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 1.617844820022583}
+{"name": "Mo1 Nb1 Ti1 V1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.6614420413970947}
+{"name": "Mo1 Nb1 Ti1 V1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7820146083831787}
+{"name": "Al1 Co0.333 Cr0.333 Cu0.333 Fe0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 39.45697212219238}
+{"name": "Al1 Co0.333 Cr0.333 Cu0.333 Fe0.333", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 7.054121017456055}
+{"name": "Al0.7 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 6.513712406158447}
+{"name": "Al0.7 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC+B2", "pred": "BCC", "match": true, "certified": true, "seconds": 2.255397319793701}
+{"name": "Mo1 Nb1 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.5193941593170166}
+{"name": "Mo1 Nb1 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7524282932281494}
+{"name": "Al0.25 Nb1 Ta1 Ti1 V1", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.7211854457855225}
+{"name": "Al0.25 Nb1 Ta1 Ti1 V1", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.4620347023010254}
+{"name": "Cr1 Fe1 Ni1 Ti0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.9412379264831543}
+{"name": "Cr1 Fe1 Ni1 Ti0.4", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "LIQ", "pred": "LIQ", "match": false, "certified": true, "seconds": 0.8096680641174316}
+{"name": "Mo1 Nb0.5 Ti0.5 V0.5 Zr0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 1.3411095142364502}
+{"name": "Mo1 Nb0.5 Ti0.5 V0.5 Zr0.5", "variant": "M3b@0@-2000@7.4", "observed": "BCC", "constitution": "BCC", "pred": "BCC", "match": true, "certified": true, "seconds": 0.834763765335083}
+{"name": "Cr1 Cu1 Fe1 Mo1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 32.74430251121521}
+{"name": "Cr1 Cu1 Fe1 Mo1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.8790271282196045}
+{"name": "Al0.167 Co1 Cr1 Fe1 Ni1 Ti0.083", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.675549268722534}
+{"name": "Al0.167 Co1 Cr1 Fe1 Ni1 Ti0.083", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.205909490585327}
+{"name": "Co1 Cr0.429 Fe0.571 Mo0.286 Ni0.571", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.899482250213623}
+{"name": "Co1 Cr0.429 Fe0.571 Mo0.286 Ni0.571", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.6532464027404785}
+{"name": "Al0.133 Co1 Cr0.667 Fe0.667 Ni1 Ti0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 3.012314796447754}
+{"name": "Al0.133 Co1 Cr0.667 Fe0.667 Ni1 Ti0.333", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.2779409885406494}
+{"name": "Al0.3 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 19.67983388900757}
+{"name": "Al0.3 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 8.50631308555603}
+{"name": "Co1 Cr1 Fe1 Ni1 Ti0.2", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.4055187702178955}
+{"name": "Co1 Cr1 Fe1 Ni1 Ti0.2", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.7307653427124023}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.812638282775879}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.4984147548675537}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.9665732383728027}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 6.064692974090576}
+{"name": "Co0.333 Cr0.667 Fe0.667 Ni1 Ti0.2", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.46687388420105}
+{"name": "Co0.333 Cr0.667 Fe0.667 Ni1 Ti0.2", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.6191415786743164}
+{"name": "Cu1 Mn1 Ni1 Zn0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.846435308456421}
+{"name": "Cu1 Mn1 Ni1 Zn0.333", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.4514198303222656}
+{"name": "Al0.5 Co1 Cr1 Fe1 Ni1 Ti0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.6715781688690186}
+{"name": "Al0.5 Co1 Cr1 Fe1 Ni1 Ti0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 7.188009262084961}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 15.60434079170227}
+{"name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 8.194753646850586}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 Ti0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 6.842443466186523}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 Ti0.4", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 9.09787893295288}
+{"name": "Cu1 Mn1 Ni1 Zn0.25", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7236707210540771}
+{"name": "Cu1 Mn1 Ni1 Zn0.25", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.42995285987854004}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 24.512128353118896}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 8.50707459449768}
+{"name": "Co0.25 Cr0.25 Fe1 Mn1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.8994982242584229}
+{"name": "Co0.25 Cr0.25 Fe1 Mn1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.6680195331573486}
+{"name": "Co1 Cr0.556 Fe0.667 Ni0.667", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.815385103225708}
+{"name": "Co1 Cr0.556 Fe0.667 Ni0.667", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7670743465423584}
+{"name": "Co1 Cr1 Fe1 Ni1 Pd1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.9701509475708008}
+{"name": "Co1 Cr1 Fe1 Ni1 Pd1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.9003958702087402}
+{"name": "Al0.053 Cu1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.9156551361083984}
+{"name": "Al0.053 Cu1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6249313354492188}
+{"name": "Co1 Cr1 Fe1 Mn1 Mo0.042 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6800270080566406}
+{"name": "Co1 Cr1 Fe1 Mn1 Mo0.042 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6487753391265869}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.4862239360809326}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 5.001055955886841}
+{"name": "Co0.5 Cr0.5 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6370906829833984}
+{"name": "Co0.5 Cr0.5 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6186914443969727}
+{"name": "Co0.25 Cr1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7025859355926514}
+{"name": "Co0.25 Cr1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.9184529781341553}
+{"name": "Al0.1 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.3001840114593506}
+{"name": "Al0.1 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.5882542133331299}
+{"name": "Al0.38 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.2507975101470947}
+{"name": "Al0.38 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 2.6243841648101807}
+{"name": "Al0.3 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.0060155391693115}
+{"name": "Al0.3 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.4993140697479248}
+{"name": "Co1 Cr0.667 Fe0.667 Ni1 Ti0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.7414190769195557}
+{"name": "Co1 Cr0.667 Fe0.667 Ni1 Ti0.333", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.4938206672668457}
+{"name": "Al0.25 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.199981927871704}
+{"name": "Al0.25 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.5651748180389404}
+{"name": "Co1 Cr1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6760780811309814}
+{"name": "Co1 Cr1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.5324411392211914}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 V0.2", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 4.069246768951416}
+{"name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 V0.2", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2+LIQ", "pred": "FCC+B2+LIQ", "match": false, "certified": true, "seconds": 10.707657814025879}
+{"name": "Al0.15 Cr0.5 Cu0.25 Fe0.5 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.099757194519043}
+{"name": "Al0.15 Cr0.5 Cu0.25 Fe0.5 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6110239028930664}
+{"name": "Co1 Cr0.588 Fe0.176 Mo0.176 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7979891300201416}
+{"name": "Co1 Cr0.588 Fe0.176 Mo0.176 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.1147325038909912}
+{"name": "Al0.1 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.6748125553131104}
+{"name": "Al0.1 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.944871187210083}
+{"name": "Co1 Cr1 Fe1 Mo0.2 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7730343341827393}
+{"name": "Co1 Cr1 Fe1 Mo0.2 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 1.6655464172363281}
+{"name": "Al1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 17.38433837890625}
+{"name": "Al1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 5.845124959945679}
+{"name": "Al0.2 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 2.092568874359131}
+{"name": "Al0.2 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.5965278148651123}
+{"name": "Al0.2 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.97235107421875}
+{"name": "Al0.2 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.5984373092651367}
+{"name": "Co1 Cr1 Cu1 Fe1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 1.0240333080291748}
+{"name": "Co1 Cr1 Cu1 Fe1", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": false, "certified": true, "seconds": 4.540698051452637}
+{"name": "Co1 Cr1 Fe1 Mn1 Ni1 V0.25", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC", "constitution": "FCC", "pred": "FCC", "match": true, "certified": true, "seconds": 0.7832026481628418}
+{"name": "Co1 Cr1 Fe1 Mn1 Ni1 V0.25", "variant": "M3b@0@-2000@7.4", "observed": "FCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 1.7117774486541748}
+{"name": "Al0.75 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.666198492050171}
+{"name": "Al0.75 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 4.593213796615601}
+{"name": "Al1 Co0.769 Cr0.769 Cu0.769 Fe0.769", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 44.26316785812378}
+{"name": "Al1 Co0.769 Cr0.769 Cu0.769 Fe0.769", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 5.832334756851196}
+{"name": "Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 3.0074925422668457}
+{"name": "Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+LIQ", "pred": "FCC+LIQ", "match": false, "certified": true, "seconds": 1.7748878002166748}
+{"name": "Al0.304 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.747041940689087}
+{"name": "Al0.304 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 1.1832425594329834}
+{"name": "Co1 Cr1 Fe1 Mn1 Ni1 Ta0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.7000153064727783}
+{"name": "Co1 Cr1 Fe1 Mn1 Ni1 Ta0.4", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2+LIQ", "pred": "FCC+B2+LIQ", "match": false, "certified": true, "seconds": 12.673664808273315}
+{"name": "Al0.451 Co0.451 Cr0.451 Fe0.451 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.5578601360321045}
+{"name": "Al0.451 Co0.451 Cr0.451 Fe0.451 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.7667138576507568}
+{"name": "Al0.364 Cr0.455 Fe0.455 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.2155117988586426}
+{"name": "Al0.364 Cr0.455 Fe0.455 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.606135368347168}
+{"name": "Al1 Co1 Cu1 Fe1 Ni0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 24.633843183517456}
+{"name": "Al1 Co1 Cu1 Fe1 Ni0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 4.06041955947876}
+{"name": "Al1 Co0.4 Cr0.4 Cu0.4 Fe0.4", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 48.407026290893555}
+{"name": "Al1 Co0.4 Cr0.4 Cu0.4 Fe0.4", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "BCC+B2", "pred": "BCC", "match": false, "certified": true, "seconds": 8.151357173919678}
+{"name": "Al0.515 Cr0.515 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.1534297466278076}
+{"name": "Al0.515 Cr0.515 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.687755584716797}
+{"name": "Al0.3 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.5139539241790771}
+{"name": "Al0.3 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.8711445331573486}
+{"name": "Al0.75 Co1 Cr1 Cu0.25 Fe1 Ni1 Ti0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 24.476820707321167}
+{"name": "Al0.75 Co1 Cr1 Cu0.25 Fe1 Ni1 Ti0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 5.8988258838653564}
+{"name": "Al0.5 Co1 Fe1 Ni1 Ti0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 3.7499141693115234}
+{"name": "Al0.5 Co1 Fe1 Ni1 Ti0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 5.540024280548096}
+{"name": "Al0.5 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.354626417160034}
+{"name": "Al0.5 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.622910499572754}
+{"name": "Al0.2 Cr0.667 Fe1 Mn0.667 Ni0.333", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.662724494934082}
+{"name": "Al0.2 Cr0.667 Fe1 Mn0.667 Ni0.333", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "BCC", "pred": "BCC", "match": false, "certified": true, "seconds": 0.5958964824676514}
+{"name": "Al0.56 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.091357946395874}
+{"name": "Al0.56 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.9225852489471436}
+{"name": "Al0.515 Cr0.515 Cu0.515 Fe0.515 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.5145540237426758}
+{"name": "Al0.515 Cr0.515 Cu0.515 Fe0.515 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 5.657469034194946}
+{"name": "Al0.476 Co0.476 Cr0.476 Fe0.476 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.801492691040039}
+{"name": "Al0.476 Co0.476 Cr0.476 Fe0.476 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.7771632671356201}
+{"name": "Co1 Cr1 Fe1 Ga1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.363363027572632}
+{"name": "Co1 Cr1 Fe1 Ga1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.7213785648345947}
+{"name": "Al0.511 Co0.511 Cr0.511 Fe0.511 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.8672659397125244}
+{"name": "Al0.511 Co0.511 Cr0.511 Fe0.511 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.105130434036255}
+{"name": "Al0.5 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.2209601402282715}
+{"name": "Al0.5 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.8509981632232666}
+{"name": "Al0.49 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.902665376663208}
+{"name": "Al0.49 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.9526948928833008}
+{"name": "Al0.8 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 28.916151523590088}
+{"name": "Al0.8 Co1 Cr1 Cu1 Fe1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 6.653976917266846}
+{"name": "Al1 Co1 Cu1 Fe1 Ni0.8", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 17.629467248916626}
+{"name": "Al1 Co1 Cu1 Fe1 Ni0.8", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 4.6247265338897705}
+{"name": "Al0.75 Co1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.9574339389801025}
+{"name": "Al0.75 Co1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.6382031440734863}
+{"name": "Al0.7 Co0.3 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.939310073852539}
+{"name": "Al0.7 Co0.3 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.799089670181274}
+{"name": "Al0.5 Co1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.862391710281372}
+{"name": "Al0.5 Co1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.7295382022857666}
+{"name": "Al0.562 Co0.938 Cr0.312 Fe0.312 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.6798477172851562}
+{"name": "Al0.562 Co0.938 Cr0.312 Fe0.312 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.6847546100616455}
+{"name": "Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.49165916442871094}
+{"name": "Cr0.5 Fe1 Mn0.625 Ni0.375", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.6620097160339355}
+{"name": "Al0.7 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.8286161422729492}
+{"name": "Al0.7 Co1 Cr1 Fe1 Mn1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 5.741950988769531}
+{"name": "Al0.267 Co1 Cr0.667 Fe0.667 Ni0.667 Ti0.2", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.285775899887085}
+{"name": "Al0.267 Co1 Cr0.667 Fe0.667 Ni0.667 Ti0.2", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.8740434646606445}
+{"name": "Al0.6 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.665804147720337}
+{"name": "Al0.6 Co1 Cr1 Fe1 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.4164597988128662}
+{"name": "Al0.833 Cr0.833 Cu0.833 Fe0.833 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 40.75132131576538}
+{"name": "Al0.833 Cr0.833 Cu0.833 Fe0.833 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.638331651687622}
+{"name": "Al1 Co1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.0851454734802246}
+{"name": "Al1 Co1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.942968368530273}
+{"name": "Al1 Co0.5 Cr0.5 Cu0.5 Fe0.5", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": false, "seconds": 79.58618950843811}
+{"name": "Al1 Co0.5 Cr0.5 Cu0.5 Fe0.5", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 6.824809551239014}
+{"name": "Al1 Co0.667 Cr0.667 Cu0.667 Fe0.667 Ni0.667", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 17.91820240020752}
+{"name": "Al1 Co0.667 Cr0.667 Cu0.667 Fe0.667 Ni0.667", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.992717266082764}
+{"name": "Al0.714 Cr0.714 Cu0.714 Fe0.714 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 30.696120977401733}
+{"name": "Al0.714 Cr0.714 Cu0.714 Fe0.714 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 7.987450122833252}
+{"name": "Al1 Co1 Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 22.690134286880493}
+{"name": "Al1 Co1 Cr1 Cu1 Fe1 Ni1 Ti1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": false, "seconds": 40.11068391799927}
+{"name": "Al0.304 Cr0.435 Fe0.435 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 35.18828535079956}
+{"name": "Al0.304 Cr0.435 Fe0.435 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.701894760131836}
+{"name": "Al0.581 Co0.968 Cr0.323 Fe0.323 Mo0.032 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 2.224623441696167}
+{"name": "Al0.581 Co0.968 Cr0.323 Fe0.323 Mo0.032 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 1.5562498569488525}
+{"name": "Al0.5 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0.5@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 3.503040075302124}
+{"name": "Al0.5 Cr0.5 Cu0.5 Fe0.5 Ni1", "variant": "M3b@0@-2000@7.4", "observed": "FCC+BCC", "constitution": "FCC+BCC+B2", "pred": "FCC+BCC", "match": true, "certified": true, "seconds": 6.724985599517822}
+{"name": "Hf1 Ta0.6 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "HCP", "constitution": "BCC", "pred": "BCC", "match": false, "certified": true, "seconds": 0.7313780784606934}
+{"name": "Hf1 Ta0.6 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "HCP", "constitution": "BCC", "pred": "BCC", "match": false, "certified": true, "seconds": 0.6923263072967529}
+{"name": "Co1 Cr0.455 Fe0.364 Ni0.364", "variant": "M3b@0.5@-2000@7.4", "observed": "HCP", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.811443567276001}
+{"name": "Co1 Cr0.455 Fe0.364 Ni0.364", "variant": "M3b@0@-2000@7.4", "observed": "HCP", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.678037166595459}
+{"name": "Co0.2 Cr0.2 Fe1 Mn0.6", "variant": "M3b@0.5@-2000@7.4", "observed": "HCP", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.7711851596832275}
+{"name": "Co0.2 Cr0.2 Fe1 Mn0.6", "variant": "M3b@0@-2000@7.4", "observed": "HCP", "constitution": "FCC", "pred": "FCC", "match": false, "certified": true, "seconds": 0.3169364929199219}
+{"name": "Al0.5 Nb1 Ta0.5 Ti1 Zr1", "variant": "M3b@0.5@-2000@7.4", "observed": "HCP", "constitution": "BCC+B2", "pred": "BCC", "match": false, "certified": true, "seconds": 1.9257445335388184}
+{"name": "Al0.5 Nb1 Ta0.5 Ti1 Zr1", "variant": "M3b@0@-2000@7.4", "observed": "HCP", "constitution": "BCC+B2", "pred": "BCC", "match": false, "certified": true, "seconds": 1.921027660369873}

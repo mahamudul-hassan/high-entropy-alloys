@@ -1,0 +1,752 @@
+{
+ "AL-CO": [
+  "BCC@ni",
+  "FCC@ni",
+  "LIQUID@ni"
+ ],
+ "AL-CR": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-FE": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-NI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-CR": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-FE": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-NI": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-FE": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-NI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-NI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-CU": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-CU": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-CU": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CU-FE": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CU-NI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-MN": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-MN": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-MN": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MN-NI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CU-MN": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-TI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-TI": [
+  "FCC@ni"
+ ],
+ "CR-TI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-TI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@al",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NI-TI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-MN": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-MO": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-TA": [],
+ "AL-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MO-TA": [],
+ "MO-TI": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MO-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "TA-TI": [],
+ "TA-V": [],
+ "TI-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-NB": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-ZR": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "NB-TA": [],
+ "NB-TI": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NB-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NB-ZR": [
+  "LIQUID@ni"
+ ],
+ "TA-ZR": [],
+ "TI-ZR": [
+  "LIQUID@ni"
+ ],
+ "V-ZR": [],
+ "CO-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CU-TI": [],
+ "CU-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MN-TI": [
+  "BCC@al",
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@al",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@al",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MN-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NI-V": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-NB": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MO-NB": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-MO": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-MO": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-MO": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MO-NI": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "AL-HF": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "HF-NB": [
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "HF-TA": [],
+ "HF-TI": [
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "HF-ZR": [],
+ "MO-ZR": [],
+ "AL-LI": [],
+ "AL-MG": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "AL-SC": [
+  "BCC@al",
+  "FCC@al",
+  "LIQUID@al"
+ ],
+ "LI-MG": [],
+ "LI-SC": [],
+ "LI-TI": [],
+ "MG-SC": [
+  "BCC@al"
+ ],
+ "MG-TI": [],
+ "SC-TI": [],
+ "CO-NB": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-NB": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NB-NI": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-ZR": [
+  "BCC@ni",
+  "FCC@ni",
+  "HCP@ni"
+ ],
+ "FE-ZR": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "NI-ZR": [
+  "BCC@ni",
+  "FCC@ni",
+  "HCP@ni",
+  "LIQUID@ni"
+ ],
+ "CO-ZN": [],
+ "CR-ZN": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "CU-ZN": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "NI-ZN": [],
+ "CO-GA": [],
+ "CR-GA": [],
+ "FE-GA": [],
+ "GA-NI": [],
+ "MN-MO": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-TA": [],
+ "CR-TA": [
+  "BCC@fe",
+  "HCP@fe",
+  "LIQUID@fe"
+ ],
+ "FE-TA": [
+  "BCC@fe",
+  "FCC@fe",
+  "LIQUID@fe"
+ ],
+ "MN-TA": [],
+ "NI-TA": [],
+ "CO-PD": [],
+ "CR-PD": [],
+ "FE-PD": [],
+ "NI-PD": [],
+ "CO-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CR-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "FE-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "NI-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "CO-SN": [],
+ "CU-SN": [],
+ "FE-SN": [],
+ "MN-SN": [],
+ "NI-SN": [],
+ "NB-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "TI-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni"
+ ],
+ "MN-ZN": [
+  "BCC@al",
+  "FCC@al",
+  "HCP@al",
+  "LIQUID@al"
+ ],
+ "HF-V": [],
+ "HF-MO": [
+  "FCC@ni",
+  "LIQUID@fe",
+  "LIQUID@ni"
+ ],
+ "MO-W": [
+  "BCC@fe",
+  "BCC@ni",
+  "FCC@fe",
+  "FCC@ni",
+  "HCP@fe",
+  "HCP@ni"
+ ],
+ "TA-W": [],
+ "MO-RE": [],
+ "NB-RE": [],
+ "RE-W": [],
+ "CU-MO": [],
+ "V-W": []
+}

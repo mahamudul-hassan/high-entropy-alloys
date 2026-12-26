@@ -1,0 +1,29 @@
+# separate repository / third-party copyrighted material (not redistributed)
+MARL-EGT/
+*.pdf
+!paper/main.pdf
+!paper/supplementary.pdf
+!paper/cover_letter.pdf
+!paper/figures/*.pdf
+hea_egt/external_data/papers/
+hea_egt/external_data/datasets_raw/
+hea_egt/external_data/MPEA_dataset.csv
+hea_egt/external_data/consensus_extraction_prompt.txt
+# Python / editor
+__pycache__/
+*.pyc
+*.bak_preL12
+*.bak*
+.ipynb_checkpoints/
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/*bibtex*.txt
+paper/bibtex.out

@@ -1,0 +1,101 @@
+{
+ "protocol": "PPO inner solver in JAX, with the structure of the author's MARL-EGT notebooks\n(5 Player Game Experiments/*/B1_premium_fully_governed.ipynb, run_inner):\n  * agents stacked with jax.vmap: context -> 64 tanh units -> (logits over strategies, value);\n    W1 ~ N(0, 2/ctx_dim), W2 and Wv ~ 0.01 N(0,1); padded strategies masked with valid_mask;\n  * one jit-compiled lax.scan over episodes; each episode every agent samples a pure strategy by Gumbel\n    argmax, gets its reward, and takes one PPO clipped-surrogate step (clip 0.2, value loss 0.5) with\n    Adam (lr 3e-4);\n  * all alloys are padded to the same number of elements and phases and run at once with jax.vmap.\nAdaptation to the alloy game (population game): player = element, strategy = phase, the agent's\nsoftmax = share of the element's atoms in each phase; reward of the sampled phase = -mu_ip/RT at the\npopulation state of all agents' current mixed strategies. BCC order parameters relax by gradient flow\n(as in the replicator), one step per episode; the final state is relaxed fully and evaluated with the same\nNumPy code as the MINLP results.\nOne run per alloy, 5,000 episodes (author's choice). All 344 benchmark alloys + Al0.3CoCrFeNi at 0.85 Tm.\n\nusage: python ppo_jax.py [--episodes 5000]\n",
+ "episodes": 5000,
+ "ppo_time_s": 3.3951635360717773,
+ "summary": {
+  "all": {
+   "n": 5,
+   "ppo_lower_G": 0,
+   "ppo_equal_G": 0,
+   "ppo_higher_G": 5,
+   "ppo_matches_exp": 3,
+   "cert_matches_exp": 5,
+   "ppo_same_family_as_cert": 3,
+   "ppo_matches_exp_with_lower_G": 0,
+   "median_G_excess": 0.0010814028702590406,
+   "converged_agents": 0
+  },
+  "failed": {
+   "n": 0,
+   "ppo_lower_G": 0,
+   "ppo_equal_G": 0,
+   "ppo_higher_G": 0,
+   "ppo_matches_exp": 0,
+   "cert_matches_exp": 0,
+   "ppo_same_family_as_cert": 0,
+   "ppo_matches_exp_with_lower_G": 0,
+   "median_G_excess": NaN,
+   "converged_agents": 0
+  },
+  "correct": {
+   "n": 5,
+   "ppo_lower_G": 0,
+   "ppo_equal_G": 0,
+   "ppo_higher_G": 5,
+   "ppo_matches_exp": 3,
+   "cert_matches_exp": 5,
+   "ppo_same_family_as_cert": 3,
+   "ppo_matches_exp_with_lower_G": 0,
+   "median_G_excess": 0.0010814028702590406,
+   "converged_agents": 0
+  },
+  "al03": []
+ },
+ "rows": [
+  {
+   "name": "Al0.05 Cr0.5 Fe1 Mn0.625 Ni0.375",
+   "observed": "FCC+BCC",
+   "ppo_G": -1.6255806846597132,
+   "ppo_con": "FCC+B2+HCP+LIQ",
+   "ppo_fam": "FCC+B2+HCP+LIQ",
+   "max_share": 0.3309130772464593,
+   "cert_G": -1.626484376310383,
+   "cert_con": "FCC+B2",
+   "cert_fam": "FCC+BCC"
+  },
+  {
+   "name": "Al0.053 Cu1 Mn1 Ni1",
+   "observed": "FCC",
+   "ppo_G": -1.5258985875162854,
+   "ppo_con": "FCC",
+   "ppo_fam": "FCC",
+   "max_share": 0.6454989118883641,
+   "cert_G": -1.5269799903865444,
+   "cert_con": "FCC",
+   "cert_fam": "FCC"
+  },
+  {
+   "name": "Al0.1 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC",
+   "ppo_G": -1.9166935131108591,
+   "ppo_con": "FCC",
+   "ppo_fam": "FCC",
+   "max_share": 0.621681762129217,
+   "cert_G": -1.9173302084340795,
+   "cert_con": "FCC",
+   "cert_fam": "FCC"
+  },
+  {
+   "name": "Al0.1 Cr0.5 Cu0.5 Fe0.5 Ni1",
+   "observed": "FCC",
+   "ppo_G": -1.620310166271569,
+   "ppo_con": "FCC",
+   "ppo_fam": "FCC",
+   "max_share": 0.5263760619818426,
+   "cert_G": -1.6546966832122634,
+   "cert_con": "FCC",
+   "cert_fam": "FCC"
+  },
+  {
+   "name": "Al0.108 Co0.514 Cr0.514 Cu0.108 Fe0.514 Ni1",
+   "observed": "FCC",
+   "ppo_G": -2.0655462413233683,
+   "ppo_con": "FCC+HCP",
+   "ppo_fam": "HCP",
+   "max_share": 0.5146225871453805,
+   "cert_G": -2.066698500231133,
+   "cert_con": "FCC",
+   "cert_fam": "FCC"
+  }
+ ]
+}

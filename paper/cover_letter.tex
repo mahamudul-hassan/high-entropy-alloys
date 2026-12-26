@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{letter}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{parskip}
+\usepackage{url}
+\input{generated/stats.tex}
+\input{generated/stats_extra.tex}
+\signature{Mahamudul Hassan Siddique\\Department of Industrial and Production Engineering\\Bangladesh
+University of Engineering and Technology (BUET), Dhaka 1000, Bangladesh\\hassansiddique632@gmail.com\\ORCID: 0009-0009-3868-1861}
+\address{}
+\date{\today}
+\begin{document}
+\begin{letter}{The Editor\\npj Computational Materials}
+\opening{Dear Editor,}
+
+I am pleased to submit the manuscript \emph{``Elements as players: a certified game-theoretic framework
+for phase prediction and discovery of refractory high-entropy alloys''} for consideration as an Article
+in \emph{npj Computational Materials}.
+
+Phase prediction in multi-principal-element alloys requires minimizing a non-convex Gibbs energy over many
+candidate phase assemblies, and standard minimizers can return metastable states without warning. The
+manuscript recasts this problem as an evolutionary game: elements are the players, crystal structures are
+their strategies, and payoffs are negative chemical potentials, so that the Gibbs energy is the potential
+of the game. This view provides what a plain minimizer does not: a best-response certificate that no
+competing phase can invade a computed state, and an independent check by replicator dynamics. A
+mixed-integer nonlinear program finds the equilibrium, and an outer optimizer (soft actor--critic or a
+tree-structured Parzen estimator) searches compositions and temperatures for a design target.
+
+The main results are:
+\begin{itemize}
+\item The framework returned the certified equilibrium of its thermodynamic model at \ConsKnown{}
+development points, in agreement with replicator dynamics, and certified \ConsLargePct\% of 1,376 points
+on a public benchmark of \LargeAlloys{} alloys. Without the certificate, a single solve of the same model
+stopped away from its equilibrium for \BaseMinlpNonEqPct\% of the benchmark alloys and changed the predicted
+phase family for \BaseMinlpFamDiffPct\%, so that uncertified predictions often describe the solver rather
+than the model.
+\item Against experiment, the frozen model was tested once, under a pre-registered protocol, on an
+independent hold-out of \HoN{} heat-treated conditions of \HoComp{} alloys published since 2021 and absent
+from the calibration data. Without refitting, it predicted the observed phase family for \HoModel\% (95\%
+confidence interval \HoModelCI\%), against \HoVEC\% for the valence-electron-concentration rule, with
+\HoRefrModel\% for refractory alloys and \HoTdModel\% for 3d/Al alloys.
+\item The manuscript reports its limitations openly. Pre-registered tests of richer payoffs (L1$_2$ ordering,
+phase-specific CALPHAD interactions, magnetism, and the full open CALPHAD equilibrium) did not remove the
+3d/Al errors, locating them in the thermodynamic model rather than in the certified solver.
+\item A data-driven Laves-risk score (AUC \LavesPairAUC) was combined with the framework in a discovery
+search that rediscovered seven reported refractory element sets and proposed six new single-phase BCC
+compositions for experimental testing.
+\end{itemize}
+
+I believe the work suits \emph{npj Computational Materials} because it contributes a general and
+verifiable computational method: the certification and replicator check do not depend on the
+thermodynamic model and can be combined directly with CALPHAD or machine-learned descriptions. The
+manuscript separates solver correctness from model accuracy throughout, calibrates only on a training
+split, states how often the held-out split was consulted, and discloses every calibration choice.
+
+This manuscript has not been published and is not under consideration elsewhere. The code, all
+generated data and the curated hold-out are publicly available at
+\url{https://github.com/mahamudul-hassan/high-entropy-alloys}. I declare no competing interests. The use of a large
+language model in code development and drafting is described in the Methods, as required by the journal's
+policy.
+
+\closing{Sincerely,}
+\end{letter}
+\end{document}

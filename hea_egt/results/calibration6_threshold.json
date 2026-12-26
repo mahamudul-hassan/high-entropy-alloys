@@ -1,0 +1,2778 @@
+{
+ "rows": [
+  {
+   "name": "Al1 Co1 Fe1 Ni1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5818297699738929
+    ],
+    [
+     "B2",
+     0.4181702300261071
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.286539077758789
+  },
+  {
+   "name": "Al1 Co0.426 Cr0.383 Cu0.106 Fe0.106 Ni0.106",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.9558018694839101
+    ],
+    [
+     "FCC",
+     0.04419813051608994
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.8296847343444824
+  },
+  {
+   "name": "Al1 Co0.667 Cr0.667 Fe0.667 Ni0.667 Ti0.667",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.5070153590959026
+    ],
+    [
+     "B2",
+     0.2976556068992861
+    ],
+    [
+     "FCC",
+     0.19532903400481144
+    ]
+   ],
+   "certified": true,
+   "seconds": 26.407835245132446
+  },
+  {
+   "name": "Mo0.333 Nb0.333 Ti0.333 V1 Zr0.333",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.083486557006836
+  },
+  {
+   "name": "Al1 Hf1 Ta1 Ti1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.5918572792504418
+    ],
+    [
+     "BCC",
+     0.4081427207495581
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.7860496044158936
+  },
+  {
+   "name": "Al1 Cr1 Mo1 Ti1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.6012232769416302
+    ],
+    [
+     "B2",
+     0.3987767230583697
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.9802014827728271
+  },
+  {
+   "name": "Al0.278 Co0.556 Cr0.556 Cu0.556 Fe0.556 Ni0.556 V1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.35452656257313037
+    ],
+    [
+     "FCC",
+     0.3245562201396374
+    ],
+    [
+     "FCC",
+     0.32091721728723227
+    ]
+   ],
+   "certified": true,
+   "seconds": 32.0253164768219
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 V1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9163475036621094
+  },
+  {
+   "name": "Al0.75 Mo1 Nb1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.7560966773525342
+    ],
+    [
+     "B2",
+     0.24390332264746584
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.6771962642669678
+  },
+  {
+   "name": "Mo1 Nb0.769 Ti0.769 V0.231 Zr0.769",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9096131324768066
+  },
+  {
+   "name": "Hf1 Mo0.75 Nb1 Ta1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.881453275680542
+  },
+  {
+   "name": "Al1 Co1 Cr1 Cu1 Ni1 Ti1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.3879409410549594
+    ],
+    [
+     "B2",
+     0.377628118524293
+    ],
+    [
+     "B2",
+     0.1937476582346626
+    ],
+    [
+     "FCC",
+     0.04068328218608488
+    ]
+   ],
+   "certified": true,
+   "seconds": 51.48130488395691
+  },
+  {
+   "name": "Nb1 Ta1 V1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7886672019958496
+  },
+  {
+   "name": "Al1 Nb1 Ta0.5 Ti1 Zr0.5",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.5299248374721159
+    ],
+    [
+     "B2",
+     0.4700751625278841
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.077256441116333
+  },
+  {
+   "name": "Hf1 Ta1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7132015228271484
+  },
+  {
+   "name": "Al0.25 Nb1 Ta1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.9213510153829138
+    ],
+    [
+     "B2",
+     0.07864898461708625
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0388872623443604
+  },
+  {
+   "name": "Mo1 Nb1 Ti1 V0.25 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8671355247497559
+  },
+  {
+   "name": "Al0.885 Cr1 Fe1 Ni1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.5694980694980694
+    ],
+    [
+     "FCC",
+     0.4305019305019306
+    ]
+   ],
+   "certified": true,
+   "seconds": 46.195427894592285
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.0902817249298096
+  },
+  {
+   "name": "Al1 Co1 Cr1 Fe1 Ni1 Ti1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.4120716609044298
+    ],
+    [
+     "FCC",
+     0.34222172246314353
+    ],
+    [
+     "B2",
+     0.24570661663242677
+    ]
+   ],
+   "certified": true,
+   "seconds": 17.007261514663696
+  },
+  {
+   "name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.4",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.6591941557674399
+    ],
+    [
+     "FCC",
+     0.23047621767344245
+    ],
+    [
+     "B2",
+     0.11032962655911764
+    ]
+   ],
+   "certified": true,
+   "seconds": 59.50198817253113
+  },
+  {
+   "name": "Al1 Cr0.767 Fe0.767 Ni0.767",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.757346258709482
+    ],
+    [
+     "FCC",
+     0.2426537412905181
+    ]
+   ],
+   "certified": true,
+   "seconds": 37.77300834655762
+  },
+  {
+   "name": "Al1 Mo1 Nb1 Ti1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.5490055025533024
+    ],
+    [
+     "B2",
+     0.45099449744669756
+    ]
+   ],
+   "certified": true,
+   "seconds": 7.266225337982178
+  },
+  {
+   "name": "Hf1 Mo1 Nb1 Ta1 Ti1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.5439178943634033
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 Ti0.5 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.0544142723083496
+  },
+  {
+   "name": "Al1 Co0.833 Cr0.833 Fe0.833 Ni0.833 Ti0.667",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.42786243723060496
+    ],
+    [
+     "FCC",
+     0.3200265611266499
+    ],
+    [
+     "B2",
+     0.25211100164274525
+    ]
+   ],
+   "certified": true,
+   "seconds": 23.13811707496643
+  },
+  {
+   "name": "Cr1 Mo1 Nb1 Ti1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8003349304199219
+  },
+  {
+   "name": "Co1 Cr1 Mo1 Nb1 Ti0.4",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.7119914529749266
+    ],
+    [
+     "BCC",
+     0.28800854702507334
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.236480474472046
+  },
+  {
+   "name": "Hf1 Mo1 Nb1 Ta1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7344026565551758
+  },
+  {
+   "name": "Al1 Co1 Fe1 Ni1 Ti1 V1 Zr1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.9659661648406964
+    ],
+    [
+     "FCC",
+     0.03403383515930361
+    ]
+   ],
+   "certified": true,
+   "seconds": 10.649876832962036
+  },
+  {
+   "name": "Al1 Co0.8 Cr0.8 Fe0.8 Mn0.8 Ni0.8",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5000000000000006
+    ],
+    [
+     "B2",
+     0.49999999999999944
+    ]
+   ],
+   "certified": true,
+   "seconds": 6.245091676712036
+  },
+  {
+   "name": "Mo1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8039286136627197
+  },
+  {
+   "name": "Al0.4 Hf0.6 Nb1 Ta1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.8594380372278737
+    ],
+    [
+     "B2",
+     0.14056196277212635
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.5651648044586182
+  },
+  {
+   "name": "Al1 Nb1 Ta1 Ti1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.7748907160250949
+    ],
+    [
+     "B2",
+     0.22510928397490512
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.796813249588013
+  },
+  {
+   "name": "Nb1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8568844795227051
+  },
+  {
+   "name": "Al1 Co0.556 Cr0.556 Fe0.556 Ni0.556 Ti0.111",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.7328335832083958
+    ],
+    [
+     "FCC",
+     0.2671664167916043
+    ]
+   ],
+   "certified": true,
+   "seconds": 6.760484457015991
+  },
+  {
+   "name": "Al1 Nb1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.5419273464915327
+    ],
+    [
+     "B2",
+     0.45807265350846726
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.4969570636749268
+  },
+  {
+   "name": "Mo1 Nb0.588 Ti0.588 V0.588 Zr0.588",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9419593811035156
+  },
+  {
+   "name": "Hf0.25 Nb0.5 Ti1 V0.5 Zr0.5",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.926537036895752
+  },
+  {
+   "name": "Al1 Co1 Cr1 Fe1 Ni1 Ti0.5",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.42137741955419644
+    ],
+    [
+     "B2",
+     0.32153994453063595
+    ],
+    [
+     "B2",
+     0.2570826359151676
+    ]
+   ],
+   "certified": true,
+   "seconds": 19.829431533813477
+  },
+  {
+   "name": "Nb1 Ta1 Ti1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.6971566677093506
+  },
+  {
+   "name": "Mo0.5 Nb0.5 Ti0.5 V1 Zr0.5",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.0210368633270264
+  },
+  {
+   "name": "Nb1 Ta1 Ti1 V1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.4056620597839355
+  },
+  {
+   "name": "Mo0.5 Nb1 Ti1 V0.3 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8117718696594238
+  },
+  {
+   "name": "Al0.357 Co0.714 Cr0.714 Cu0.714 Fe0.714 Ni0.714 V1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.3616402260540795
+    ],
+    [
+     "FCC",
+     0.3450760315308292
+    ],
+    [
+     "B2",
+     0.29328374241509125
+    ]
+   ],
+   "certified": true,
+   "seconds": 39.288848638534546
+  },
+  {
+   "name": "Mo1 Nb1 Re0.5 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.3095211982727051
+  },
+  {
+   "name": "Nb1 Ti1 V1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8919775485992432
+  },
+  {
+   "name": "Al0.333 Nb0.667 Ta0.533 Ti1 V0.133 Zr0.667",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.8120485967843594
+    ],
+    [
+     "B2",
+     0.18795140321564063
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.7313613891601562
+  },
+  {
+   "name": "Al1 Mo0.5 Nb1 Ta0.5 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.5870913081058299
+    ],
+    [
+     "B2",
+     0.41290869189417023
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0935397148132324
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 V1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.5975091457366943
+  },
+  {
+   "name": "Al0.312 Co0.625 Cr0.625 Cu0.625 Fe0.625 Ni0.625 V1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.3414968165436725
+    ],
+    [
+     "FCC",
+     0.3340899866971012
+    ],
+    [
+     "B2",
+     0.32441319675922636
+    ]
+   ],
+   "certified": true,
+   "seconds": 32.011611223220825
+  },
+  {
+   "name": "Al1 Fe1 Ni1 Ti1 V1 Zr1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.359764814376831
+  },
+  {
+   "name": "Nb0.5 Ti0.5 V1 Zr0.5",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.2627682685852051
+  },
+  {
+   "name": "Al0.417 Co0.833 Cr0.833 Cu0.833 Fe0.833 Ni0.833 V1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.4024878884065664
+    ],
+    [
+     "FCC",
+     0.34416384709129816
+    ],
+    [
+     "B2",
+     0.2533482645021355
+    ]
+   ],
+   "certified": true,
+   "seconds": 38.828410625457764
+  },
+  {
+   "name": "Al0.214 Nb0.714 Ta0.571 Ti1 V0.143 Zr0.929",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.9090832667648286
+    ],
+    [
+     "B2",
+     0.09091673323517142
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0094757080078125
+  },
+  {
+   "name": "Mo1 Nb0.769 Ti0.769 V0.769 Zr0.769",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7284023761749268
+  },
+  {
+   "name": "Al1 Co1 Ni1 Ti1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.064230918884277
+  },
+  {
+   "name": "Al0.35 Cr0.5 Fe1 Mn0.625 Ni0.375",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5997654967167173
+    ],
+    [
+     "B2",
+     0.40023450328328275
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.592772960662842
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 Ti1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.045288324356079
+  },
+  {
+   "name": "Mo1 Nb1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.1948823928833008
+  },
+  {
+   "name": "Mo1 Nb1 Ti1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8415336608886719
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.176560640335083
+  },
+  {
+   "name": "Cr1 Nb1 Ti1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.2772085666656494
+  },
+  {
+   "name": "Nb1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8960590362548828
+  },
+  {
+   "name": "Al1 Nb1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     1.0
+    ]
+   ],
+   "certified": false,
+   "seconds": 8.984238862991333
+  },
+  {
+   "name": "Al0.25 Cr0.5 Fe1 Mn0.625 Ni0.375",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7026493784545079
+    ],
+    [
+     "B2",
+     0.2973506215454921
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.7086021900177
+  },
+  {
+   "name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.6",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.5927108605524432
+    ],
+    [
+     "B2",
+     0.2243504148321218
+    ],
+    [
+     "FCC",
+     0.18293872461543503
+    ]
+   ],
+   "certified": true,
+   "seconds": 44.80308985710144
+  },
+  {
+   "name": "Al1 Mo1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.8327870992522187
+    ],
+    [
+     "B2",
+     0.16721290074778136
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.091045618057251
+  },
+  {
+   "name": "Al1 Hf1 Nb1 Ti1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.5946121036622248
+    ],
+    [
+     "BCC",
+     0.4053878963377752
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.756941795349121
+  },
+  {
+   "name": "Mo1 Nb1 Ta1 Ti1 V1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9427359104156494
+  },
+  {
+   "name": "Mo0.7 Nb1 Ti1 V0.3 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8945598602294922
+  },
+  {
+   "name": "Al0.25 Mo1 Nb1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9895703792572021
+  },
+  {
+   "name": "Nb1 Ta1 Ti1 W1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.266164779663086
+  },
+  {
+   "name": "Al0.5 Nb1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 7.037898540496826
+  },
+  {
+   "name": "Al0.25 Co0.5 Cr0.5 Cu0.5 Fe0.5 Ni0.5 V1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.3886210184411651
+    ],
+    [
+     "FCC",
+     0.3218708493386816
+    ],
+    [
+     "FCC",
+     0.28950813222015337
+    ]
+   ],
+   "certified": true,
+   "seconds": 53.051599979400635
+  },
+  {
+   "name": "Al1 Co0.333 Cr0.333 Fe0.333 Ni0.333",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.9096169471740723
+  },
+  {
+   "name": "Al1 Cr1 Fe1 Mo0.5 Ni1 Ti0.75",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "B2",
+     0.5494996030991621
+    ],
+    [
+     "B2",
+     0.3011314394816443
+    ],
+    [
+     "FCC",
+     0.14936895741919354
+    ]
+   ],
+   "certified": true,
+   "seconds": 32.8695285320282
+  },
+  {
+   "name": "Mo1 Nb1 Ti1 V1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8165957927703857
+  },
+  {
+   "name": "Al1 Co0.333 Cr0.333 Cu0.333 Fe0.333",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.8721652065570771
+    ],
+    [
+     "FCC",
+     0.1278347934429229
+    ]
+   ],
+   "certified": true,
+   "seconds": 11.192700147628784
+  },
+  {
+   "name": "Al0.7 Cr1 Fe1 Mn1 Ni1",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5478542415608313
+    ],
+    [
+     "B2",
+     0.4521457584391687
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.570953130722046
+  },
+  {
+   "name": "Mo1 Nb1 Ti1 Zr1",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.818030834197998
+  },
+  {
+   "name": "Al0.25 Nb1 Ta1 Ti1 V1",
+   "observed": "BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.0193016529083252
+  },
+  {
+   "name": "Cr1 Fe1 Ni1 Ti0.4",
+   "observed": "BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7852173234909647
+    ],
+    [
+     "B2",
+     0.21478267650903532
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.8689332008361816
+  },
+  {
+   "name": "Mo1 Nb0.5 Ti0.5 V0.5 Zr0.5",
+   "observed": "BCC",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.4299876689910889
+  },
+  {
+   "name": "Cr1 Cu1 Fe1 Mo1 Ni1",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.5310144356396058
+    ],
+    [
+     "FCC",
+     0.4256283391045286
+    ],
+    [
+     "BCC",
+     0.04335722525586564
+    ]
+   ],
+   "certified": false,
+   "seconds": 34.05387997627258
+  },
+  {
+   "name": "Al0.167 Co1 Cr1 Fe1 Ni1 Ti0.083",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9769580813375807
+    ],
+    [
+     "B2",
+     0.023041918662419378
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.619929313659668
+  },
+  {
+   "name": "Co1 Cr0.429 Fe0.571 Mo0.286 Ni0.571",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7058014869689941
+  },
+  {
+   "name": "Al0.133 Co1 Cr0.667 Fe0.667 Ni1 Ti0.333",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8536529103904986
+    ],
+    [
+     "B2",
+     0.14634708960950132
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.239582061767578
+  },
+  {
+   "name": "Al0.3 Co1 Cr1 Cu1 Fe1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7213458234769858
+    ],
+    [
+     "FCC",
+     0.15645725553748913
+    ],
+    [
+     "B2",
+     0.12219692098552506
+    ]
+   ],
+   "certified": true,
+   "seconds": 46.36675214767456
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Ni1 Ti0.2",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9726269113397402
+    ],
+    [
+     "B2",
+     0.02737308866025975
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.773040771484375
+  },
+  {
+   "name": "Co1 Cr1 Cu1 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5341754187265516
+    ],
+    [
+     "FCC",
+     0.46582458127344845
+    ]
+   ],
+   "certified": false,
+   "seconds": 17.56652855873108
+  },
+  {
+   "name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti0.5",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9215401167267513
+    ],
+    [
+     "B2",
+     0.07845988327324875
+    ]
+   ],
+   "certified": false,
+   "seconds": 28.83475399017334
+  },
+  {
+   "name": "Co0.333 Cr0.667 Fe0.667 Ni1 Ti0.2",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9274553417224343
+    ],
+    [
+     "B2",
+     0.07254465827756584
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.179166555404663
+  },
+  {
+   "name": "Cu1 Mn1 Ni1 Zn0.333",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.7637327818929326
+    ],
+    [
+     "FCC",
+     0.23626721810706744
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.4140212535858154
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Fe1 Ni1 Ti0.5",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.6294666763597563
+    ],
+    [
+     "B2",
+     0.28308762064869275
+    ],
+    [
+     "B2",
+     0.08744570299155098
+    ]
+   ],
+   "certified": true,
+   "seconds": 16.200971841812134
+  },
+  {
+   "name": "Co1 Cr1 Cu1 Fe1 Ni1 Ti1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7142640350486807
+    ],
+    [
+     "B2",
+     0.28310046565288133
+    ],
+    [
+     "FCC",
+     0.002635499298437995
+    ]
+   ],
+   "certified": true,
+   "seconds": 13.823153495788574
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 Ti0.4",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7876351519565923
+    ],
+    [
+     "B2",
+     0.10876396626878286
+    ],
+    [
+     "B2",
+     0.10360088177462481
+    ]
+   ],
+   "certified": false,
+   "seconds": 52.86340618133545
+  },
+  {
+   "name": "Cu1 Mn1 Ni1 Zn0.25",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.7611407408419735
+    ],
+    [
+     "FCC",
+     0.23885925915802642
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.472911834716797
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Cu1 Fe1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7555555555555634
+    ],
+    [
+     "B2",
+     0.24444444444443664
+    ]
+   ],
+   "certified": true,
+   "seconds": 47.31153893470764
+  },
+  {
+   "name": "Co0.25 Cr0.25 Fe1 Mn1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.61041259765625
+  },
+  {
+   "name": "Co1 Cr0.556 Fe0.667 Ni0.667",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9031922817230225
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Ni1 Pd1",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.0800025463104248
+  },
+  {
+   "name": "Al0.053 Cu1 Mn1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.869358088881761
+    ],
+    [
+     "FCC",
+     0.13064191111823895
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.044859886169434
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Mn1 Mo0.042 Ni1",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.5817737579345703
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9090909090909094
+    ],
+    [
+     "B2",
+     0.09090909090909062
+    ]
+   ],
+   "certified": true,
+   "seconds": 6.851735591888428
+  },
+  {
+   "name": "Co0.5 Cr0.5 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.805844783782959
+  },
+  {
+   "name": "Co0.25 Cr1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.47074151039123535
+  },
+  {
+   "name": "Al0.1 Cr0.5 Cu0.5 Fe0.5 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8870689918143202
+    ],
+    [
+     "FCC",
+     0.11293100818567989
+    ]
+   ],
+   "certified": true,
+   "seconds": 17.195021152496338
+  },
+  {
+   "name": "Al0.38 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8471242838525621
+    ],
+    [
+     "B2",
+     0.15287571614743786
+    ]
+   ],
+   "certified": true,
+   "seconds": 27.06746196746826
+  },
+  {
+   "name": "Al0.3 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9418604651162792
+    ],
+    [
+     "B2",
+     0.058139534883720805
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.9207167625427246
+  },
+  {
+   "name": "Co1 Cr0.667 Fe0.667 Ni1 Ti0.333",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8871465510630053
+    ],
+    [
+     "B2",
+     0.1128534489369947
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.8452227115631104
+  },
+  {
+   "name": "Al0.25 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9705882352941178
+    ],
+    [
+     "B2",
+     0.029411764705882273
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.6356401443481445
+  },
+  {
+   "name": "Co1 Cr1 Mn1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9283418655395508
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Cu1 Fe1 Ni1 V0.2",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8786771261269828
+    ],
+    [
+     "B2",
+     0.1213228738730171
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.483323335647583
+  },
+  {
+   "name": "Al0.15 Cr0.5 Cu0.25 Fe0.5 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.6519711017608643
+  },
+  {
+   "name": "Co1 Cr0.588 Fe0.176 Mo0.176 Ni1",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.6567268371582031
+  },
+  {
+   "name": "Al0.1 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.7843821048736572
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Mo0.2 Ni1",
+   "observed": "FCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.2508139610290527
+  },
+  {
+   "name": "Al1 Cu1 Fe1 Ni1 Ti1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.4033387435039096
+    ],
+    [
+     "B2",
+     0.30556725824184316
+    ],
+    [
+     "FCC",
+     0.19594895054800177
+    ],
+    [
+     "FCC",
+     0.09514504770624559
+    ]
+   ],
+   "certified": false,
+   "seconds": 37.22878837585449
+  },
+  {
+   "name": "Al0.2 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9455438126863949
+    ],
+    [
+     "B2",
+     0.05445618731360524
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.067118883132935
+  },
+  {
+   "name": "Al0.2 Cr0.5 Cu0.5 Fe0.5 Ni1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9766069178396122
+    ],
+    [
+     "FCC",
+     0.023393082160387883
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.683203935623169
+  },
+  {
+   "name": "Co1 Cr1 Cu1 Fe1",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.858077049255371
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Mn1 Ni1 V0.25",
+   "observed": "FCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8729171752929688
+  },
+  {
+   "name": "Al0.75 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.710526315789474
+    ],
+    [
+     "B2",
+     0.28947368421052605
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.4960997104644775
+  },
+  {
+   "name": "Al1 Co0.769 Cr0.769 Cu0.769 Fe0.769",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.6801752051342403
+    ],
+    [
+     "FCC",
+     0.17310667108528707
+    ],
+    [
+     "FCC",
+     0.14671812378047266
+    ]
+   ],
+   "certified": false,
+   "seconds": 71.12821936607361
+  },
+  {
+   "name": "Cr1 Cu1 Fe1 Ni1 Ti1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.6127041503492885
+    ],
+    [
+     "B2",
+     0.37771188060153
+    ],
+    [
+     "FCC",
+     0.00958396904918153
+    ]
+   ],
+   "certified": true,
+   "seconds": 35.91630220413208
+  },
+  {
+   "name": "Al0.304 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.9395910780669142
+    ],
+    [
+     "B2",
+     0.060408921933085724
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.198535919189453
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Mn1 Ni1 Ta0.4",
+   "observed": "FCC+BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.9499904679024648
+    ],
+    [
+     "B2",
+     0.05000953209753525
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.7641057968139648
+  },
+  {
+   "name": "Al0.451 Co0.451 Cr0.451 Fe0.451 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8015470021040164
+    ],
+    [
+     "B2",
+     0.1984529978959836
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0654478073120117
+  },
+  {
+   "name": "Al0.364 Cr0.455 Fe0.455 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8212638604886071
+    ],
+    [
+     "B2",
+     0.1787361395113929
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.7112972736358643
+  },
+  {
+   "name": "Al1 Co1 Cu1 Fe1 Ni0.5",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.42623465851715503
+    ],
+    [
+     "B2",
+     0.38514759352187716
+    ],
+    [
+     "FCC",
+     0.18861774796096786
+    ]
+   ],
+   "certified": true,
+   "seconds": 43.16310930252075
+  },
+  {
+   "name": "Al1 Co0.4 Cr0.4 Cu0.4 Fe0.4",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.8465089689266819
+    ],
+    [
+     "FCC",
+     0.1534910310733181
+    ]
+   ],
+   "certified": true,
+   "seconds": 6.632892847061157
+  },
+  {
+   "name": "Al0.515 Cr0.515 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7351485148514852
+    ],
+    [
+     "B2",
+     0.2648514851485148
+    ]
+   ],
+   "certified": true,
+   "seconds": 41.70491337776184
+  },
+  {
+   "name": "Al0.3 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8894825433273258
+    ],
+    [
+     "B2",
+     0.11051745667267421
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.450624704360962
+  },
+  {
+   "name": "Al0.75 Co1 Cr1 Cu0.25 Fe1 Ni1 Ti0.5",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5916303221623203
+    ],
+    [
+     "B2",
+     0.4083696778376798
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.479347467422485
+  },
+  {
+   "name": "Al0.5 Co1 Fe1 Ni1 Ti0.5",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5984885069579482
+    ],
+    [
+     "B2",
+     0.4015114930420519
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.4092040061950684
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8333333333333336
+    ],
+    [
+     "B2",
+     0.1666666666666665
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.750829458236694
+  },
+  {
+   "name": "Al0.2 Cr0.667 Fe1 Mn0.667 Ni0.333",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7427311215448457
+    ],
+    [
+     "B2",
+     0.2572688784551544
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0451014041900635
+  },
+  {
+   "name": "Al0.56 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7589668905121315
+    ],
+    [
+     "B2",
+     0.24103310948786846
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.7312166690826416
+  },
+  {
+   "name": "Al0.515 Cr0.515 Cu0.515 Fe0.515 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7921568627450982
+    ],
+    [
+     "B2",
+     0.20784313725490186
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.058495998382568
+  },
+  {
+   "name": "Al0.476 Co0.476 Cr0.476 Fe0.476 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.78948809809356
+    ],
+    [
+     "B2",
+     0.21051190190643995
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.6171636581420898
+  },
+  {
+   "name": "Co1 Cr1 Fe1 Ga1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.7044034943292762
+    ],
+    [
+     "B2",
+     0.29559650567072376
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.880622625350952
+  },
+  {
+   "name": "Al0.511 Co0.511 Cr0.511 Fe0.511 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7738737100614523
+    ],
+    [
+     "B2",
+     0.22612628993854778
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.8881165981292725
+  },
+  {
+   "name": "Al0.5 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.787326586772898
+    ],
+    [
+     "B2",
+     0.21267341322710193
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.728041172027588
+  },
+  {
+   "name": "Al0.49 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7921492459524695
+    ],
+    [
+     "B2",
+     0.20785075404753056
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.873274087905884
+  },
+  {
+   "name": "Al0.8 Co1 Cr1 Cu1 Fe1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5100032777312029
+    ],
+    [
+     "B2",
+     0.4267187927022702
+    ],
+    [
+     "FCC",
+     0.06327792956652693
+    ]
+   ],
+   "certified": true,
+   "seconds": 49.20344519615173
+  },
+  {
+   "name": "Al1 Co1 Cu1 Fe1 Ni0.8",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5230093675100734
+    ],
+    [
+     "B2",
+     0.31390635854135257
+    ],
+    [
+     "FCC",
+     0.163084273948574
+    ]
+   ],
+   "certified": true,
+   "seconds": 35.56309127807617
+  },
+  {
+   "name": "Al0.75 Co1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7067548594466708
+    ],
+    [
+     "B2",
+     0.2932451405533292
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.6966204643249512
+  },
+  {
+   "name": "Al0.7 Co0.3 Cr1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.6000000000000002
+    ],
+    [
+     "B2",
+     0.3999999999999998
+    ]
+   ],
+   "certified": true,
+   "seconds": 3.6351308822631836
+  },
+  {
+   "name": "Al0.5 Co1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8501165630523233
+    ],
+    [
+     "B2",
+     0.14988343694767672
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.9914443492889404
+  },
+  {
+   "name": "Al0.562 Co0.938 Cr0.312 Fe0.312 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7619606926955229
+    ],
+    [
+     "B2",
+     0.23803930730447714
+    ]
+   ],
+   "certified": true,
+   "seconds": 1.9707109928131104
+  },
+  {
+   "name": "Cr0.5 Fe1 Mn0.625 Ni0.375",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8465631008148193
+  },
+  {
+   "name": "Al0.7 Co1 Cr1 Fe1 Mn1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.6963804967781289
+    ],
+    [
+     "B2",
+     0.3036195032218711
+    ]
+   ],
+   "certified": true,
+   "seconds": 4.080498933792114
+  },
+  {
+   "name": "Al0.267 Co1 Cr0.667 Fe0.667 Ni0.667 Ti0.2",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.803379920694205
+    ],
+    [
+     "B2",
+     0.19662007930579498
+    ]
+   ],
+   "certified": true,
+   "seconds": 25.028437852859497
+  },
+  {
+   "name": "Al0.6 Co1 Cr1 Fe1 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7826086956514983
+    ],
+    [
+     "B2",
+     0.21739130434850185
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.61225962638855
+  },
+  {
+   "name": "Al0.833 Cr0.833 Cu0.833 Fe0.833 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5759406071430285
+    ],
+    [
+     "B2",
+     0.37215439135078804
+    ],
+    [
+     "FCC",
+     0.051905001506183414
+    ]
+   ],
+   "certified": true,
+   "seconds": 42.71721601486206
+  },
+  {
+   "name": "Al1 Co1 Cu1 Fe1 Ni1 Ti1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.6241998503463605
+    ],
+    [
+     "FCC",
+     0.23052165789306706
+    ],
+    [
+     "FCC",
+     0.1452784917605725
+    ]
+   ],
+   "certified": true,
+   "seconds": 33.02873206138611
+  },
+  {
+   "name": "Al1 Co0.5 Cr0.5 Cu0.5 Fe0.5",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.833241114574593
+    ],
+    [
+     "FCC",
+     0.1667588854254069
+    ]
+   ],
+   "certified": true,
+   "seconds": 6.90382719039917
+  },
+  {
+   "name": "Al1 Co0.667 Cr0.667 Cu0.667 Fe0.667 Ni0.667",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "B2",
+     0.4151787773933102
+    ],
+    [
+     "FCC",
+     0.5848212226066898
+    ]
+   ],
+   "certified": false,
+   "seconds": 43.32478666305542
+  },
+  {
+   "name": "Al0.714 Cr0.714 Cu0.714 Fe0.714 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.7112033195020744
+    ],
+    [
+     "B2",
+     0.2887966804979256
+    ]
+   ],
+   "certified": false,
+   "seconds": 71.14869451522827
+  },
+  {
+   "name": "Al1 Co1 Cr1 Cu1 Fe1 Ni1 Ti1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.5069423397979936
+    ],
+    [
+     "B2",
+     0.3338142528949312
+    ],
+    [
+     "B2",
+     0.1554590389721842
+    ],
+    [
+     "FCC",
+     0.003784368334890937
+    ]
+   ],
+   "certified": true,
+   "seconds": 59.800639390945435
+  },
+  {
+   "name": "Al0.304 Cr0.435 Fe0.435 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8817987958278424
+    ],
+    [
+     "B2",
+     0.1182012041721576
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.072033405303955
+  },
+  {
+   "name": "Al0.581 Co0.968 Cr0.323 Fe0.323 Mo0.032 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "other",
+   "phases": [
+    [
+     "FCC",
+     0.7548293003679295
+    ],
+    [
+     "B2",
+     0.24517069963207047
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.297086000442505
+  },
+  {
+   "name": "Al0.5 Cr0.5 Cu0.5 Fe0.5 Ni1",
+   "observed": "FCC+BCC",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     0.8000000000000017
+    ],
+    [
+     "B2",
+     0.1999999999999983
+    ]
+   ],
+   "certified": true,
+   "seconds": 5.795012474060059
+  },
+  {
+   "name": "Hf1 Ta0.6 Ti1 Zr1",
+   "observed": "HCP",
+   "kind": "refractory",
+   "phases": [
+    [
+     "BCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.5439972877502441
+  },
+  {
+   "name": "Co1 Cr0.455 Fe0.364 Ni0.364",
+   "observed": "HCP",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.9768099784851074
+  },
+  {
+   "name": "Co0.2 Cr0.2 Fe1 Mn0.6",
+   "observed": "HCP",
+   "kind": "3d/Al",
+   "phases": [
+    [
+     "FCC",
+     1.0
+    ]
+   ],
+   "certified": true,
+   "seconds": 0.8148488998413086
+  },
+  {
+   "name": "Al0.5 Nb1 Ta0.5 Ti1 Zr1",
+   "observed": "HCP",
+   "kind": "other",
+   "phases": [
+    [
+     "BCC",
+     0.7289000459090061
+    ],
+    [
+     "B2",
+     0.27109995409099386
+    ]
+   ],
+   "certified": true,
+   "seconds": 2.0036487579345703
+  }
+ ],
+ "sweep": {
+  "0.001": {
+   "all": 0.7083333333333334,
+   "3d/Al": 0.5531914893617021,
+   "refractory": 0.9736842105263158,
+   "other": 0.8333333333333334
+  },
+  "0.01": {
+   "all": 0.7083333333333334,
+   "3d/Al": 0.5531914893617021,
+   "refractory": 0.9736842105263158,
+   "other": 0.8333333333333334
+  },
+  "0.02": {
+   "all": 0.7083333333333334,
+   "3d/Al": 0.5531914893617021,
+   "refractory": 0.9736842105263158,
+   "other": 0.8333333333333334
+  },
+  "0.03": {
+   "all": 0.7261904761904762,
+   "3d/Al": 0.5851063829787234,
+   "refractory": 0.9736842105263158,
+   "other": 0.8333333333333334
+  },
+  "0.05": {
+   "all": 0.7440476190476191,
+   "3d/Al": 0.5957446808510638,
+   "refractory": 0.9736842105263158,
+   "other": 0.8888888888888888
+  },
+  "0.07": {
+   "all": 0.7440476190476191,
+   "3d/Al": 0.6063829787234043,
+   "refractory": 0.9736842105263158,
+   "other": 0.8611111111111112
+  },
+  "0.1": {
+   "all": 0.7619047619047619,
+   "3d/Al": 0.6382978723404256,
+   "refractory": 0.9736842105263158,
+   "other": 0.8611111111111112
+  }
+ },
+ "adopt_threshold": true,
+ "threshold": 0.05
+}

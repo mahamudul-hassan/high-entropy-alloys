@@ -1,0 +1,304 @@
+% Supplementary Information for:
+% Elements as players: a certified game-theoretic framework for phase prediction and discovery of
+% refractory high-entropy alloys
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}\onehalfspacing
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,float}
+\usepackage[labelfont=bf,labelsep=colon,font=small,justification=justified,singlelinecheck=false]{caption}
+\usepackage[super,sort&compress,comma]{natbib}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\renewcommand{\figurename}{Supplementary Fig.}
+\renewcommand{\tablename}{Supplementary Table}
+\newtheorem{proposition}{Proposition}
+\newcommand{\snote}[1]{\section*{#1}}
+
+\input{generated/stats.tex}
+\input{generated/stats_extra.tex}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Supplementary Information\par}
+\vspace{6pt}
+{\large Elements as players: a certified game-theoretic framework for phase prediction and discovery of
+refractory high-entropy alloys\par}
+\vspace{6pt}
+{Mahamudul Hassan Siddique\par}
+{\small Department of Industrial and Production Engineering, Bangladesh University of Engineering and
+Technology (BUET), Dhaka 1000, Bangladesh\par}
+\end{center}
+
+\tableofcontents
+\clearpage
+
+% =====================================================================================
+\snote{Supplementary Note 1: Phase equilibrium as a full-potential population game}
+\addcontentsline{toc}{section}{Supplementary Note 1: Phase equilibrium as a potential game}
+
+\textbf{Strategy space.} An alloy with elements $i=1,\dots,k$ and overall mole fractions $c_i>0$
+($\sum_ic_i=1$) is treated as a population game with $k$ populations. Population $i$ has mass $c_i$ and
+the strategy set $\mathcal{P}$ of candidate phases. A social state is a matrix $\mathbf{x}=(x_{ip})$
+with $x_{ip}\ge0$ and $\sum_{p}x_{ip}=c_i$: $x_{ip}$ is the amount of element $i$ that ``plays'' phase
+$p$. Phase $p$ then has amount $N_p=\sum_ix_{ip}$ and composition $y_{ip}=x_{ip}/N_p$.
+
+\textbf{Potential.} The total Gibbs energy per mole of atoms is
+$G(\mathbf{x})=\sum_pN_p\,g_p(\mathbf{y}_p)=\sum_p\Gamma_p(\mathbf{x}_{\cdot p})$, where
+$\Gamma_p(\mathbf{x}_{\cdot p})=N_p\,g_p(\mathbf{x}_{\cdot p}/N_p)$ is the extensive Gibbs energy of
+phase $p$. $\Gamma_p$ depends only on the column $\mathbf{x}_{\cdot p}$ and is positively homogeneous of
+degree one.
+
+\begin{proposition}
+With payoffs $\pi_{ip}(\mathbf{x})=-\mu_{ip}/RT$, where
+$\mu_{ip}=\partial\Gamma_p/\partial x_{ip}$ is the chemical potential of element $i$ in phase $p$, the game
+is a full-potential game with potential $\Phi(\mathbf{x})=-G(\mathbf{x})/RT$.
+\end{proposition}
+\begin{proof}
+$\partial\Phi/\partial x_{ip}=-(1/RT)\,\partial\Gamma_p/\partial x_{ip}=\pi_{ip}$ for every $i$ and
+$p$, which is the definition of a full-potential game\cite{Sandholm2010}. By Euler's theorem for the
+homogeneous $\Gamma_p$, $\mu_{ip}=g_p+\partial g_p/\partial y_{ip}-\sum_jy_{jp}\,\partial
+g_p/\partial y_{jp}$, the usual tangent construction of partial molar quantities.
+\end{proof}
+
+\textbf{Nash equilibria and the Gibbs conditions.} A state is a Nash equilibrium if, for every element
+$i$, every phase used by $i$ ($x_{ip}>0$) gives the maximal payoff
+$\max_q\pi_{iq}$. For a full-potential game the Nash equilibria are exactly the Karush--Kuhn--Tucker
+points of $\max\Phi$ over the product of simplices $\{\sum_px_{ip}=c_i,\ x_{ip}\ge0\}$
+(ref.~\citenum{Sandholm2010}). For the phases that are present this is the familiar condition of equal
+chemical potentials of each element in all coexisting phases.
+
+\textbf{Absent phases and mutant invasion.} The ideal entropy term makes
+$\mu_{iq}\to-\infty$ when $y_{iq}\to0$; for a phase $q$ that is absent, the payoff of a single element
+entering it is therefore unbounded and the element-wise Nash condition is not informative. We instead ask
+whether a small group of mutant atoms with composition $\mathbf{y}$, drawn from the current state, can
+form phase $q$ with a gain. To first order in the size $\varepsilon$ of the group, the change in the
+potential is $-(\varepsilon/RT)\,[g_q(\mathbf{y})-\sum_iy_i\mu_i]$, where $\mu_i$ are the common chemical
+potentials of the current state. No mutant group can invade if
+\begin{equation}
+D_q=\min_{\mathbf{y}\in\Delta}\frac{1}{RT}\Big[g_q(\mathbf{y})-\sum_iy_i\mu_i\Big]\ \ge\ 0
+\quad\text{for every }q\in\mathcal{P},
+\end{equation}
+which is the tangent-plane criterion for the global stability of a multicomponent equilibrium. We call a
+state that satisfies the equal-payoff condition and this invasion condition (within tolerances) a
+\emph{certified} equilibrium. A certified state is a stationary point of the potential that no phase can
+invade; if the Gibbs energy is not degenerate there, it is a strict local maximum of $\Phi$ with respect to
+all redistributions, and so an evolutionarily stable state that is asymptotically stable under the
+replicator dynamics\cite{Hofbauer2003,Sandholm2010}.
+
+\textbf{Replicator dynamics as an independent solver.} The exponential replicator dynamics
+$x_{ip}\leftarrow c_i\,x_{ip}e^{\Delta t\,\pi_{ip}}/\sum_{p'}x_{ip'}e^{\Delta t\,\pi_{ip'}}$ preserve the
+mass of each element and, in a potential game, increase the potential for small enough steps. Their end
+states are therefore local minima of $G$ reached from random starting profiles. Comparing the Gibbs energy
+of the MINLP state with the lowest replicator end state checks that the MINLP did not stop at a state that a
+simple descent from random starts improves upon.
+
+% =====================================================================================
+\snote{Supplementary Note 2: Sublattice models for ordered phases}
+\addcontentsline{toc}{section}{Supplementary Note 2: Sublattice models for ordered phases}
+
+\textbf{Pair-energy convention.} For a disordered phase the mixing energy per atom is
+$\frac12\sum_{i\neq j}W_{ij}y_iy_j=\sum_{i<j}W_{ij}y_iy_j$, with $W_{ij}=4\Delta H^\mathrm{mix}_{ij}$ the
+regular-solution parameter. On a lattice with coordination number $z$ there are $z/2$ nearest-neighbour
+bonds per atom, so in the Bragg--Williams (point) approximation each bond carries
+$\frac{1}{z}\sum_{i,j}W_{ij}P_{ij}$, where $P_{ij}$ is the probability that the two ends of the bond are
+occupied by $i$ and $j$.
+
+\textbf{B2 on the BCC lattice.} The BCC lattice ($z=8$) splits into two equal simple-cubic sublattices
+with compositions $\mathbf{a}$ and $\mathbf{b}$, $\mathbf{y}=(\mathbf{a}+\mathbf{b})/2$. All eight
+neighbours of a site lie on the other sublattice, so $P_{ij}=a_ib_j$ (symmetrized) and the pair energy is
+$\frac12\sum_{i\neq j}W_{ij}a_ib_j$; the configurational entropy is
+$-\frac{R}{2}\sum_i(a_i\ln a_i+b_i\ln b_i)$. With $\mathbf{a}=\mathbf{y}+\boldsymbol{\eta}$,
+$\mathbf{b}=\mathbf{y}-\boldsymbol{\eta}$ the model reduces to the disordered (A2) solution when
+$\boldsymbol{\eta}=0$.
+
+\textbf{L1$_2$ on the FCC lattice (tested, not adopted; Supplementary Note 7).} The FCC lattice ($z=12$)
+splits into a simple-cubic sublattice holding one quarter of the sites (composition $\mathbf{a}$) and a
+sublattice holding three quarters ($\mathbf{b}$), $\mathbf{y}=\frac14\mathbf{a}+\frac34\mathbf{b}$. A
+quarter-site has all 12 neighbours on the other sublattice; a three-quarter site has 4 neighbours on the
+quarter sublattice and 8 on its own. Per atom there are therefore three $a$--$b$ and three $b$--$b$
+bonds, giving the pair energy $\frac14\mathbf{a}^\top W\mathbf{b}+\frac14\mathbf{b}^\top W\mathbf{b}$
+and the entropy $-R\big(\frac14\sum_ia_i\ln a_i+\frac34\sum_ib_i\ln b_i\big)$. With
+$\mathbf{a}=\mathbf{y}+3\mathbf{e}$ and $\mathbf{b}=\mathbf{y}-\mathbf{e}$ ($\sum_ie_i=0$) the model
+reduces to the disordered FCC solution at $\mathbf{e}=0$; it uses the FCC lattice stabilities and
+structural energy and adds no parameter.
+
+\textbf{Chemical potentials of ordered phases.} For a phase with internal order parameter
+$\boldsymbol{\eta}$, the chemical potentials are evaluated at the internally relaxed order
+$\boldsymbol{\eta}^\ast(\mathbf{y})$. By the envelope theorem, $\partial g/\partial y_i$ at fixed
+$\boldsymbol{\eta}^\ast$ gives the correct derivative because $\partial g/\partial\boldsymbol{\eta}$ is
+orthogonal to all admissible changes of $\boldsymbol{\eta}$ (which sum to zero).
+
+% =====================================================================================
+\snote{Supplementary Note 3: The certification loop}
+\addcontentsline{toc}{section}{Supplementary Note 3: The certification loop}
+
+For a proposal $(\mathbf{c},T)$ the inner solver runs the following loop (function
+\texttt{solve\_game\allowbreak\_equilibrium} in \texttt{minlp.py}).
+\begin{enumerate}
+\item \textbf{MINLP.} Solve the MINLP of the Methods with SCIP. The first round uses only the single-copy
+phases and every single-phase state as a complete starting solution; later rounds use the full phase set,
+including the second FCC and BCC copies, and all starts collected so far.
+\item \textbf{Local polish.} Refine the MINLP state with sequential least-squares programming on the
+phase amounts and (sublattice) compositions with the phase support fixed and analytic gradients. Phases
+whose mean valence $\bar z$ lies within 0.05 of an interior breakpoint of the structural curve are polished
+three more times: pinned to the breakpoint, and restricted to each of the two adjacent linear segments. The
+lowest-energy candidate is kept.
+\item \textbf{Equal payoffs.} Compute, for every present phase, the right and left chemical potentials
+(they differ only on a kink). Find the common $\boldsymbol{\mu}$ and the subgradient weights
+$t_p\in[0,1]$ by bounded least squares (Supplementary Note 4). The condition holds if the largest
+remaining difference is below $10^{-3}$ (in units of $RT$).
+\item \textbf{Invasion test.} For every phase $q$, minimize $g_q(\mathbf{y})-\mathbf{y}\cdot\boldsymbol{\mu}$
+by L-BFGS from $\ge k+6$ starting points (centre, random, and each element-rich corner; for two-sublattice
+phases also every pair of corners). The condition holds if all minima are $\ge-10^{-3}$.
+\item If both conditions hold, return the state as \emph{certified}. Otherwise, insert each invading phase
+as a mutant ($2\%$ of the alloy, removed from the largest phase with exact mass balance), add once the end
+states of eight replicator runs from random profiles, polish every candidate, and return to step 1 with
+these candidates as starts. After six rounds the best state is returned as \emph{uncertified}.
+\end{enumerate}
+
+% =====================================================================================
+\snote{Supplementary Note 4: Subgradients at kinks of the structural energy}
+\addcontentsline{toc}{section}{Supplementary Note 4: Subgradients at kinks of the structural energy}
+
+The Miedema--Niessen structural energy $E_p(\bar z)$ is piecewise linear. When a phase sits exactly on a
+breakpoint, its Gibbs energy is not differentiable and its chemical potential is any point of the segment
+between the one-sided values $\boldsymbol{\mu}^{+}_p$ and $\boldsymbol{\mu}^{-}_p$. The minimizer of $G$
+often lies on such a kink, because the kink is a local minimum of the structural term along $\bar z$.
+Treating the one-sided derivatives as the chemical potential then reports a spurious payoff difference,
+and the certificate rejects a true equilibrium. We therefore solve
+\begin{equation}
+\min_{\boldsymbol{\mu},\,t_p\in[0,1]}\ \sum_{p}\Big\|\boldsymbol{\mu}^{+}_p+t_p\big(\boldsymbol{\mu}^{-}_p-\boldsymbol{\mu}^{+}_p\big)-\boldsymbol{\mu}\Big\|^2,
+\end{equation}
+a bounded linear least-squares problem, where $t_p=0$ for smooth phases. The state passes the
+equal-payoff test if the selected chemical potentials agree within $10^{-3}$, and the invasion test is
+then run with the common $\boldsymbol{\mu}$. When only one phase is present and it sits on a kink, every
+point of its subgradient is an admissible $\boldsymbol{\mu}$, and the point with the fewest and weakest
+invaders is used. During development, this treatment and the kink-aware polish of Supplementary Note 3
+raised the number of consistent development points from 85 to 90 of 90. The faults they removed were:
+the one-sided slope was taken from the wrong segment when $\bar z$ lay just below a breakpoint by round-off;
+a state could be accepted with no invader but unequal payoffs; chemical potentials of several kinked phases
+were estimated one phase at a time rather than jointly; and the smooth polish stalled on kinks.
+
+% =====================================================================================
+\snote{Supplementary Note 5: Outer optimizers}
+\addcontentsline{toc}{section}{Supplementary Note 5: Outer optimizers}
+
+\textbf{Decoding.} The optimizer proposes $\mathbf{u}\in[-1,1]^d$. In inverse search ($d=k+1$) the first
+$k$ entries are mapped linearly to weights in $[c_\mathrm{lo},c_\mathrm{hi}]$ and projected onto the capped
+simplex $\{c_\mathrm{lo}\le c_i\le c_\mathrm{hi},\ \sum_ic_i=1\}$ by bisection on the shift $\tau$ in
+$c_i=\mathrm{clip}(w_i-\tau,c_\mathrm{lo},c_\mathrm{hi})$; the last entry is mapped to
+$T\in[0.55,0.95]\,T_\mathrm{m}$. In discovery ($d=18$) the first nine entries are element scores; the five
+highest-scored elements are used and their weights, from the last nine entries, are projected with
+$c_\mathrm{lo}=0.05$ and $c_\mathrm{hi}=0.35$.
+
+\textbf{Soft actor--critic.} The actor maps the context to the mean and log standard deviation of a
+tanh-squashed Gaussian over $\mathbf{u}$; the two critics map (context, $\mathbf{u}$) to the expected
+reward. Because the inner evaluation is deterministic and each evaluation is independent, the context is a
+single fixed vector and the discount is zero, so the critics regress the observed rewards directly and the
+actor maximizes $\min(Q_1,Q_2)$ minus the entropy penalty. Hyperparameters are listed in Supplementary
+Table~\ref{tab:hyper}.
+
+\textbf{Tree-structured Parzen estimator.} Optuna's TPE sampler was used with the multivariate option and
+the same number of random warm-up evaluations as SAC; all other settings are Optuna defaults.
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Settings of the inner solver and the outer optimizers.}}
+\label{tab:hyper}
+\small
+\begin{tabular}{lll}
+\toprule
+Component & Setting & Value \\
+\midrule
+MINLP (SCIP 10.0) & time limit per solve & 0.5~s (search), 1--2~s (benchmark, validation) \\
+ & relative gap & $10^{-4}$ \\
+ & minimum mole fraction & $10^{-12}$ \\
+Certificate & payoff tolerance & $10^{-3}\,RT$ \\
+ & invasion tolerance & $-10^{-3}\,RT$ \\
+ & maximum rounds & 6 \\
+ & mutant size & 2\% of the alloy \\
+ & kink pin distance & 0.05 valence electrons \\
+Replicator & step $\Delta t$, steps & 0.25, 4,000 (validation), 3,000 (in the loop) \\
+ & order-parameter relaxation rate & 0.5 \\
+ & starts & 20 (validation), 10 (basin reward), 8 (in the loop) \\
+SAC & hidden layers & 2 $\times$ 256, ReLU \\
+ & learning rate (Adam) & $3\times10^{-4}$ \\
+ & entropy weight & 0.05 \\
+ & updates per evaluation, batch & 20, 32 \\
+ & context & 4-dimensional, $\mathcal{N}(0,I)$, seed 2026, normalized \\
+ & discount & 0 \\
+TPE (Optuna 4.8) & sampler & multivariate \\
+Both & warm-up (random) evaluations & 8 (inverse search), 15 (discovery) \\
+ & evaluations per run & 30 (inverse search), 80 (discovery) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================================
+\snote{Supplementary Note 6: Dataset processing}
+\addcontentsline{toc}{section}{Supplementary Note 6: Dataset processing}
+
+The MPEA dataset\cite{Borg2020} lists 630 distinct formulas. Formulas were parsed into element amounts
+and entries with the same formula were grouped. Each reported microstructure was mapped to a phase family:
+any label containing HCP to HCP; FCC together with BCC or B2 to FCC + BCC; FCC alone to FCC; BCC and/or B2
+to BCC. Labels containing Laves, L1$_2$, $\sigma$, secondary (``Sec.'') or ``Other'' phases were treated
+as out of scope. A formula was excluded if it contained C, B or Si (62 formulas), if all of its entries
+were out of scope (221), if its in-scope entries disagreed with no majority (2) or if an element lacked
+data (1). The remaining \LargeAlloys{} formulas were scored by their majority in-scope family. The ten
+development alloys were removed before the alloys were split 50/50 into training and test sets, stratified
+by family, with random seed 2026.
+
+% =====================================================================================
+\snote{Supplementary Note 7: A richer payoff for 3d/Al alloys---L1$_2$ ordering (negative result)}
+\addcontentsline{toc}{section}{Supplementary Note 7: L1$_2$ ordering (negative result)}
+
+\textbf{Motivation.} On the training split, \CalThreeErrTwoPhase{} of the \CalThreeErrN{} errors for
+3d/Al alloys predicted an FCC + BCC/B2 two-phase state where a single phase was reported. In the model,
+only BCC can order (B2); FCC cannot. We asked whether this asymmetry biases Al-containing alloys towards
+B2, and tested a richer payoff in which every element may also play an L1$_2$-ordered FCC strategy
+(Supplementary Note 2). The extension adds no fitted parameter.
+
+\textbf{Protocol.} The protocol was fixed before the run (script \texttt{calibrate3.py}): the same
+training alloys at $0.85\,T_\mathrm{m}$, the calibrated parameters kept fixed, and adoption only if the
+training accuracy rose by at least three percentage points without losing more than five points of
+certified fraction. The test split would be evaluated only after adoption.
+
+\textbf{Result.} The extended model (M2) reached a training accuracy of \CalThreeMTwoAcc\% against
+\CalThreeMOneAcc\% for the published model (one alloy gained, none lost), with \CalThreeMTwoCert\% and
+\CalThreeMOneCert\% of points certified. An ordered L1$_2$ phase did not appear in the equilibrium of any
+training alloy, and the two Al-containing development alloys kept their FCC + B2 predictions at all nine
+temperatures. The extension was therefore not adopted, and the test split was not evaluated again.
+
+\textbf{Interpretation.} The bond counting of Supplementary Note 2 explains the result. For a strongly
+attracting pair with parameter $W<0$, complete B2 order at the equiatomic composition lowers the pair
+energy from $W/4$ (disordered) to $W/2$ per atom, a gain of $|W|/4$; complete L1$_2$ order at the $A_3B$
+composition lowers it from $3W/16$ to $W/4$, a gain of only $|W|/16$. With
+$W_\mathrm{AlNi}=4\Delta H^\mathrm{mix}_\mathrm{AlNi}\approx-88$~kJ\,mol$^{-1}$ from the liquid
+Miedema enthalpy, B2 is strongly favoured over L1$_2$ wherever Al and Ni (or Co) are both present. The over-prediction of B2 is thus a consequence of using a single,
+liquid-derived pair interaction in every solid phase, not of the missing L1$_2$ strategy. A payoff that
+would fix it needs phase-specific interaction energies for the solid phases---from assessed CALPHAD
+descriptions or first-principles formation energies of ordered compounds---which our data sources do not
+provide. The framework itself needs no change for such a model.
+
+\clearpage
+% =====================================================================================
+\section*{Supplementary Tables}
+\addcontentsline{toc}{section}{Supplementary Tables}
+% generated tables are added here by generate_si_tables.py
+\IfFileExists{generated/si_tables.tex}{\input{generated/si_tables.tex}}{}
+\IfFileExists{generated/si_holdout.tex}{\input{generated/si_holdout.tex}}{}
+
+\bibliographystyle{naturemag}
+\bibliography{refs}
+
+\end{document}

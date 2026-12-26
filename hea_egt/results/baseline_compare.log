@@ -1,0 +1,26 @@
+﻿{
+ "n": 344,
+ "n_ok": 344,
+ "certified": 0.9563953488372093,
+ "cert_accuracy": 0.6947674418604651,
+ "minlp": {
+  "n": 344,
+  "failed": 0,
+  "not_equilibrium": 221,
+  "below_certified": 0,
+  "family_differs": 170,
+  "accuracy": 0.6511627906976745,
+  "mean_time": 0.6386725050072337
+ },
+ "local": {
+  "n": 268,
+  "failed": 76,
+  "not_equilibrium": 98,
+  "below_certified": 0,
+  "family_differs": 58,
+  "accuracy": 0.7761194029850746,
+  "mean_time": 0.3082158796822847
+ },
+ "cert_mean_time": 10.884442133958949
+} 
+[1092s]

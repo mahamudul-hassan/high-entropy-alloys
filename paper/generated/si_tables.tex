@@ -1,0 +1,325 @@
+\begin{table}[H]
+\centering
+\caption{\textbf{Calibration on the training split} ($n=168$ alloys, $0.85\,T_\mathrm{m}$). Stage 1 scanned the structural scale $\lambda$ without the VEC term; stage 2 scanned $\lambda$, the slope $s$ (kJ\,mol$^{-1}$ per valence electron) and the reference $v_0$. $^\ast$Selected parameters (highest training accuracy; ties broken by smaller $|s|$). Accuracy and certified fraction in \%. Stage 1 was recomputed with the final certificate; the certified fractions of stage 2 come from the run used for the selection, made with an earlier version of the certificate (with the final code the selected setting is certified at 95.8\%). Accuracies decide the selection.}
+\label{tab:si_calib}
+\small
+\begin{tabular}{ccccrr}
+\toprule
+Stage & $\lambda$ & $s$ & $v_0$ & Accuracy & Certified \\
+\midrule
+1 & 0 & 0 & -- & 62.5 & 99.4 \\
+1 & 0.25 & 0 & -- & 68.5 & 98.8 \\
+1 & 0.5 & 0 & -- & 70.2 & 97.0 \\
+1 & 0.75 & 0 & -- & 67.3 & 98.2 \\
+1 & 1 & 0 & -- & 64.3 & 98.2 \\
+2 & 0 & -2 & 7.4 & 70.8 & 99.4 \\
+2 & 0 & -2 & 8 & 67.9 & 99.4 \\
+2 & 0 & -5 & 7.4 & 69.6 & 99.4 \\
+2 & 0 & -5 & 8 & 69.6 & 100.0 \\
+2 & 0 & -10 & 7.4 & 65.5 & 100.0 \\
+2 & 0 & -10 & 8 & 67.9 & 99.4 \\
+2 & 0.5 & -2 & 7.4 & 70.8$^\ast$ & 86.3 \\
+2 & 0.5 & -2 & 8 & 69.0 & 83.9 \\
+2 & 0.5 & -5 & 7.4 & 69.0 & 80.4 \\
+2 & 0.5 & -5 & 8 & 63.7 & 86.3 \\
+2 & 0.5 & -10 & 7.4 & 67.3 & 79.2 \\
+2 & 0.5 & -10 & 8 & 58.3 & 83.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Confusion matrices on the test split} ($n=170$). Rows: reported family; columns: predicted family for the game model and for the VEC rule (which never predicts HCP). ``Other'' collects model states outside the four families (for example liquid).}
+\label{tab:si_conf}
+\small
+\begin{tabular}{lr|rrrrr|rrr}
+\toprule
+ & & \multicolumn{5}{c|}{Game model} & \multicolumn{3}{c}{VEC rule} \\ Observed & $n$ & FCC & BCC & F+B & HCP & other & FCC & BCC & F+B \\
+\midrule
+FCC & 39 & 22 & 0 & 17 & 0 & 0 & 26 & 0 & 13 \\
+BCC & 85 & 0 & 55 & 30 & 0 & 0 & 0 & 71 & 14 \\
+FCC+BCC & 41 & 4 & 0 & 37 & 0 & 0 & 7 & 2 & 32 \\
+HCP & 5 & 1 & 3 & 0 & 0 & 1 & 1 & 4 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Error rate by element on the test split.} Fraction of test alloys containing the element whose phase family was mispredicted, for elements present in at least ten test alloys.}
+\label{tab:si_elements}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Element & Alloys & Game model (\%) & VEC rule (\%) \\
+\midrule
+V & 34 & 3 & 12 \\
+Nb & 51 & 4 & 4 \\
+Zr & 42 & 7 & 7 \\
+Ta & 32 & 12 & 9 \\
+Hf & 23 & 13 & 13 \\
+Mo & 42 & 17 & 5 \\
+Ti & 80 & 26 & 14 \\
+Mn & 29 & 31 & 38 \\
+Co & 75 & 36 & 31 \\
+Cu & 38 & 37 & 37 \\
+Al & 97 & 45 & 29 \\
+Fe & 107 & 46 & 32 \\
+Ni & 107 & 48 & 33 \\
+Cr & 98 & 48 & 33 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+{\footnotesize
+\begin{longtable}{llrrlcccc}
+\caption{\textbf{Development alloys at every temperature.} Model equilibrium at the reported composition; certified: passes the best-response certificate; consistent: certified and not above the lowest of 20 replicator end states; margin: invasion margin of the observed phase (units of $RT$; positive means no competing phase can invade it); replicator: starts that reached the observed phase family.}\label{tab:si_known}\\
+\toprule
+Alloy & Observed & $T/T_\mathrm{m}$ & $T$ (K) & Model & Certified & Consistent & Margin & Replicator \\
+\midrule
+\endfirsthead
+\toprule
+Alloy & Observed & $T/T_\mathrm{m}$ & $T$ (K) & Model & Certified & Consistent & Margin & Replicator \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+CoCrFeMnNi & FCC & 0.55 & 991 & FCC & yes & yes & +0.157 & 20/20 \\
+ &  & 0.60 & 1,081 & FCC & yes & yes & +0.158 & 20/20 \\
+ &  & 0.65 & 1,171 & FCC & yes & yes & +0.158 & 20/20 \\
+ &  & 0.70 & 1,261 & FCC & yes & yes & +0.159 & 20/20 \\
+ &  & 0.75 & 1,351 & FCC & yes & yes & +0.159 & 20/20 \\
+ &  & 0.80 & 1,441 & FCC & yes & yes & +0.159 & 20/20 \\
+ &  & 0.85 & 1,531 & FCC & yes & yes & +0.159 & 20/20 \\
+ &  & 0.90 & 1,621 & FCC & yes & yes & +0.159 & 20/20 \\
+ &  & 0.95 & 1,711 & FCC & yes & yes & +0.159 & 20/20 \\
+CoCrFeNi & FCC & 0.55 & 1,029 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.60 & 1,123 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.65 & 1,217 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.70 & 1,310 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.75 & 1,404 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.80 & 1,497 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.85 & 1,591 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.90 & 1,685 & FCC & yes & yes & +0.169 & 20/20 \\
+ &  & 0.95 & 1,778 & FCC & yes & yes & +0.169 & 20/20 \\
+CoCrNi & FCC & 0.55 & 1,041 & FCC & yes & yes & +0.113 & 20/20 \\
+ &  & 0.60 & 1,135 & FCC & yes & yes & +0.110 & 20/20 \\
+ &  & 0.65 & 1,230 & FCC & yes & yes & +0.107 & 20/20 \\
+ &  & 0.70 & 1,324 & FCC & yes & yes & +0.105 & 20/20 \\
+ &  & 0.75 & 1,419 & FCC & yes & yes & +0.103 & 20/20 \\
+ &  & 0.80 & 1,514 & FCC & yes & yes & +0.101 & 20/20 \\
+ &  & 0.85 & 1,608 & FCC & yes & yes & +0.099 & 20/20 \\
+ &  & 0.90 & 1,703 & FCC & yes & yes & +0.098 & 20/20 \\
+ &  & 0.95 & 1,797 & FCC & yes & yes & +0.097 & 20/20 \\
+Al$_{0.3}$CoCrFeNi & FCC & 0.55 & 993 & FCC + B2 & yes & yes & -0.990 & 0/20 \\
+ &  & 0.60 & 1,084 & FCC + B2 & yes & yes & -0.812 & 0/20 \\
+ &  & 0.65 & 1,174 & FCC + B2 & yes & yes & -0.667 & 0/20 \\
+ &  & 0.70 & 1,264 & FCC + B2 & yes & yes & -0.548 & 0/20 \\
+ &  & 0.75 & 1,355 & FCC + B2 & yes & yes & -0.449 & 0/20 \\
+ &  & 0.80 & 1,445 & FCC + B2 & yes & yes & -0.366 & 0/20 \\
+ &  & 0.85 & 1,535 & FCC + B2 & yes & yes & -0.297 & 0/20 \\
+ &  & 0.90 & 1,626 & FCC + B2 & yes & yes & -0.238 & 0/20 \\
+ &  & 0.95 & 1,716 & FCC + B2 & yes & yes & -0.189 & 0/20 \\
+AlCoCrFeNi & BCC+B2 & 0.55 & 926 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.60 & 1,010 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.65 & 1,095 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.70 & 1,179 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.75 & 1,263 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.80 & 1,347 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.85 & 1,431 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.90 & 1,516 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+ &  & 0.95 & 1,600 & FCC + B2 & yes & yes & -0.600 & 0/20 \\
+NbMoTaW & BCC & 0.55 & 1,737 & BCC & yes & yes & +1.212 & 20/20 \\
+ &  & 0.60 & 1,895 & BCC & yes & yes & +1.081 & 20/20 \\
+ &  & 0.65 & 2,053 & BCC & yes & yes & +0.889 & 20/20 \\
+ &  & 0.70 & 2,210 & BCC & yes & yes & +0.722 & 20/20 \\
+ &  & 0.75 & 2,368 & BCC & yes & yes & +0.577 & 20/20 \\
+ &  & 0.80 & 2,526 & BCC & yes & yes & +0.450 & 20/20 \\
+ &  & 0.85 & 2,684 & BCC & yes & yes & +0.338 & 20/20 \\
+ &  & 0.90 & 2,842 & BCC & yes & yes & +0.238 & 20/20 \\
+ &  & 0.95 & 3,000 & BCC & yes & yes & +0.149 & 20/20 \\
+NbMoTaVW & BCC & 0.55 & 1,630 & BCC & yes & yes & +1.105 & 20/20 \\
+ &  & 0.60 & 1,778 & BCC & yes & yes & +0.922 & 20/20 \\
+ &  & 0.65 & 1,926 & BCC & yes & yes & +0.762 & 20/20 \\
+ &  & 0.70 & 2,074 & BCC & yes & yes & +0.622 & 20/20 \\
+ &  & 0.75 & 2,222 & BCC & yes & yes & +0.498 & 20/20 \\
+ &  & 0.80 & 2,370 & BCC & yes & yes & +0.387 & 20/20 \\
+ &  & 0.85 & 2,518 & BCC & yes & yes & +0.287 & 20/20 \\
+ &  & 0.90 & 2,667 & BCC & yes & yes & +0.198 & 20/20 \\
+ &  & 0.95 & 2,815 & BCC & yes & yes & +0.118 & 20/20 \\
+HfNbTaTiZr & BCC & 0.55 & 1,388 & BCC & yes & yes & +0.215 & 20/20 \\
+ &  & 0.60 & 1,514 & BCC & yes & yes & +0.250 & 20/20 \\
+ &  & 0.65 & 1,640 & BCC & yes & yes & +0.272 & 20/20 \\
+ &  & 0.70 & 1,766 & BCC & yes & yes & +0.285 & 20/20 \\
+ &  & 0.75 & 1,892 & BCC & yes & yes & +0.291 & 20/20 \\
+ &  & 0.80 & 2,018 & BCC & yes & yes & +0.266 & 20/20 \\
+ &  & 0.85 & 2,145 & BCC & yes & yes & +0.188 & 20/20 \\
+ &  & 0.90 & 2,271 & BCC & yes & yes & +0.117 & 20/20 \\
+ &  & 0.95 & 2,397 & BCC & yes & yes & +0.050 & 20/20 \\
+HfNbTiZr & BCC & 0.55 & 1,282 & BCC & yes & yes & +0.070 & 20/20 \\
+ &  & 0.60 & 1,399 & BCC & yes & yes & +0.114 & 20/20 \\
+ &  & 0.65 & 1,515 & BCC & yes & yes & +0.145 & 20/20 \\
+ &  & 0.70 & 1,632 & BCC & yes & yes & +0.166 & 20/20 \\
+ &  & 0.75 & 1,748 & BCC & yes & yes & +0.180 & 20/20 \\
+ &  & 0.80 & 1,865 & BCC & yes & yes & +0.188 & 20/20 \\
+ &  & 0.85 & 1,982 & BCC & yes & yes & +0.191 & 20/20 \\
+ &  & 0.90 & 2,098 & BCC & yes & yes & +0.129 & 20/20 \\
+ &  & 0.95 & 2,215 & BCC & yes & yes & +0.063 & 20/20 \\
+DyGdHoTbY & HCP & 0.55 & 929 & HCP & yes & yes & +0.222 & 20/20 \\
+ &  & 0.60 & 1,014 & HCP & yes & yes & +0.182 & 20/20 \\
+ &  & 0.65 & 1,098 & HCP & yes & yes & +0.147 & 20/20 \\
+ &  & 0.70 & 1,182 & HCP & yes & yes & +0.117 & 20/20 \\
+ &  & 0.75 & 1,267 & HCP & yes & yes & +0.091 & 20/20 \\
+ &  & 0.80 & 1,351 & HCP & yes & yes & +0.067 & 20/20 \\
+ &  & 0.85 & 1,436 & HCP & yes & yes & +0.045 & 20/20 \\
+ &  & 0.90 & 1,520 & HCP & yes & yes & +0.025 & 20/20 \\
+ &  & 0.95 & 1,605 & HCP & yes & yes & +0.007 & 9/20 \\
+\end{longtable}
+}
+
+{\scriptsize
+\begin{longtable}{llclrlcc}
+\caption{\textbf{Inverse searches on the development alloys.} Best candidate of each run (30 evaluations) and its independent validation (fresh MINLP solve, 20 new replicator starts). Success requires the target phase at a certified, consistent equilibrium reached from all 20 starts.}\label{tab:si_search}\\
+\toprule
+Alloy & Optimizer & Run & Composition (at.\%) & $T$ (K) & Validated phase & Replicator & Success \\
+\midrule
+\endfirsthead
+\toprule
+Alloy & Optimizer & Run & Composition (at.\%) & $T$ (K) & Validated phase & Replicator & Success \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+Al$_{0.3}$CoCrFeNi & SAC & 0 & Al$_{7}$Co$_{34}$Cr$_{11}$Fe$_{13}$Ni$_{35}$ & 1,472 & FCC & 20/20 & yes \\
+Al$_{0.3}$CoCrFeNi & SAC & 1 & Al$_{5}$Co$_{29}$Cr$_{10}$Fe$_{28}$Ni$_{29}$ & 1,275 & FCC & 20/20 & yes \\
+Al$_{0.3}$CoCrFeNi & SAC & 2 & Al$_{5}$Co$_{27}$Cr$_{8}$Fe$_{26}$Ni$_{33}$ & 1,400 & FCC & 20/20 & yes \\
+Al$_{0.3}$CoCrFeNi & TPE & 0 & Al$_{5}$Co$_{18}$Cr$_{14}$Fe$_{33}$Ni$_{30}$ & 1,551 & FCC & 20/20 & yes \\
+Al$_{0.3}$CoCrFeNi & TPE & 1 & Al$_{5}$Co$_{28}$Cr$_{23}$Fe$_{16}$Ni$_{28}$ & 1,542 & FCC & 20/20 & yes \\
+Al$_{0.3}$CoCrFeNi & TPE & 2 & Al$_{5}$Co$_{32}$Cr$_{11}$Fe$_{20}$Ni$_{32}$ & 1,472 & FCC & 20/20 & yes \\
+AlCoCrFeNi & SAC & 0 & Al$_{34}$Co$_{10}$Cr$_{28}$Fe$_{21}$Ni$_{7}$ & 1,570 & B2 & 20/20 & yes \\
+AlCoCrFeNi & SAC & 1 & Al$_{35}$Co$_{10}$Cr$_{35}$Fe$_{12}$Ni$_{8}$ & 942 & B2 & 20/20 & yes \\
+AlCoCrFeNi & SAC & 2 & Al$_{33}$Co$_{20}$Cr$_{33}$Fe$_{8}$Ni$_{6}$ & 1,515 & B2 & 20/20 & yes \\
+AlCoCrFeNi & TPE & 0 & Al$_{32}$Co$_{5}$Cr$_{30}$Fe$_{26}$Ni$_{6}$ & 1,179 & B2 & 20/20 & yes \\
+AlCoCrFeNi & TPE & 1 & Al$_{35}$Co$_{9}$Cr$_{31}$Fe$_{15}$Ni$_{10}$ & 1,178 & B2 & 20/20 & yes \\
+AlCoCrFeNi & TPE & 2 & Al$_{35}$Co$_{13}$Cr$_{28}$Fe$_{16}$Ni$_{8}$ & 1,417 & B2 & 20/20 & yes \\
+CoCrFeMnNi & SAC & 0 & Co$_{28}$Cr$_{5}$Fe$_{14}$Mn$_{26}$Ni$_{27}$ & 1,193 & FCC & 20/20 & yes \\
+CoCrFeMnNi & SAC & 1 & Co$_{30}$Cr$_{8}$Fe$_{9}$Mn$_{24}$Ni$_{30}$ & 1,493 & FCC & 20/20 & yes \\
+CoCrFeMnNi & SAC & 2 & Co$_{26}$Cr$_{5}$Fe$_{5}$Mn$_{32}$Ni$_{32}$ & 1,192 & FCC & 20/20 & yes \\
+CoCrFeMnNi & TPE & 0 & Co$_{29}$Cr$_{5}$Fe$_{11}$Mn$_{23}$Ni$_{33}$ & 1,701 & FCC & 20/20 & yes \\
+CoCrFeMnNi & TPE & 1 & Co$_{24}$Cr$_{10}$Fe$_{14}$Mn$_{16}$Ni$_{35}$ & 1,007 & FCC & 20/20 & yes \\
+CoCrFeMnNi & TPE & 2 & Co$_{26}$Cr$_{9}$Fe$_{10}$Mn$_{20}$Ni$_{35}$ & 1,058 & FCC & 20/20 & yes \\
+CoCrFeNi & SAC & 0 & Co$_{32}$Cr$_{26}$Fe$_{5}$Ni$_{37}$ & 1,169 & FCC & 19/20 & no \\
+CoCrFeNi & SAC & 1 & Co$_{15}$Cr$_{19}$Fe$_{20}$Ni$_{46}$ & 1,220 & FCC & 20/20 & yes \\
+CoCrFeNi & SAC & 2 & Co$_{5}$Cr$_{16}$Fe$_{45}$Ni$_{34}$ & 1,123 & FCC & 20/20 & yes \\
+CoCrFeNi & TPE & 0 & Co$_{16}$Cr$_{30}$Fe$_{6}$Ni$_{49}$ & 1,294 & FCC & 19/20 & no \\
+CoCrFeNi & TPE & 1 & Co$_{5}$Cr$_{23}$Fe$_{27}$Ni$_{46}$ & 1,600 & FCC & 20/20 & yes \\
+CoCrFeNi & TPE & 2 & Co$_{17}$Cr$_{20}$Fe$_{13}$Ni$_{50}$ & 1,256 & FCC & 20/20 & yes \\
+CoCrNi & SAC & 0 & Co$_{21}$Cr$_{29}$Ni$_{50}$ & 1,047 & FCC & 20/20 & yes \\
+CoCrNi & SAC & 1 & Co$_{26}$Cr$_{26}$Ni$_{49}$ & 1,042 & FCC & 20/20 & yes \\
+CoCrNi & SAC & 2 & Co$_{27}$Cr$_{23}$Ni$_{50}$ & 1,054 & FCC & 20/20 & yes \\
+CoCrNi & TPE & 0 & Co$_{23}$Cr$_{27}$Ni$_{50}$ & 1,115 & FCC & 20/20 & yes \\
+CoCrNi & TPE & 1 & Co$_{19}$Cr$_{31}$Ni$_{50}$ & 1,136 & FCC & 20/20 & yes \\
+CoCrNi & TPE & 2 & Co$_{23}$Cr$_{27}$Ni$_{50}$ & 1,092 & FCC & 20/20 & yes \\
+DyGdHoTbY & SAC & 0 & Dy$_{8}$Gd$_{35}$Ho$_{11}$Tb$_{11}$Y$_{35}$ & 946 & HCP & 20/20 & yes \\
+DyGdHoTbY & SAC & 1 & Dy$_{11}$Gd$_{10}$Ho$_{35}$Tb$_{10}$Y$_{35}$ & 932 & HCP & 20/20 & yes \\
+DyGdHoTbY & SAC & 2 & Dy$_{13}$Gd$_{17}$Ho$_{29}$Tb$_{13}$Y$_{28}$ & 940 & HCP & 20/20 & yes \\
+DyGdHoTbY & TPE & 0 & Dy$_{19}$Gd$_{10}$Ho$_{24}$Tb$_{15}$Y$_{31}$ & 952 & HCP & 20/20 & yes \\
+DyGdHoTbY & TPE & 1 & Dy$_{15}$Gd$_{11}$Ho$_{26}$Tb$_{21}$Y$_{27}$ & 936 & HCP & 20/20 & yes \\
+DyGdHoTbY & TPE & 2 & Dy$_{16}$Gd$_{18}$Ho$_{15}$Tb$_{16}$Y$_{35}$ & 931 & HCP & 20/20 & yes \\
+HfNbTaTiZr & SAC & 0 & Hf$_{22}$Nb$_{18}$Ta$_{17}$Ti$_{27}$Zr$_{16}$ & 1,824 & BCC & 20/20 & yes \\
+HfNbTaTiZr & SAC & 1 & Hf$_{5}$Nb$_{5}$Ta$_{30}$Ti$_{31}$Zr$_{29}$ & 1,398 & BCC & 20/20 & yes \\
+HfNbTaTiZr & SAC & 2 & Hf$_{9}$Nb$_{16}$Ta$_{35}$Ti$_{28}$Zr$_{12}$ & 1,891 & BCC & 20/20 & yes \\
+HfNbTaTiZr & TPE & 0 & Hf$_{10}$Nb$_{18}$Ta$_{34}$Ti$_{32}$Zr$_{6}$ & 1,461 & BCC & 20/20 & yes \\
+HfNbTaTiZr & TPE & 1 & Hf$_{8}$Nb$_{20}$Ta$_{31}$Ti$_{33}$Zr$_{8}$ & 1,601 & BCC & 20/20 & yes \\
+HfNbTaTiZr & TPE & 2 & Hf$_{5}$Nb$_{27}$Ta$_{31}$Ti$_{32}$Zr$_{5}$ & 1,409 & BCC & 20/20 & yes \\
+HfNbTiZr & SAC & 0 & Hf$_{13}$Nb$_{41}$Ti$_{41}$Zr$_{5}$ & 2,017 & BCC & 20/20 & yes \\
+HfNbTiZr & SAC & 1 & Hf$_{6}$Nb$_{24}$Ti$_{45}$Zr$_{25}$ & 1,900 & BCC & 20/20 & yes \\
+HfNbTiZr & SAC & 2 & Hf$_{10}$Nb$_{34}$Ti$_{46}$Zr$_{10}$ & 1,490 & BCC & 20/20 & yes \\
+HfNbTiZr & TPE & 0 & Hf$_{13}$Nb$_{22}$Ti$_{19}$Zr$_{46}$ & 1,932 & BCC & 20/20 & yes \\
+HfNbTiZr & TPE & 1 & Hf$_{5}$Nb$_{42}$Ti$_{48}$Zr$_{5}$ & 1,558 & BCC & 20/20 & yes \\
+HfNbTiZr & TPE & 2 & Hf$_{5}$Nb$_{41}$Ti$_{44}$Zr$_{10}$ & 1,307 & BCC & 20/20 & yes \\
+NbMoTaVW & SAC & 0 & Nb$_{24}$Mo$_{19}$Ta$_{30}$V$_{5}$W$_{22}$ & 1,692 & BCC & 20/20 & yes \\
+NbMoTaVW & SAC & 1 & Nb$_{31}$Mo$_{29}$Ta$_{5}$V$_{8}$W$_{27}$ & 1,689 & BCC & 20/20 & yes \\
+NbMoTaVW & SAC & 2 & Nb$_{24}$Mo$_{26}$Ta$_{22}$V$_{5}$W$_{22}$ & 2,123 & BCC & 20/20 & yes \\
+NbMoTaVW & TPE & 0 & Nb$_{30}$Mo$_{32}$Ta$_{5}$V$_{5}$W$_{28}$ & 1,846 & BCC & 20/20 & yes \\
+NbMoTaVW & TPE & 1 & Nb$_{19}$Mo$_{30}$Ta$_{30}$V$_{5}$W$_{16}$ & 1,867 & BCC & 20/20 & yes \\
+NbMoTaVW & TPE & 2 & Nb$_{29}$Mo$_{19}$Ta$_{19}$V$_{5}$W$_{29}$ & 2,225 & BCC & 20/20 & yes \\
+NbMoTaW & SAC & 0 & Nb$_{36}$Mo$_{26}$Ta$_{15}$W$_{23}$ & 2,390 & BCC & 20/20 & yes \\
+NbMoTaW & SAC & 1 & Nb$_{34}$Mo$_{33}$Ta$_{5}$W$_{28}$ & 2,229 & BCC & 20/20 & yes \\
+NbMoTaW & SAC & 2 & Nb$_{28}$Mo$_{21}$Ta$_{23}$W$_{28}$ & 2,257 & BCC & 20/20 & yes \\
+NbMoTaW & TPE & 0 & Nb$_{43}$Mo$_{32}$Ta$_{5}$W$_{20}$ & 1,977 & BCC & 20/20 & yes \\
+NbMoTaW & TPE & 1 & Nb$_{41}$Mo$_{29}$Ta$_{6}$W$_{25}$ & 2,054 & BCC & 20/20 & yes \\
+NbMoTaW & TPE & 2 & Nb$_{47}$Mo$_{26}$Ta$_{5}$W$_{22}$ & 2,420 & BCC & 20/20 & yes \\
+\end{longtable}
+}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Validated discovery candidates without the Laves-risk penalty.} Best validated composition for each distinct element set, over all runs of both optimizers. Laves: largest element-pair Laves fraction in the MPEA dataset (\%); dataset: the element set occurs in the MPEA dataset.}
+\label{tab:si_disc_free}
+\footnotesize
+\begin{tabular}{lcrrrrrrc}
+\toprule
+Composition (at.\%) & Optimizer & Reward & $\rho$ (g\,cm$^{-3}$) & $T_\mathrm{m}$ (K) & VEC & $\delta$ (\%) & Laves & Dataset \\
+\midrule
+Ti$_{35}$V$_{34}$Cr$_{19}$Zr$_{6}$Mo$_{6}$ & SAC & 2.776 & 5.93 & 2,140 & 4.84 & 5.04 & 41 & no \\
+Ti$_{34}$V$_{27}$Cr$_{11}$Zr$_{7}$Nb$_{21}$ & TPE & 2.768 & 6.21 & 2,214 & 4.70 & 4.92 & 45 & yes \\
+Ti$_{33}$V$_{33}$Zr$_{11}$Nb$_{17}$Mo$_{6}$ & SAC & 2.765 & 6.27 & 2,233 & 4.61 & 4.96 & 24 & yes \\
+Ti$_{25}$V$_{27}$Cr$_{30}$Nb$_{13}$Mo$_{5}$ & TPE & 2.763 & 6.47 & 2,227 & 5.09 & 3.85 & 45 & no \\
+Ti$_{32}$V$_{32}$Cr$_{26}$Mo$_{5}$Ta$_{5}$ & SAC & 2.759 & 6.57 & 2,196 & 4.99 & 3.77 & 54 & no \\
+Ti$_{29}$V$_{27}$Cr$_{27}$Nb$_{12}$Hf$_{5}$ & TPE & 2.753 & 6.67 & 2,198 & 4.93 & 5.09 & 100 & no \\
+Ti$_{30}$V$_{29}$Cr$_{30}$Mo$_{6}$W$_{5}$ & SAC & 2.751 & 6.79 & 2,231 & 5.12 & 3.54 & 48 & no \\
+Ti$_{34}$V$_{33}$Zr$_{12}$Mo$_{16}$Ta$_{6}$ & TPE & 2.745 & 6.85 & 2,268 & 4.70 & 5.11 & 24 & no \\
+Ti$_{30}$V$_{24}$Cr$_{28}$Mo$_{13}$Hf$_{5}$ & SAC & 2.744 & 6.89 & 2,222 & 5.07 & 4.94 & 100 & no \\
+Ti$_{34}$V$_{31}$Cr$_{5}$Nb$_{24}$Ta$_{6}$ & SAC & 2.743 & 6.90 & 2,300 & 4.71 & 3.28 & 54 & no \\
+Ti$_{32}$Cr$_{6}$Zr$_{17}$Nb$_{15}$Mo$_{30}$ & SAC & 2.727 & 7.19 & 2,393 & 4.86 & 5.10 & 45 & no \\
+Ti$_{28}$V$_{24}$Zr$_{22}$Nb$_{22}$Hf$_{5}$ & TPE & 2.727 & 6.77 & 2,246 & 4.46 & 6.05 & 24 & yes \\
+Ti$_{31}$V$_{13}$Zr$_{20}$Nb$_{27}$Ta$_{8}$ & TPE & 2.718 & 7.24 & 2,340 & 4.48 & 5.10 & 24 & yes \\
+Ti$_{33}$V$_{24}$Nb$_{20}$Mo$_{13}$W$_{9}$ & TPE & 2.682 & 7.82 & 2,456 & 4.90 & 2.67 & 31 & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Validated discovery candidates with the Laves-risk penalty.} Best validated composition for each distinct element set, over all runs of both optimizers. Laves: largest element-pair Laves fraction in the MPEA dataset (\%); dataset: the element set occurs in the MPEA dataset.}
+\label{tab:si_disc_lc}
+\footnotesize
+\begin{tabular}{lcrrrrrrc}
+\toprule
+Composition (at.\%) & Optimizer & Reward & $\rho$ (g\,cm$^{-3}$) & $T_\mathrm{m}$ (K) & VEC & $\delta$ (\%) & Laves & Dataset \\
+\midrule
+Ti$_{34}$V$_{19}$Zr$_{17}$Nb$_{22}$Mo$_{9}$ & TPE & 2.757 & 6.52 & 2,279 & 4.58 & 5.16 & 24 & yes \\
+Ti$_{32}$V$_{34}$Zr$_{7}$Nb$_{21}$Hf$_{5}$ & SAC & 2.751 & 6.64 & 2,239 & 4.56 & 5.12 & 24 & yes \\
+Ti$_{31}$V$_{24}$Zr$_{10}$Nb$_{29}$Ta$_{6}$ & TPE & 2.734 & 7.02 & 2,329 & 4.58 & 4.58 & 24 & yes \\
+Ti$_{33}$Zr$_{33}$Nb$_{23}$Mo$_{5}$Ta$_{6}$ & TPE & 2.733 & 7.02 & 2,312 & 4.39 & 5.05 & 13 & yes \\
+Ti$_{29}$V$_{32}$Nb$_{27}$Mo$_{7}$Hf$_{5}$ & SAC & 2.731 & 7.12 & 2,331 & 4.72 & 4.07 & 22 & yes \\
+Ti$_{28}$V$_{27}$Zr$_{18}$Mo$_{21}$Ta$_{5}$ & SAC & 2.723 & 7.11 & 2,314 & 4.75 & 5.75 & 24 & no \\
+Ti$_{27}$V$_{32}$Nb$_{27}$Mo$_{9}$Ta$_{5}$ & SAC & 2.720 & 7.32 & 2,391 & 4.82 & 2.88 & 22 & yes \\
+Ti$_{32}$V$_{21}$Zr$_{11}$Mo$_{30}$Hf$_{6}$ & TPE & 2.716 & 7.33 & 2,333 & 4.81 & 5.38 & 24 & no \\
+Ti$_{31}$Zr$_{20}$Nb$_{31}$Mo$_{9}$Hf$_{9}$ & SAC & 2.703 & 7.52 & 2,367 & 4.49 & 4.96 & 13 & yes \\
+V$_{18}$Zr$_{31}$Nb$_{32}$Mo$_{12}$Hf$_{6}$ & TPE & 2.627 & 7.97 & 2,453 & 4.74 & 6.44 & 24 & no \\
+V$_{33}$Zr$_{9}$Nb$_{26}$Mo$_{26}$Ta$_{6}$ & SAC & 2.596 & 8.62 & 2,582 & 5.17 & 4.75 & 24 & no \\
+Ti$_{30}$V$_{24}$Nb$_{19}$Hf$_{22}$Ta$_{5}$ & SAC & 2.587 & 8.58 & 2,342 & 4.48 & 5.74 & 22 & no \\
+Ti$_{26}$V$_{27}$Mo$_{23}$Hf$_{7}$Ta$_{16}$ & SAC & 2.537 & 9.09 & 2,486 & 4.90 & 4.31 & 21 & no \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Certified equilibrium versus uncertified solvers on the same model} (all 344 benchmark alloys, $0.85\,T_\mathrm{m}$). Failed: no mass-balanced state returned; off-equilibrium: Gibbs energy above the certified state by more than $10^{-4}RT$; family changed: predicted phase family differs from the certified one. Accuracy against the reported family, overall and by reported family (\%), is computed over the alloys each method solved. Time: mean wall time per alloy (s).}
+\label{tab:si_baseline}
+\footnotesize
+\begin{tabular}{lrrrrr|rrrr|r}
+\toprule
+Method & Failed & Solved & Off-eq. & Changed & Acc. & FCC & BCC & F+B & HCP & Time \\
+\midrule
+Certified (this work) & 0 & 344 & -- & -- & 69.5 & 56 & 68 & 94 & 0 & 10.9 \\
+Single MINLP solve & 0 & 344 & 221 (64\%) & 170 & 65.1 & 96 & 85 & 0 & 11 & 0.6 \\
+Local minimization & 76 & 268 & 98 (37\%) & 58 & 77.6 & 93 & 89 & 43 & 0 & 0.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

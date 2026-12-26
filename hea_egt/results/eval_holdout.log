@@ -1,0 +1,89 @@
+124 scorable rows, skipped (missing element data): []
+resumed 0; 248 evaluations to go
+[   11s] 5/248 | model@T acc so far 1.000 (n=3)
+[   13s] 10/248 | model@T acc so far 1.000 (n=5)
+[   80s] 15/248 | model@T acc so far 0.875 (n=8)
+[   91s] 20/248 | model@T acc so far 0.800 (n=10)
+[  155s] 25/248 | model@T acc so far 0.692 (n=13)
+[  155s] 30/248 | model@T acc so far 0.667 (n=15)
+[  159s] 35/248 | model@T acc so far 0.611 (n=18)
+[  194s] 40/248 | model@T acc so far 0.650 (n=20)
+[  196s] 45/248 | model@T acc so far 0.696 (n=23)
+[  196s] 50/248 | model@T acc so far 0.720 (n=25)
+[  196s] 55/248 | model@T acc so far 0.750 (n=28)
+[  196s] 60/248 | model@T acc so far 0.733 (n=30)
+[  196s] 65/248 | model@T acc so far 0.697 (n=33)
+[  262s] 70/248 | model@T acc so far 0.714 (n=35)
+[  262s] 75/248 | model@T acc so far 0.737 (n=38)
+[  262s] 80/248 | model@T acc so far 0.750 (n=40)
+[  262s] 85/248 | model@T acc so far 0.721 (n=43)
+[  262s] 90/248 | model@T acc so far 0.733 (n=45)
+[  283s] 95/248 | model@T acc so far 0.750 (n=48)
+[  289s] 100/248 | model@T acc so far 0.760 (n=50)
+[  390s] 105/248 | model@T acc so far 0.736 (n=53)
+[  494s] 110/248 | model@T acc so far 0.745 (n=55)
+[  494s] 115/248 | model@T acc so far 0.759 (n=58)
+[  494s] 120/248 | model@T acc so far 0.767 (n=60)
+[  494s] 125/248 | model@T acc so far 0.762 (n=63)
+[  494s] 130/248 | model@T acc so far 0.754 (n=65)
+[  494s] 135/248 | model@T acc so far 0.750 (n=68)
+[  496s] 140/248 | model@T acc so far 0.743 (n=70)
+[  496s] 145/248 | model@T acc so far 0.753 (n=73)
+[  496s] 150/248 | model@T acc so far 0.760 (n=75)
+[  497s] 155/248 | model@T acc so far 0.769 (n=78)
+[  498s] 160/248 | model@T acc so far 0.775 (n=80)
+[  499s] 165/248 | model@T acc so far 0.783 (n=83)
+[  500s] 170/248 | model@T acc so far 0.788 (n=85)
+[  501s] 175/248 | model@T acc so far 0.795 (n=88)
+[  503s] 180/248 | model@T acc so far 0.800 (n=90)
+[  504s] 185/248 | model@T acc so far 0.806 (n=93)
+[  506s] 190/248 | model@T acc so far 0.800 (n=95)
+[  578s] 195/248 | model@T acc so far 0.806 (n=98)
+[  578s] 200/248 | model@T acc so far 0.810 (n=100)
+[  578s] 205/248 | model@T acc so far 0.816 (n=103)
+[  578s] 210/248 | model@T acc so far 0.819 (n=105)
+[  578s] 215/248 | model@T acc so far 0.824 (n=108)
+[  584s] 220/248 | model@T acc so far 0.827 (n=110)
+[  584s] 225/248 | model@T acc so far 0.832 (n=113)
+[  584s] 230/248 | model@T acc so far 0.835 (n=115)
+[  586s] 235/248 | model@T acc so far 0.839 (n=118)
+[  586s] 240/248 | model@T acc so far 0.825 (n=120)
+[  649s] 245/248 | model@T acc so far 0.829 (n=123)
+[  649s] 248/248 | model@T acc so far 0.823 (n=124)
+
+== PRIMARY: tier A+B, new compositions (n=92)
+  model @ anneal T   0.793  [0.700, 0.864]
+  model @ 0.85 Tm    0.804  [0.712, 0.873]
+  VEC rule           0.761  [0.664, 0.836]
+  random forest      0.793  [0.700, 0.864]
+  certified 0.946;  McNemar vs VEC {'model_only': 7, 'baseline_only': 4, 'p': np.float64(0.548828125)};  vs RF {'model_only': 9, 'baseline_only': 9, 'p': np.float64(1.0)}
+
+== tier A, new compositions (n=31)
+  model @ anneal T   0.710  [0.534, 0.839]
+  model @ 0.85 Tm    0.677  [0.501, 0.814]
+  VEC rule           0.742  [0.568, 0.863]
+  random forest      0.581  [0.408, 0.736]
+  certified 0.968;  McNemar vs VEC {'model_only': 2, 'baseline_only': 3, 'p': np.float64(1.0)};  vs RF {'model_only': 8, 'baseline_only': 4, 'p': np.float64(0.3876953125)}
+
+== tier A+B, all rows (n=124)
+  model @ anneal T   0.823  [0.746, 0.880]
+  model @ 0.85 Tm    0.831  [0.755, 0.886]
+  VEC rule           0.815  [0.737, 0.873]
+  random forest      0.806  [0.728, 0.866]
+  certified 0.952;  McNemar vs VEC {'model_only': 7, 'baseline_only': 6, 'p': np.float64(1.0)};  vs RF {'model_only': 13, 'baseline_only': 11, 'p': np.float64(0.8388197422027588)}
+
+== new, refractory-type (no Fe/Co/Ni/Cu/Mn) (n=47)
+  model @ anneal T   0.979  [0.889, 0.996]
+  model @ 0.85 Tm    0.979  [0.889, 0.996]
+  VEC rule           0.979  [0.889, 0.996]
+  random forest      0.979  [0.889, 0.996]
+  certified 0.915;  McNemar vs VEC {'model_only': 0, 'baseline_only': 0, 'p': 1.0};  vs RF {'model_only': 0, 'baseline_only': 0, 'p': 1.0}
+
+== new, 3d-type (contains Fe/Co/Ni/Cu/Mn) (n=45)
+  model @ anneal T   0.600  [0.455, 0.730]
+  model @ 0.85 Tm    0.622  [0.476, 0.749]
+  VEC rule           0.533  [0.391, 0.671]
+  random forest      0.600  [0.455, 0.730]
+  certified 0.978;  McNemar vs VEC {'model_only': 7, 'baseline_only': 4, 'p': np.float64(0.548828125)};  vs RF {'model_only': 9, 'baseline_only': 9, 'p': np.float64(1.0)}
+
+per composition (new, majority over conditions): 0.852  (n=61)

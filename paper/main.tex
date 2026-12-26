@@ -1,0 +1,958 @@
+% npj Computational Materials -- Article, initial submission
+% Structure follows the journal guide: Title, Authors, Abstract, Introduction, Results,
+% Discussion, Methods, Data availability, Code availability, References, Acknowledgements,
+% Author contributions, Competing interests, Figure legends (with figures embedded), Tables.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}\onehalfspacing
+\usepackage[mathlines,switch]{lineno}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[labelfont=bf,labelsep=colon,font=small,justification=justified,singlelinecheck=false]{caption}
+\captionsetup[figure]{name=Fig.}
+\usepackage[super,sort&compress,comma]{natbib}
+\usepackage{xcolor}
+\definecolor{npjblue}{HTML}{257DE0}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\usepackage{algorithm}
+\usepackage[noend]{algpseudocode}
+\algrenewcommand\algorithmicrequire{\textbf{Input:}}
+\algrenewcommand\algorithmicensure{\textbf{Output:}}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+\newcommand{\methodhead}[1]{\par\medskip\noindent\textbf{#1}\quad\ignorespaces}
+
+\input{generated/stats.tex}
+\input{generated/stats_extra.tex}
+
+\begin{document}
+\linenumbers
+
+\begin{center}
+{\LARGE\bfseries Elements as players: a certified game-theoretic framework for phase prediction and discovery of refractory high-entropy alloys\par}
+\vspace{10pt}
+{\large Mahamudul Hassan Siddique\par}
+\vspace{4pt}
+{\small Department of Industrial and Production Engineering, Bangladesh University of Engineering and
+Technology (BUET), Dhaka 1000, Bangladesh. e-mail: hassansiddique632@gmail.com;
+ORCID: \href{https://orcid.org/0009-0009-3868-1861}{0009-0009-3868-1861}\par}
+\end{center}
+
+\begin{abstract}
+\noindent
+We cast Gibbs-energy minimization in multi-principal-element alloys as a potential game: elements are
+players, crystal structures are strategies and payoffs are negative chemical potentials. A mixed-integer
+nonlinear program finds the equilibrium, a best-response test certifies it and replicator dynamics check it. Without the certificate, a single solve missed the
+model's equilibrium for \BaseMinlpNonEqPct\% of benchmark alloys. On a pre-registered hold-out of \HoN{}
+heat-treated conditions of \HoComp{} alloys published since 2021, the frozen model predicted the observed
+phase family for \HoModel\% (95\% confidence interval \HoModelCI\%), against \HoVEC\% for the
+valence-electron-concentration rule, with \HoRefrModel\% for refractory and \HoTdModel\% for 3d/Al alloys.
+Richer payoffs did not remove the remaining errors, which lie in the thermodynamic model, not the solver. A Laves-risk score constrained a discovery search that
+proposed six new single-phase body-centred cubic refractory compositions.
+\end{abstract}
+
+% =====================================================================================
+\section*{Introduction}
+
+High-entropy alloys (HEAs), or multi-principal-element alloys, combine four or more elements in
+near-equal proportions and open a composition space far larger than that of conventional
+alloys\cite{Miracle2016,George2019,ZhangY2013}. Whether a composition forms a single solid solution or a
+mixture of solutions and intermetallic compounds decides most of its properties, so phase prediction is
+the first step of HEA design\cite{Pickering2016,LiuX2022}. Three families of methods are used. Empirical
+descriptors such as the atomic-size mismatch $\delta$, the mixing enthalpy, the parameter $\Omega$ and the
+valence electron concentration (VEC) are fast but give only coarse phase
+classes\cite{ZhangY2008,Yang2012,Guo2011PNS,Guo2011JAP,Poletti2014,Singh2013}. CALPHAD calculations are
+the standard for multicomponent equilibria, but they depend on assessed databases that are incomplete for
+many HEA systems\cite{ChenHL2017,Zeng2021,ZhuS2025}. Machine-learning classifiers trained on reported
+microstructures reach good accuracy on their training distributions, but they are not thermodynamic
+models and cannot report whether a predicted state is
+stable\cite{Huang2019,Pei2020,Risal2021,ZhangY2013}. Inverse design of HEAs has been demonstrated with
+Bayesian optimization and active learning on top of such predictors\cite{Rao2022,Wen2019,Khatamsaz2023,Sulley2024,Paramore2025}.
+
+Equilibrium calculations face a common numerical difficulty: the Gibbs energy of a multicomponent,
+multiphase system is non-convex, so a local minimizer can return a metastable state without any warning,
+and the number of candidate phase sets grows combinatorially with the number of
+elements\cite{ChenHL2017,AbuOdeh2018}. In recent work on production systems we showed that the equilibria
+of high-dimensional evolutionary games, which are analytically intractable, can be computed by an outer
+optimizer that searches the game parameters, an inner solver that finds the equilibrium, and an
+independent replicator-dynamics check\cite{Siddique2026}. Phase equilibrium has the same structure. If each
+element is a player whose strategies are the available crystal structures and whose payoff is its negative
+chemical potential, the total Gibbs energy is a potential function of the game. Nash equilibria of the game
+are then the Karush--Kuhn--Tucker points of Gibbs minimization, and evolutionarily stable states are
+strict local minima of the Gibbs energy that replicator dynamics reach and keep\cite{Hofbauer2003,Sandholm2010,MartinezPiazuelo2022,Martins2025}.
+This view gives two tools that a plain minimizer does not have: a certificate that a computed state cannot
+be invaded by any competing phase, and an independent dynamical check of the same model.
+
+Here we build this framework for HEAs and test it at two levels that we keep separate throughout.
+\emph{Framework--model consistency} asks whether the solver returns the true equilibrium of the
+thermodynamic model it is given; for an exact method this should approach 100\%. \emph{Model--experiment
+accuracy} asks whether that equilibrium matches the phases observed in the laboratory; this is limited by
+the thermodynamic model, not by the solver. We use a transparent model built from SGTE unary
+data\cite{Dinsdale1991}, Miedema-type mixing and structural energies\cite{deBoer1988,Takeuchi2005} and a
+sublattice treatment of B2 ordering, calibrate three of its parameters on a training split of a public
+dataset of reported microstructures\cite{Borg2020}, and report accuracy on a held-out split against the
+VEC rule\cite{Guo2011JAP}. We then freeze the model and test it once, under a protocol written in advance,
+on an independent hold-out of heat-treated alloys compiled from the recent literature, and we test whether
+physically richer payoffs improve it. Because the model has no reliable description of Laves phases, the main
+competitors of body-centred cubic (BCC) solid solutions in refractory
+HEAs\cite{Zareipour2024,Muller2020,Coury2018}, we add a data-driven Laves-risk score and use the
+framework to search for new single-phase BCC refractory HEAs\cite{XiongW2022,LiG2025,GaoT2024}.
+
+% =====================================================================================
+\section*{Results}
+
+\subsection*{Alloy phase selection as a potential game}
+
+Fig.~\ref{fig:framework} shows the framework. For an alloy with elements $i=1,\dots,k$ and overall
+composition $\mathbf{c}$ at temperature $T$, each element distributes its atoms over six candidate
+phases $p$: liquid, FCC, a second FCC, HCP, BCC and a second BCC. The
+duplicated FCC and BCC strategies allow miscibility gaps, and each BCC phase carries a two-sublattice order
+parameter so that it can be disordered (A2) or ordered (B2). The payoff of element $i$ in phase $p$ is
+$\pi_{ip}=-\mu_{ip}/RT$, where $\mu_{ip}$ is its chemical potential in that phase, and the potential of the
+game is $\Phi=-G/RT$. An inner mixed-integer nonlinear program (MINLP) minimizes $G$ with one binary
+variable per phase and the Gibbs phase rule as a constraint. Its solution is then certified as a game
+equilibrium: every element must have equal payoffs in all phases it uses, and no phase that is absent may
+be invadable by a group of mutant atoms of any composition (the tangent-plane criterion). If a certificate
+fails, the invading state is added as a new starting point and the MINLP is solved again. Finally,
+exponential replicator dynamics are run from 20 random starting profiles as an independent solver of the
+same model. An outer optimizer---a soft actor--critic (SAC) agent\cite{Haarnoja2018} with a fixed context
+vector, as in our earlier framework\cite{Siddique2026}, or the tree-structured Parzen estimator
+(TPE)\cite{Bergstra2011,Akiba2019}---proposes compositions and temperatures and receives a reward that
+states whether the certified equilibrium matches the design target (Methods).
+
+\begin{figure}[t]
+\centering
+\makebox[\linewidth][c]{%
+\begin{tikzpicture}[font=\sffamily\footnotesize,
+  box/.style={draw=black!70, line width=1pt, rounded corners=2pt, align=center, inner sep=4pt, text width=#1},
+  box/.default=3.2cm,
+  arr/.style={-{Stealth[length=2.2mm,width=1.8mm]}, line width=1pt, draw=black!75}]
+\node[box=3.0cm, fill=npjblue!10] (outer) at (0,0)
+  {\textbf{Outer optimizer}\\SAC (fixed context,\\$\gamma=0$) or TPE};
+\node[box=3.5cm] (minlp) at (5.3,0)
+  {\textbf{Inner MINLP (SCIP)}\\$\min G$ over phase amounts $N_p$, compositions $\mathbf{y}_p$ and binaries $z_p$};
+\node[box=3.5cm] (cert) at (10.2,0)
+  {\textbf{Best-response certificate}\\equal payoffs in used phases; no invading phase};
+\node[box=4.6cm] (game) at (5.3,-2.55)
+  {\textbf{Alloy as a potential game}\\players: elements $i$; strategies: phases $p$\\payoff $\pi_{ip}=-\mu_{ip}/RT$; potential $\Phi=-G/RT$};
+\node[box=3.5cm] (rep) at (10.2,-2.55)
+  {\textbf{Replicator check}\\20 random starts;\\consistent if $G_{\mathrm{MINLP}}\le\min G_{\mathrm{rep}}$};
+\node[box=3.0cm, fill=npjblue!10] (rew) at (0,-2.55)
+  {\textbf{Reward $r(\theta)$}\\phase score, invasion margin, formability, basin fraction (+ density, Laves risk)};
+\draw[arr] (outer) -- node[above]{$\theta=(\mathbf{c},T)$} (minlp);
+\draw[arr] (minlp) -- node[above]{state} (cert);
+\draw[arr] (cert.north) -- ++(0,0.45) -| node[pos=0.25,above]{invader found: add as start, re-solve} (minlp.north);
+\draw[arr, dashed] (game) -- node[right]{defines $G$, $\mu$} (minlp);
+\draw[arr] (cert) -- node[right]{certified} (rep);
+\draw[arr] (rep.south) -- ++(0,-0.45) -| node[pos=0.25,below]{validated equilibrium and basin fraction} (rew.south);
+\draw[arr] (rew) -- node[left]{feedback} (outer);
+\end{tikzpicture}}
+\caption{\textbf{The certified evolutionary-game framework.} The outer optimizer proposes a composition
+$\mathbf{c}$ and temperature $T$ (and, in discovery mode, the element set). The inner game has the elements
+as players and the candidate phases (liquid, two FCC, HCP and two BCC strategies, BCC with an A2/B2 order
+parameter) as strategies; the payoff of an element in a phase is its negative chemical potential, so the
+total Gibbs energy $G$ is the potential of the game. A mixed-integer nonlinear program (MINLP) minimizes
+$G$; a best-response certificate checks equal payoffs across the phases each element uses and the absence
+of any invading phase (tangent-plane test); a failed certificate seeds a new MINLP start. Exponential
+replicator dynamics from 20 random profiles check the certified state independently. The reward returned
+to the optimizer states whether the certified equilibrium matches the target phase and how robustly it does
+so. SAC, soft actor--critic with one fixed context vector and discount $\gamma=0$; TPE, tree-structured
+Parzen estimator.}
+\label{fig:framework}
+\end{figure}
+
+Fig.~\ref{fig:flow} gives the same procedure as a step-by-step flow chart, from the input alloy to a
+certified, validated equilibrium, and shows how prediction mode and discovery mode share the inner loop.
+The four algorithms that implement it are listed in the Appendix.
+
+\begin{figure}[p]
+\centering
+\makebox[\linewidth][c]{%
+\begin{tikzpicture}[font=\sffamily\scriptsize, node distance=4mm,
+  proc/.style={draw=black!70, line width=0.8pt, rounded corners=2pt, align=center, inner sep=3pt, text width=5.0cm, fill=white},
+  term/.style={draw=black!70, line width=0.8pt, rounded corners=7pt, align=center, inner sep=3pt, text width=5.0cm, fill=npjblue!12},
+  dec/.style={draw=black!70, line width=0.8pt, diamond, aspect=2.4, align=center, inner sep=0.5pt, text width=2.5cm, fill=black!4},
+  side/.style={draw=black!70, line width=0.8pt, rounded corners=2pt, align=center, inner sep=3pt, text width=3.2cm, fill=white},
+  arr/.style={-{Stealth[length=2mm,width=1.6mm]}, line width=0.8pt, draw=black!75}]
+\node[term] (in) {\textbf{Input} $\theta=(\mathbf{c},T)$ and element set\\(user, or proposed by the outer optimizer)};
+\node[proc, below=of in] (game) {\textbf{Build the game}: players = elements $i$;\\strategies = LIQ, FCC, FCC\#2, HCP, BCC (A2/B2), BCC\#2;\\payoff $\pi_{ip}=-\mu_{ip}/RT$ from $G$ (SGTE + Miedema + structural + VEC + B2)};
+\node[proc, below=of game] (minlp) {\textbf{Inner MINLP} (SCIP): $\min G$ with binaries $z_p$,\\mass balance, phase rule $\sum z_p\le k$; warm starts};
+\node[proc, below=of minlp] (pol) {\textbf{Local polish} (SLSQP; kink pinning on the structural curve)};
+\node[dec, below=5mm of pol] (eq) {equal payoffs in used phases?};
+\node[dec, below=6mm of eq] (inv) {no phase can invade ($D_q\ge0$)?};
+\node[proc, below=6mm of inv] (cert) {\textbf{Certified equilibrium} (Nash state of the potential game)};
+\node[proc, below=of cert] (rep) {\textbf{Replicator check}: 20 random starts;\\consistent if $G_\mathrm{MINLP}\le\min G_\mathrm{rep}$};
+\node[proc, below=of rep] (cls) {\textbf{Phase family} from phases $\ge5\%$ (XRD detection rule); invasion margin; basin fraction};
+\node[dec, below=5mm of cls] (mode) {discovery mode?};
+\node[term, below=6mm of mode] (out) {\textbf{Prediction}: certified phases, amounts, compositions};
+% side branch: re-solve
+\node[side, right=9mm of inv] (seed) {add invading composition and replicator end states as MINLP starts};
+\node[dec, above=6mm of seed] (rounds) {round $<6$?};
+\node[side, right=9mm of cert] (unc) {report \textbf{uncertified}\\(not counted as correct)};
+% discovery branch
+\node[side, left=9mm of cls] (rew) {\textbf{Reward} $r=\phi+0.5\tanh(m/0.05)+0.3F+0.5B$\\(+ density, $-$Laves risk)};
+\node[side, above=6mm of rew] (opt) {\textbf{Outer optimizer} (TPE or SAC) proposes next $\theta$};
+\node[dec] (budget) at (rew |- mode) {budget spent?};
+\node[side, below=6mm of budget] (val) {\textbf{Independent validation}: fresh replicator seeds, two temperatures, $\Omega$, $\delta$, Laves risk $\to$ candidates for synthesis};
+\draw[arr] (in) -- (game); \draw[arr] (game) -- (minlp); \draw[arr] (minlp) -- (pol); \draw[arr] (pol) -- (eq);
+\draw[arr] (eq) -- node[right]{yes} (inv); \draw[arr] (inv) -- node[right]{yes} (cert);
+\draw[arr] (cert) -- (rep); \draw[arr] (rep) -- (cls); \draw[arr] (cls) -- (mode);
+\draw[arr] (mode) -- node[right]{no} (out);
+\draw[arr] (eq.east) -| node[pos=0.25,above]{no} (rounds.north);
+\draw[arr] (inv.east) -- node[above]{no} (seed.west);
+\draw[arr] (rounds.south) -- node[right]{yes} (seed.north);
+\draw[arr] (seed.east) -- ++(0.35,0) |- node[pos=0.25,right]{re-solve} (minlp.east);
+\draw[arr] (rounds.east) -- ++(0.6,0) |- node[pos=0.3,right]{no} (unc.east);
+\draw[arr] (mode.west) -- node[above]{yes} (budget.east);
+\draw[arr] (budget.north) -- node[right]{no} (rew.south);
+\draw[arr] (rew) -- (opt);
+\draw[arr] (opt.north) |- (in.west);
+\draw[arr] (budget.west) -- ++(-0.3,0) |- node[pos=0.25,left]{yes} (val.west);
+\end{tikzpicture}}
+\caption{\textbf{Flow chart of the framework.} Centre column: the inner certified-equilibrium loop used in
+every evaluation (Algorithms~\ref{alg:cert}--\ref{alg:rep}). A state is certified only if every element
+has equal payoffs in all phases it uses and no absent phase can invade it (tangent-plane test); otherwise
+the invading composition and replicator end states are added as new MINLP starts, for up to six rounds,
+after which the point is reported as uncertified. The phase family is read from phases of at least 5 mol\%
+(XRD detection rule). Left: discovery mode, in which the reward of the certified state is returned to the
+outer optimizer (Algorithm~\ref{alg:outer}) and the best candidates are validated independently after the
+budget is spent.}
+\label{fig:flow}
+\end{figure}
+
+\subsection*{The solver reproduces the equilibria of the model}
+
+We first asked whether the framework returns the true equilibrium of the model it is given. A point is
+counted as consistent if the MINLP state is certified and its Gibbs energy is not higher (within
+$10^{-6}RT$) than that of every end state of 20 replicator runs from random profiles. For ten development
+alloys covering FCC, BCC, B2-containing and HCP HEAs (Table~\ref{tab:known}), each evaluated at nine
+temperatures between $0.55$ and $0.95$ of its rule-of-mixtures melting point $T_\mathrm{m}$, all
+\ConsKnown{} points were consistent. Reaching this required three refinements of the certificate that we
+report because they are generic to piecewise-linear Gibbs models: equal-payoff tests that use subgradients
+where a phase sits on a kink of the structural-energy curve, a local polish restricted to the active
+segment of that curve, and joint rather than per-phase estimation of reference chemical potentials
+(Methods and Supplementary Notes 3 and 4). Without them, the certificate either rejected true equilibria at kinks or accepted states that
+were not equilibria.
+
+On a larger benchmark of \LargeAlloys{} alloys from a public dataset of reported
+microstructures\cite{Borg2020}, each evaluated at four temperatures, \ConsLarge{} points
+(\ConsLargePct\%) were certified. The remaining points were not shown to be wrong; the certificate could
+not be closed within the iteration limit, and they are reported as uncertified rather than counted as
+correct. In the inverse searches described below, all \ConsSearch{} final candidates were consistent.
+
+\subsection*{What the certificate adds}
+
+To measure what certification contributes, we solved the same model for all \BaseN{} benchmark alloys
+at $0.85\,T_\mathrm{m}$ in three ways (Supplementary Table 9): with the full certified procedure; with a
+single MINLP solve under the same time limit but without polish, certificate or best-response loop; and
+with one local Gibbs minimization from the homogeneous state, as a standard local equilibrium solver would
+do. The certified state never had a higher Gibbs energy than either alternative. The single MINLP solve
+stopped above the model's equilibrium for \BaseMinlpNonEq{} alloys (\BaseMinlpNonEqPct\%; median excess
+\BaseMinlpExcess\,$RT$), and its predicted phase family differed from the certified one for
+\BaseMinlpFamDiff{} alloys (\BaseMinlpFamDiffPct\%). The local minimization did not converge to a
+mass-balanced state for \BaseLocalFail{} alloys; of the remaining \BaseLocalN, \BaseLocalNonEq{}
+(\BaseLocalNonEqPct\%) were not at the equilibrium and \BaseLocalFamDiff{} (\BaseLocalFamDiffPct\%)
+changed phase family. Almost every change was a missed B2 phase: the certified state contained B2 and
+the uncertified one did not in \BaseMinlpMissBtwo{} of the \BaseMinlpFamDiff{} and \BaseLocalMissBtwo{} of the
+\BaseLocalFamDiff{} cases.
+
+These solver errors do not move the accuracy against experiment in one direction. Where the single
+MINLP solve and the certified state disagreed, the experiment sided with the certified state
+\BaseMinlpDiffCertWin{} times and with the uncertified one \BaseMinlpDiffBaseWin{} times; the local
+minimizer reached \BaseLocalAcc\% on the alloys where it converged, against \BaseLocalCertAccSame\% for the
+certified states of the same alloys. Because the model over-predicts B2 in 3d/Al alloys (below), a solver
+that misses the B2 phase can look as accurate as one that finds it. Without certification, therefore,
+about half of the predictions describe the solver rather than the model, and accuracy figures cannot be used
+to judge or improve the model. The certificate costs about \BaseCertTime~s per point against
+\BaseMinlpTime~s for a single solve.
+
+\subsection*{Development alloys and inverse search}
+
+Table~\ref{tab:known} compares the model equilibria with the observed phases of the ten development
+alloys (results at every temperature are given in Supplementary Table 5). The model reproduces the observed phase family for \KnownMatch{} alloys: FCC for CoCrFeMnNi,
+CoCrFeNi and CoCrNi, BCC for the four refractory alloys and HCP for DyGdHoTbY. It fails for
+Al$_{0.3}$CoCrFeNi (observed FCC, predicted FCC + B2) and AlCoCrFeNi (observed BCC + B2, predicted FCC + B2),
+at every temperature. These are errors of the model, not of the solver: both points are certified and
+agree with the replicator end states. Two calibration choices were made on these alloys and are therefore
+not independent tests: the FCC Miedema structural curve is used for HCP (variant M1, chosen after the
+uncorrected model predicted HCP for CoCrFeMnNi), and lanthanides are given three valence electrons
+(Methods).
+
+We then ran inverse searches: given the element set and target phase of each development alloy, find a
+composition within 5--35~at.\% (5--50~at.\% for fewer than five elements) and a temperature in
+$0.55$--$0.95\,T_\mathrm{m}$ at which the target is the certified equilibrium and is reached from every
+one of 20 fresh replicator starts. With 30 evaluations per run and three runs per alloy, SAC succeeded in
+\SearchSAC{} runs and TPE in \SearchTPE{}. Both failures were on CoCrFeNi, where 19 of 20 replicator starts
+reached FCC (Supplementary Table 6). The searches also succeed for the two Al-containing alloys, by moving the composition away
+from the reported one; this shows that the framework finds where the model gives the target, not that the
+model is right there.
+
+\subsection*{Out-of-sample accuracy against experiment}
+
+To measure model--experiment accuracy without tuning on the test data, we split the benchmark alloys that
+are not development alloys into a training split (\TrainN{} alloys) and a test split (\TestN{} alloys),
+stratified by observed phase family. Three model parameters were selected on the training split only: the
+scale $\lambda$ of the structural energy and the slope $s$ and reference $v_0$ of a VEC-dependent term
+that favours FCC for late transition metals. Fig.~\ref{fig:calibration} and Supplementary Table 2 show the result. Increasing
+$\lambda$ from 0 to 0.5 raised training accuracy from \LamZeroAcc\% to \LamHalfAcc\%; larger values lowered
+it again. The selected parameters, $\lambda=\ThetaLam$, $s=\ThetaS$~kJ\,mol$^{-1}$ per valence electron
+and $v_0=\ThetaVzero$, gave \CalThreeMOneAcc\% training accuracy. With the final certificate, at least
+\CalThreeMOneCert\% of the training points were certified for every setting in Fig.~\ref{fig:calibration}. In an earlier
+version of the certificate, without the kink refinements, this fraction had fallen to 77\% for large
+$\lambda$; the selection used accuracy only and is unaffected.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_calibration.pdf}
+\caption{\textbf{Calibration on the training split.} \textbf{a}, Accuracy of the predicted phase family
+(FCC, BCC, FCC + BCC or HCP) at $0.85\,T_\mathrm{m}$ against the reported microstructure, for $n=\TrainN$
+training alloys, as a function of the structural-energy scale $\lambda$ without the VEC term (grey
+circles) and for the selected parameters with the VEC term (blue diamond). \textbf{b}, Fraction of the same
+points at which the MINLP state was certified as a game equilibrium. Error bars are Wilson 95\% confidence
+intervals. Larger $\lambda$ improves accuracy up to $\lambda=0.5$; with the final certificate, the
+certified fraction stays high for all settings. All points were computed with the final code.}
+\label{fig:calibration}
+\end{figure}
+
+On the test split (Fig.~\ref{fig:test}), the calibrated model predicted the reported phase family for
+\TestModel\% of alloys (95\% confidence interval (CI) \TestModelCI\%, $n=\TestN$), and the VEC rule for
+\TestVEC\% (CI \TestVECCI\%). The difference is significant (exact McNemar test, $P=\TestP$; the model was
+right and the rule wrong for \TestB{} alloys, the reverse for \TestC{}). The difference is concentrated in one
+class of alloys. For refractory alloys ($n=\RefrN$) both methods were correct for \RefrModel\% (model CI
+\RefrModelCI\%; Holm-adjusted $P=\RefrP$). For alloys based on 3d transition metals and Al ($n=\TdalN$)
+the model reached \TdalModel\% (CI \TdalModelCI\%) and the rule \TdalVEC\% (CI \TdalVECCI\%;
+Holm-adjusted $P=\TdalP$). Among elements present in at least ten test alloys, the error rate of the
+model was 3--17\% for alloys containing V, Nb, Zr, Ta, Hf or Mo and 36--48\% for alloys containing Co, Cu,
+Al, Fe, Cr or Ni (Supplementary Tables 3 and 4). The test split was evaluated after each of the two calibration
+stages, so it informed one decision about the model form and is not a pristine hold-out.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig3_test_accuracy.pdf}
+\caption{\textbf{Accuracy on the held-out test split.} \textbf{a}, Accuracy by reported phase family for
+the calibrated game model (blue circles) and the VEC rule (grey squares)\cite{Guo2011JAP}; $n$ is the
+number of test alloys in each family. \textbf{b}, The same comparison for refractory alloys (elements
+from Ti, V, Cr, Zr, Nb, Mo, Hf, Ta, W and Re, with at least one of Nb, Mo, Ta, W, Hf and Zr) and for
+alloys based on 3d metals and Al. Error bars are Wilson 95\% confidence intervals. Over all $n=\TestN$
+test alloys the VEC rule was more accurate (exact McNemar test, $P=\TestP$); for refractory alloys the
+two methods were equal (Holm-adjusted $P=\RefrP$).}
+\label{fig:test}
+\end{figure}
+
+\subsection*{Minor phases and the detection limit of diffraction}
+
+Of the errors of the calibrated model on the training split, most predicted FCC + BCC for alloys reported as
+single-phase. The model counts a phase from a molar fraction of $10^{-3}$, whereas laboratory X-ray
+diffraction, the source of most reported microstructures, rarely detects a minor phase below a few per
+cent. Before inspecting any predicted phase fractions, we therefore fixed a detection rule: a predicted
+phase is reported only if its fraction is at least 5\%, and the rule is adopted if it raises training
+accuracy by at least three percentage points. It raised training accuracy from \XrdBase\% to \XrdThr\%
+(3d/Al alloys \XrdTdalBase\% to \XrdTdal\%); \XrdFixed{} alloys changed from wrong to right and
+\XrdBroken{} from right to wrong (exact McNemar test, $P=\XrdP$). The rule changes only how the model is
+compared with experiment, not the thermodynamics, the solver or the certificate. The remaining FCC + BCC
+errors are not detection artefacts: their minor phase has a median fraction of \XrdRemainMinor\%. Accuracy
+was \XrdSweepLo\% at a 3\% and \XrdSweepHi\% at a 10\% threshold; the pre-registered value was kept.
+
+\subsection*{An independent hold-out of heat-treated alloys}
+
+Because the test split had been used twice and most of its labels describe as-cast material, we compiled
+a new hold-out from the literature published since 2021, restricted to heat-treated alloys whose anneal
+temperature and phases are stated explicitly (Methods). Every entry was checked against the full text, and
+a reliability tier was assigned by rules fixed before any prediction: tier A for bulk alloys without
+caveats, tier B for entries with a stated caveat (powder or additive processing, cold rolling before the
+anneal, phases that may form on quenching, short anneals), and exclusion of entries outside the model
+(intermetallic phases other than B2 and L1$_2$, oxygen-driven decomposition). Of \HoRowsTotal{} extracted
+conditions, \HoRowsAB{} from \HoPapers{} studies were in tiers A and B. The model (M1 with the detection
+rule) was then frozen, the evaluation protocol was written down, and the model was run once, at each
+entry's anneal temperature.
+
+On the primary end point---the \HoN{} conditions of the \HoComp{} alloys that do not occur in the
+calibration dataset---the model predicted the observed phase family for \HoModel\% (95\% CI \HoModelCI\%;
+Table~\ref{tab:holdout}), with \HoCert\% of the states certified. The VEC rule reached \HoVEC\% (CI
+\HoVECCI\%); the model was right and the rule wrong in \HoMcB{} conditions and the reverse in \HoMcC{}
+($P=\HoP$). Accuracy was \HoRefrModel\% for refractory-type alloys ($n=\HoRefrN$; VEC rule \HoRefrVEC\%)
+and \HoTdModel\% for alloys containing Fe, Co, Ni, Cu or Mn ($n=\HoTdN$; VEC rule \HoTdVEC\%). Judged per
+alloy, by the majority of its conditions, \HoPerComp\% of the new alloys were predicted correctly. The
+hold-out accuracy is close to the training accuracy, so the three calibrated parameters did not over-fit.
+Evaluating at $0.85\,T_\mathrm{m}$ instead of the anneal temperature gave \HoEightFive\%, so the model does
+not yet extract information from the anneal temperature.
+
+\begin{table}[t]
+\centering\small
+\caption{\textbf{Pre-registered external hold-out.} Accuracy of the predicted phase family; $n$ counts
+alloy--condition pairs. New, composition absent from the calibration dataset. Model, M1 with the 5\%
+detection rule, evaluated at the anneal temperature. 95\% Wilson intervals for the primary end point are
+given in the text; all rows are listed in Supplementary Table 11.}
+\label{tab:holdout}
+\begin{tabular}{lrrr}
+\toprule
+Subset & $n$ & Model (\%) & VEC rule (\%)\\
+\midrule
+Primary: tiers A + B, new alloys & \HoN & \HoModel & \HoVEC\\
+\quad refractory-type (no Fe, Co, Ni, Cu, Mn) & \HoRefrN & \HoRefrModel & \HoRefrVEC\\
+\quad containing Fe, Co, Ni, Cu or Mn & \HoTdN & \HoTdModel & \HoTdVEC\\
+Tier A only, new alloys & \HoAN & \HoAModel & \HoAVEC\\
+Tiers A + B, all alloys & \HoAllN & \HoAllModel & \HoAllVEC\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The \HoErr{} errors on the primary end point have recognisable causes. \HoErrFB{} predict FCC + BCC for a
+single-phase alloy, and the VEC rule also fails in \HoErrVecAlso{} of the \HoErr. Several are limitations
+of the comparison rather than of the model: in Al$_7$Cr$_{20}$Fe$_x$Ni$_{73-x}$ annealed for 30 days, the
+model predicts 1--3\% B2 where scanning electron microscopy found a small amount of B2, below our detection
+rule, and for the Fe-richest alloys at 1,000\,$^\circ$C it predicts FCC + B2 where BCC + B2 was observed
+after quenching, while the authors attribute the BCC to transformation on cooling. Others are model errors:
+a Ni-based alloy whose observed $\gamma$/$\gamma'$ (FCC/L1$_2$) structure the model renders as FCC + B2,
+and Fe-rich alloys in which BCC is stabilised by magnetism.
+
+\subsection*{Richer payoffs do not remove the remaining errors}
+
+The error analysis points to the payoff, not to the solver, so we tested four physically motivated
+extensions, each under an adoption rule fixed before it was run (Supplementary Table 10).
+(i) An additional L1$_2$-ordered FCC strategy (M2) changed training accuracy only from \CalThreeMOneAcc\%
+to \CalThreeMTwoAcc\%. (ii) Phase-specific interaction energies $L_0(T)$ for FCC, BCC, HCP and liquid and
+B2 ordering energies from open CALPHAD databases\cite{MatCalcDB} (M3) lowered accuracy to \MthreeAcc\%:
+3d/Al alloys improved from \MoneTdal\% to \MthreeTdal\%, but refractory alloys fell from \MoneRefr\% to
+\MthreeRefr\%, because binary $L_0$ parameters assessed together with their own unary data and higher-order
+terms are not transferable to a different unary description. Restricting them to the 3d/Al element pairs for
+which the databases were assessed (M3b, chosen after seeing M3 and therefore exploratory) gave \MthreebAcc\%
+(\MthreebFixed{} alloys fixed, \MthreebBroken{} broken, $P=\MthreebP$). (iii) The complete CALPHAD
+equilibrium of the same open databases, computed directly with pycalphad\cite{Otis2017}, matched only
+\CalphFeStrict--\CalphNiStrict\% of the \CalphN{} 3d/Al training alloys (\CalphFeSolid--\CalphNiSolid\% if
+liquid is ignored; it predicted liquid at $0.85\,T_\mathrm{m}$ in more than half of them), below the
+game model's \MoneTdal\%. (iv) The magnetic Gibbs energy of the SGTE description\cite{Dinsdale1991,Hillert1978}, which
+the unary data omit, changed none of the \XrdN{} predictions at $0.85\,T_\mathrm{m}$ (M4, \MfourAcc\%);
+removing the empirical VEC term with magnetism present lowered accuracy to \MfourSzeroAcc\%. None of the
+extensions was adopted. The framework handled every one of them without change, because each enters only
+through $G$ and $\mu$.
+
+\subsection*{A data-driven Laves-risk score}
+
+The model contains no intermetallic phases, yet Laves phases are the most common competitors of the BCC
+solid solution in refractory HEAs\cite{Zareipour2024,Coury2018,Muller2020}. We first added a C15 Laves
+phase to the game, with end-member enthalpies from Miedema's model and an atomic-size term. On
+\LavesPos{} refractory alloys from the dataset that report a Laves phase and \LavesNeg{} that report only
+BCC phases, this physical score separated the classes worse than chance (area under the receiver operating
+characteristic curve, AUC, \LavesPhysMin--\LavesPhysMax{} for three parameter settings; Fig.~\ref{fig:laves}),
+so we did not use it. Instead we scored each alloy by its largest element-pair Laves fraction: for each pair
+of its elements, the fraction of other dataset alloys containing that pair that report a Laves phase,
+computed leave-one-formula-out so that an alloy never scores itself. This score reached AUC \LavesPairAUC{}
+(stratified bootstrap 95\% CI \LavesPairAUCCI). At a threshold of 0.25 it flagged \LavesTP{} of \LavesPos{}
+Laves alloys (sensitivity \LavesSens) and passed \LavesTN{} of \LavesNeg{} BCC-only alloys (specificity
+\LavesSpec). The threshold was chosen on the same alloys, so these two values are optimistic; the AUC does
+not depend on it.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.56\linewidth]{figures/fig4_laves_roc.pdf}
+\caption{\textbf{Laves-phase risk.} Receiver operating characteristic curves for separating
+refractory alloys that report a Laves phase ($n=\LavesPos$) from those that report only BCC phases
+($n=\LavesNeg$) in the MPEA dataset\cite{Borg2020}. Grey: a C15 Laves phase added to the game model with
+Miedema end-member enthalpies and an atomic-size term, for three settings of the enthalpy offset; all are
+below the diagonal. Blue: the largest element-pair Laves fraction, computed leave-one-formula-out. The
+marker shows the threshold of 0.25 used in the discovery search. AUC, area under the curve.}
+\label{fig:laves}
+\end{figure}
+
+\subsection*{Discovery of single-phase BCC refractory candidates}
+
+We then used the framework for discovery in the class where its accuracy equals that of the VEC rule. The
+optimizer chooses five elements from Ti, V, Cr, Zr, Nb, Mo, Hf, Ta and W and their composition within
+5--35~at.\%. The target is a single disordered BCC phase at both $0.6$ and $0.9\,T_\mathrm{m}$, with a
+secondary preference for low density. Each campaign ran eight independent searches per optimizer with 80
+evaluations each, 15 of them random. The three best distinct element sets of each run were then validated
+outside the search with fresh solver runs and 20 new replicator starts at both temperatures, and by the
+$\Omega\ge1.1$ and $\delta\le6.6\%$ criteria\cite{Yang2012}.
+
+Without the Laves constraint, \DiscFreeSACVal{} SAC and \DiscFreeTPEVal{} TPE candidates passed validation,
+but 10 of the 14 distinct validated element sets contained a pair with a Laves fraction of at least 0.25,
+nine of them through Cr. Cr lowers the density and is predicted to dissolve in BCC by the model, but it
+forms Laves compounds with Ti, Zr, Hf, Nb and Ta. With the Laves score as a penalty in the reward, all
+\DiscLcSACVal{} SAC and \DiscLcTPEVal{} TPE candidates passed validation, and none of the 13 distinct
+element sets carried a high-risk pair.
+
+SAC and TPE performed alike (Fig.~\ref{fig:convergence}). The median best reward after 80 evaluations
+was \DiscFreeSACMed{} (range \DiscFreeSACRange) for SAC and \DiscFreeTPEMed{} (range \DiscFreeTPERange)
+for TPE without the constraint (two-sided exact Mann--Whitney test, $n=\DiscFreeN$ runs each,
+$P=\DiscFreeP$), and \DiscLcSACMed{} (range \DiscLcSACRange) and \DiscLcTPEMed{} (range \DiscLcTPERange)
+with it ($P=\DiscLcP$). After 20 evaluations the medians were \DiscFreeSACEtwMed{} and \DiscFreeTPEEtwMed{}
+($P=\DiscFreePEtw$) and \DiscLcSACEtwMed{} and \DiscLcTPEEtwMed{} ($P=\DiscLcPEtw$). A run took on average
+\DiscFreeSACTime~s with SAC and \DiscFreeTPETime~s with TPE without the constraint (\DiscLcSACTime{} and
+\DiscLcTPETime~s with it), with four runs in parallel on a four-core desktop processor; almost all of this time is spent in the
+inner solver.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig5_convergence.pdf}
+\caption{\textbf{Discovery search with SAC and TPE.} Best reward found so far against the number of
+evaluations, without (\textbf{a}) and with (\textbf{b}) the Laves-risk penalty in the reward. Thin lines,
+individual runs ($n=\DiscFreeN$ per optimizer); thick lines, mean of the runs. The dotted line marks the
+end of the 15 random warm-up evaluations. The final best rewards of the two optimizers did not differ
+(two-sided exact Mann--Whitney test, $P=\DiscFreeP$ in \textbf{a} and $P=\DiscLcP$ in \textbf{b}).}
+\label{fig:convergence}
+\end{figure}
+
+Seven of the 13 element sets from the constrained campaign occur in the dataset (Fig.~\ref{fig:candidates}),
+which provides a partial check of the search. All seven have at least one reported entry with BCC phases
+only, and four (HfMoNbTiV, MoNbTaTiV, MoNbTaTiZr and NbTaTiVZr) are reported only with one or two BCC
+phases. The other three (HfMoNbTiZr, HfNbTiVZr and MoNbTiVZr) also have entries with a secondary or Laves
+phase, at compositions or processing routes that may differ from ours. The six new element sets are listed
+in Table~\ref{tab:candidates}; all validated candidates of both campaigns are listed in
+Supplementary Tables 7 and 8. All are predicted to be single BCC at both temperatures with positive
+invasion margins, are BCC by the VEC rule, and have densities of 7.1--9.1~g\,cm$^{-3}$ and estimated
+melting points of 2,310--2,580~K. Four of them contain the V--Zr pair, whose Laves fraction (24\%) lies just
+below the threshold; V and Zr form the C15 compound ZrV$_2$. We therefore rank highest the two candidates
+without this pair and with the lowest pair scores, Ti$_{26}$V$_{27}$Mo$_{23}$Hf$_{7}$Ta$_{16}$ and
+Ti$_{30}$V$_{24}$Nb$_{19}$Hf$_{22}$Ta$_{5}$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.56\linewidth]{figures/fig6_candidates.pdf}
+\caption{\textbf{Validated candidates from the Laves-constrained discovery campaign.} Rule-of-mixtures
+density and melting point of the best validated composition for each of the 13 distinct element sets.
+Grey squares, element sets present in the MPEA dataset\cite{Borg2020}; blue circles, new element sets,
+labelled with their compositions in at.\%. The two candidates in bold have the lowest Laves-risk scores and
+are proposed first for synthesis. All points are predicted to be single-phase BCC at $0.6$ and
+$0.9\,T_\mathrm{m}$ and passed independent validation (Methods).}
+\label{fig:candidates}
+\end{figure}
+
+% =====================================================================================
+\section*{Discussion}
+
+The results separate two questions that are often merged when computational phase predictions are
+judged. The framework answers the first---does the solver find the equilibrium of the model?---almost
+always, and it says so explicitly when it cannot. The second---does the model equilibrium match
+experiment?---is answered by the thermodynamic model, and the answer depends on the alloy class. We discuss
+the strengths and weaknesses that follow from this separation, the potential of the framework, and the
+research it opens.
+
+\subsection*{Strengths}
+
+\emph{Certified equilibria.} \ConsKnown{} development points were certified and agreed with an independent
+dynamical solver, and \ConsLargePct\% of benchmark points were certified. Without the certificate, about
+half of the predicted phase families would have reflected where the solver stopped rather than what the
+model predicts, and such errors can make a flawed model look accurate. Certification is therefore a
+precondition for evaluating and improving a thermodynamic model: every model change tested here (L1$_2$
+ordering, CALPHAD interactions, magnetism) could be judged on its thermodynamic merit because solver errors
+had been excluded.
+
+\emph{Honest out-of-sample performance with few parameters.} The model is built from a payoff function and
+a strategy set; only three parameters and one detection rule were chosen using reported phases. On an
+independent hold-out of \HoComp{} recent heat-treated alloys, evaluated once under a pre-registered
+protocol, it reached \HoModel\% without refitting, close to its training accuracy, and \HoRefrModel\% for
+refractory alloys. It was at least as accurate as the VEC rule, although the difference was not
+significant.
+
+\emph{More than a label.} Unlike empirical rules, each prediction comes with phase amounts, phase
+compositions, sublattice order, an invasion margin that measures how far the state is from being invaded by
+its strongest competitor, and the size of its basin under replicator dynamics. These quantities are used
+directly in the reward of the outer optimizer and make the discovery search robust.
+
+\emph{A modular payoff.} The game formulation, the MINLP and the certificate need only a Gibbs energy and
+its chemical potentials. Four different payoff extensions were inserted and tested without changing any
+other part of the framework.
+
+\emph{Transparent negative results.} All model changes were tested under adoption rules fixed in advance, and
+failures are reported together with their causes. This makes clear where the predictions can be trusted and
+which part of the model needs work.
+
+\subsection*{Weaknesses}
+
+\emph{Accuracy for 3d/Al alloys.} Accuracy was \HoTdModel\% on the hold-out alloys containing Fe, Co, Ni, Cu or
+Mn, and the most frequent error is an FCC + BCC prediction for a single-phase alloy. Ordering is described
+by a nearest-neighbour Bragg--Williams model with one liquid-derived pair energy in every solid, which is too
+crude for the strongly ordering Al--Ni and Al--Co pairs: complete B2 order gains four times as much pair energy as
+complete L1$_2$ order, so B2 is favoured regardless of the true balance. The Miedema structural energy is
+defined through the valence-electron count of transition metals\cite{deBoer1988}, so its use for Al, an sp
+metal, is an extrapolation.
+
+\emph{No significant gain over a simple rule.} For refractory alloys, where the model is most accurate, the
+VEC rule is equally accurate, and over all alloys the model was not significantly better than the rule. The
+value of the framework therefore lies in certification, quantitative output and design, not in a higher hit
+rate for phase families.
+
+\emph{Equivalence with Gibbs minimization.} Because the game has the Gibbs energy as its potential, its Nash
+equilibria coincide with the stationary points of constrained Gibbs minimization and the invasion test is
+the tangent-plane criterion. The game view does not create new equilibria; it provides the certificate, the
+dynamical check, the stability measures and the link to evolutionary optimization.
+
+\emph{Equilibrium versus processing.} Predictions refer to equilibrium, whereas many reported
+microstructures are as-cast or quenched and may retain high-temperature phases or form new ones on cooling.
+Evaluating at the anneal temperature did not improve accuracy, so the temperature dependence of the model is
+weak.
+
+\emph{Scope and data.} Intermetallic phases other than B2 are absent from the model; 221 benchmark alloys and
+\HoRowsOut{} hold-out conditions were out of scope, and Laves phases are handled only by a data-driven risk
+score whose threshold was set on the alloys it was evaluated on. The test split was evaluated twice, and
+several tier-B hold-out entries carry processing caveats. Densities and melting points of the candidates are
+rule-of-mixtures estimates, and the six new candidates have not yet been synthesized.
+
+\subsection*{Potential of the framework}
+
+The framework turns equilibrium calculation into a certified computation, and it is independent of the
+thermodynamic description. Any Gibbs model with chemical potentials---an assessed CALPHAD database for HEAs,
+a cluster-expansion or machine-learning-potential model, or a model with phase-specific interactions---can be
+inserted, and it inherits the certificate, the replicator check and the stability measures. This makes the
+framework a test bed for thermodynamic models: a model change can be evaluated against experiment without
+confounding solver errors. The same structure supports inverse design. The outer optimizer searches
+compositions, temperatures and element sets, and the reward can combine phase targets with density, cost,
+formability and data-driven risk scores; here it produced validated single-phase BCC refractory candidates.
+Because elements are players, the framework also describes how each element partitions between phases and how
+strongly it prefers each structure, quantities that can guide alloying strategies. Finally, the approach
+transfers to other multicomponent equilibria with a potential structure, such as ceramics, slags or
+multicomponent solutions, and to process-design problems in which several agents share constrained resources,
+the setting in which it was first developed\cite{Siddique2026}.
+
+\subsection*{Future research directions}
+
+\emph{Better payoffs.} The most direct route to higher accuracy for 3d/Al alloys is a consistent
+phase-specific thermodynamic description, for example an HEA-assessed CALPHAD database\cite{ChenHL2017,Zeng2021}
+or a model built from density-functional calculations or machine-learning interatomic
+potentials\cite{ZhuS2025}. Our tests show that transplanting binary parameters from other databases is not
+enough; the whole description must be consistent. Within the present model, an L1$_2$ strategy with its own
+ordering energies, a size-mismatch strain energy and magnetic interaction parameters are the next candidates.
+
+\emph{More phases.} Adding Laves, $\sigma$ and other intermetallic strategies with assessed energies would
+remove the largest exclusion and replace the data-driven Laves score by a thermodynamic one.
+
+\emph{Processing and kinetics.} Coupling the certified equilibria with solidification (Scheil) and diffusion
+models would allow as-cast microstructures to be predicted. Replicator and other evolutionary dynamics could
+be explored as models of the transformation path, and their end states tested against metastable as-cast
+phases.
+
+\emph{Uncertainty.} Propagating the uncertainty of the Miedema and SGTE inputs to the predicted phase
+boundaries would turn each certified state into a probability of phase stability.
+
+\emph{Experimental validation and larger hold-outs.} The two highest-ranked candidates should be synthesized,
+annealed at the two target temperatures and characterized. Continuing the curated, pre-registered hold-out
+of heat-treated alloys would provide an unbiased yardstick for every future model change.
+
+\emph{Multi-objective design.} The reward can be extended to strength, ductility, oxidation resistance and
+cost, with the outer optimizer returning Pareto fronts of certified, validated compositions.
+
+In summary, treating alloy phase selection as a potential game turns equilibrium calculation into a certified
+computation: each prediction comes with a statement of whether it is the model's equilibrium, a measure of its
+stability, and an independent check. Combined with a transparent model and pre-registered out-of-sample
+testing, this shows where the predictions can be trusted---here, refractory BCC alloys---and where a better
+thermodynamic model is needed.
+
+% =====================================================================================
+\section*{Methods}
+
+\methodhead{Potential-game formulation.}
+For an alloy with elements $i=1,\dots,k$, mole fractions $c_i$ and phases $p\in\mathcal{P}$, let $x_{ip}$
+be the amount of element $i$ in phase $p$, so that $\sum_p x_{ip}=c_i$. Phase $p$ has amount
+$N_p=\sum_i x_{ip}$, composition $y_{ip}=x_{ip}/N_p$ and molar Gibbs energy $g_p(\mathbf{y}_p)$. The total
+Gibbs energy is
+\begin{equation}
+G(\mathbf{x})=\sum_{p\in\mathcal{P}}N_p\,g_p(\mathbf{y}_p).
+\end{equation}
+We treat each element as a population whose mass $c_i$ is divided over the strategies $p$, with payoff
+$\pi_{ip}=-\mu_{ip}/RT$ and $\mu_{ip}=\partial G/\partial x_{ip}$. Because $G$ is homogeneous of degree
+one in each phase's amounts, $\pi_{ip}=\partial\Phi/\partial x_{ip}$ with $\Phi=-G/RT$, so the game is a
+full-potential population game\cite{Sandholm2010,MartinezPiazuelo2022} (Supplementary Note 1). Its Nash equilibria are the
+Karush--Kuhn--Tucker points of $\min G$ subject to mass balance, that is, states with equal chemical
+potentials of each element in all phases it occupies. The potential increases along replicator dynamics,
+and isolated strict local minima of $G$ are asymptotically stable\cite{Hofbauer2003,Sandholm2010}.
+Because the ideal entropy of mixing makes the payoff of a single element entering an empty phase unbounded,
+stability against absent phases is tested for mutant groups of arbitrary composition $\mathbf{y}$: phase
+$q$ can invade if
+\begin{equation}
+D_q=\min_{\mathbf{y}}\frac{1}{RT}\Big[g_q(\mathbf{y})-\sum_i y_i\mu_i\Big]<0,
+\end{equation}
+which is the tangent-plane criterion of thermodynamics. The candidate phases are liquid, FCC, a second
+FCC, HCP, BCC and a second BCC; a phase is included only if SGTE data exist for all elements.
+
+\methodhead{Thermodynamic model.}
+The molar Gibbs energy of a disordered phase, in units of $RT$, is
+\begin{equation}
+\frac{g_p(\mathbf{y})}{RT}=\sum_i y_i\frac{G^\circ_{i,p}}{RT}+\sum_i y_i\ln y_i
++\frac{1}{RT}\sum_{i<j}W_{ij}y_iy_j
++\frac{\lambda}{RT}\Big[E_p(\bar z)-\sum_i y_iE_p(z_i)\Big],\qquad \bar z=\sum_i y_iz_i .
+\end{equation}
+$G^\circ_{i,p}$ are the SGTE unary Gibbs energies\cite{Dinsdale1991}, read from the copy distributed with
+ESPEI\cite{Bocklund2019}; magnetic contributions are not included in the reference model (their effect was tested as extension M4, below). The interaction parameters are $W_{ij}=4\Delta H^{\mathrm{mix}}_{ij}$ with the
+Miedema liquid mixing enthalpies of Takeuchi and Inoue\cite{Takeuchi2005}, taken from
+matminer\cite{Ward2018}. The last term is the Miedema--Niessen structural energy\cite{deBoer1988}: $E_p$ is
+a piecewise-linear function of the mean number of valence electrons $\bar z$, with the breakpoints
+transcribed from matminer, scaled by $\lambda$. In variant M1 the FCC curve is also used for HCP, and
+lanthanides are assigned $z=3$ (the source table counts their f electrons). The BCC phase has two
+sublattices with compositions $\mathbf{a}=\mathbf{y}+\boldsymbol{\eta}$ and
+$\mathbf{b}=\mathbf{y}-\boldsymbol{\eta}$ ($\sum_i\eta_i=0$); its configurational entropy is
+$\tfrac12\sum_i(a_i\ln a_i+b_i\ln b_i)$, its interaction energy
+$\tfrac12\sum_{i\neq j}W_{ij}a_ib_j$ (Bragg--Williams), and its structural energy is evaluated at
+$\mathbf{y}$; $\boldsymbol{\eta}=0$ gives A2 and $\boldsymbol{\eta}\ne0$ B2. Optionally, an electronic
+term $s(\mathrm{VEC}_i-v_0)$ is added to $G^\circ_{i,\mathrm{FCC}}$, where $\mathrm{VEC}_i$ is the
+number of valence electrons; with $s<0$ it favours FCC for elements with $\mathrm{VEC}_i>v_0$, mirroring
+the VEC trend\cite{Guo2011JAP,YangS2020,ChenR2017}. Elemental melting points, atomic weights, densities and
+radii were taken from matminer's elemental property tables\cite{Ward2018}. The C15 Laves extension tested
+in Fig.~\ref{fig:laves} used a two-sublattice $A_1B_2$ phase with end-member enthalpies from Miedema's
+model for compounds plus a size term in $\ln(r_A/r_B)$; it is switched off in all other results.
+
+\methodhead{Inner MINLP and certificate.}
+The MINLP has, for each phase, an amount $N_p\in[0,1]$, a binary $z_p$ with $N_p\le z_p$, compositions
+$y_{ip}\ge10^{-12}$ (sublattice compositions for BCC) and an epigraph variable for $g_p$; the structural
+energy enters through special-ordered-set (SOS2) variables. Mass balance $\sum_pN_py_{ip}=c_i$ is enforced,
+the number of phases is limited to $\sum_pz_p\le k$ (Gibbs phase rule at fixed $T$ and pressure), and
+symmetry between duplicated phases is broken by $N_{\mathrm{FCC}}\ge N_{\mathrm{FCC\#2}}$ and
+$N_{\mathrm{BCC}}\ge N_{\mathrm{BCC\#2}}$. The problem is solved with SCIP\cite{Achterberg2009}
+(0.5--2~s time limit, relative gap $10^{-4}$) from warm starts. Because global optimality is not always
+proven within the time limit, every solution passes a certificate. (i) A local polish (sequential
+least-squares programming with analytic gradients) refines the state; when a phase lies within $0.05$ of a
+breakpoint of its structural curve, the polish is repeated with the phase pinned to the breakpoint and on
+each adjacent linear segment. (ii) Reference chemical potentials are estimated jointly for all phases by
+bounded least squares, using the one-sided slopes at kinks as the bounds of the subgradient; the state
+passes if the largest remaining payoff difference is below $10^{-3}$. (iii) For every phase, $D_q$ is
+minimized by multi-start L-BFGS with analytic gradients; the state passes if all $D_q\ge-10^{-3}$. If
+(ii) or (iii) fails, the invading composition and replicator end states are added as MINLP starts and the
+loop is repeated, up to six rounds. A state that passes (ii) and (iii) is called certified. For the comparison with uncertified solvers, the single-MINLP baseline is the
+first MINLP solve of this loop on its own, and the local baseline is one SLSQP minimization on the full phase
+set from equal amounts of every phase at the alloy composition, with order parameters perturbed by
+$10^{-3}$; a baseline state is counted as off-equilibrium if its Gibbs energy exceeds the certified one by
+more than $10^{-4}RT$. The invasion
+margin of a target phase is the smallest $D_q$ over the competing phases, evaluated at the single-phase
+target state.
+
+\methodhead{Replicator validation.}
+The exponential replicator dynamics $x_{ip}\leftarrow c_i\,x_{ip}e^{\Delta t\,\pi_{ip}}/\sum_{p'}x_{ip'}e^{\Delta
+t\,\pi_{ip'}}$ were integrated for 4,000 steps with $\Delta t=0.25$ from 20 profiles drawn from a uniform
+Dirichlet distribution, with the BCC order parameters relaxing by gradient flow at the same time. A start
+reaches the target if more than 98\% of the alloy ends in the target phase family. A point is
+framework--model consistent if the MINLP state is certified and its Gibbs energy is not above the lowest
+replicator end-state energy plus $10^{-6}RT$.
+
+\methodhead{Outer optimizers and reward.}
+The search variables $\mathbf{u}\in[-1,1]^d$ are mapped to compositions by Euclidean projection onto the
+capped simplex $\{\mathbf{c}:c_\mathrm{lo}\le c_i\le c_\mathrm{hi},\sum_ic_i=1\}$, so every proposal
+satisfies the composition bounds, and to temperatures in $[0.55,0.95]\,T_\mathrm{m}$. The reward is
+\begin{equation}
+r=\phi+0.5\tanh(m/0.05)+0.3F+0.5B,
+\end{equation}
+where $\phi$ is the fraction of the alloy in the target phase family at the certified equilibrium, $m$ the
+invasion margin, $F\in[0,1]$ a smooth score for the solid-solution criteria $\Omega\ge1.1$,
+$\delta\le6.6\%$ (ref.~\citenum{Yang2012}) and $-22\le\Delta H_\mathrm{mix}\le7$~kJ\,mol$^{-1}$
+(ref.~\citenum{Guo2011PNS}),
+and $B$ the fraction of ten replicator starts, drawn fresh at every evaluation, that reach the target
+(computed only when $\phi>0.99$). In discovery mode, $\mathbf{u}\in[-1,1]^{18}$ holds a score and a weight
+for each of the nine pool elements; the five highest-scored elements are used, with compositions in
+5--35~at.\%. The first two terms are averaged over $0.6$ and $0.9\,T_\mathrm{m}$, $B$ is computed at
+$0.9\,T_\mathrm{m}$, a density term $0.5/(1+e^{(\rho-9)/1})$ ($\rho$ in g\,cm$^{-3}$) is added, and in the
+constrained campaign 1 is subtracted when the Laves-risk score is at least 0.25. TPE used Optuna's
+multivariate sampler\cite{Akiba2019}. SAC followed our earlier implementation\cite{Siddique2026} in JAX with
+two hidden layers of 256 units, a learning rate of $3\times10^{-4}$, entropy weight $0.05$, 20 gradient
+updates per evaluation and batches of 32, with two changes: one context vector, drawn once from
+$\mathcal{N}(0,I)$ with a fixed seed and normalized, is used in every run, because the inner solver is
+deterministic; and the discount is $\gamma=0$, because each evaluation is an independent bandit step. Both
+optimizers began with the same number of uniformly random evaluations (8 in inverse search, 15 in
+discovery); all settings are listed in Supplementary Table 1 and Supplementary Note 5.
+
+\methodhead{Laves-risk score.}
+For each element pair, the Laves fraction is the fraction of MPEA dataset alloys\cite{Borg2020} containing
+both elements whose reported microstructure includes a Laves phase, using pairs that occur in at least
+three alloys. An alloy's score is the largest fraction over its element pairs. For the evaluation in
+Fig.~\ref{fig:laves} the fractions were recomputed without the alloy's own formula. The evaluation set
+consisted of the dataset alloys made only of the nine pool elements, labelled positive if any entry
+reports a Laves phase ($n=\LavesPos$) and negative if all entries report only BCC phases ($n=\LavesNeg$).
+
+\methodhead{Datasets and benchmark protocol.}
+The ten development alloys and their reported phases are listed in Table~\ref{tab:known}. The benchmark
+used the MPEA dataset of Borg et al.\cite{Borg2020}. Entries were grouped by formula, and the reported
+microstructures were mapped to FCC, BCC (including B2), FCC + BCC or HCP. Formulas containing C, B or Si
+(62), formulas whose entries all report intermetallic or other phases outside the model (221), formulas
+with conflicting labels (2) and one formula with missing element data were excluded, leaving
+\LargeAlloys{} alloys (Supplementary Note 6). Predictions were made at the reported composition at $0.65$, $0.75$, $0.85$ and
+$0.95\,T_\mathrm{m}$; accuracy was scored at $0.85\,T_\mathrm{m}$.
+After removing the development alloys, the alloys were split 50/50, stratified by phase family, with a
+fixed random seed. Calibration was done in two stages on the training split: a scan of
+$\lambda\in\{0,0.25,0.5,0.75,1\}$ (Fig.~\ref{fig:calibration}), followed by a grid over
+$\lambda\in\{0,0.5\}$, $s\in\{-2,-5,-10\}$~kJ\,mol$^{-1}$ and $v_0\in\{7.4,8.0\}$. The VEC rule assigns FCC
+for $\mathrm{VEC}\ge8.0$, BCC for $\mathrm{VEC}<6.87$ and FCC + BCC otherwise\cite{Guo2011JAP}.
+
+\methodhead{Phase-detection rule.}
+The certified state is converted to a phase family from the phases whose molar fraction is at least 5\%;
+B2 counts as BCC and L1$_2$ as FCC. The threshold, the adoption criterion (a training-accuracy gain of at
+least three percentage points) and the sensitivity values reported were fixed before any predicted phase
+fraction was inspected. All earlier results in Fig.~\ref{fig:calibration}, Fig.~\ref{fig:test} and the
+certificate comparison used a threshold of $10^{-3}$.
+
+\methodhead{Payoff extensions.}
+M2 adds an L1$_2$-ordered FCC strategy with sublattices of $\tfrac14$ and $\tfrac34$ and Bragg--Williams
+energies, with no new parameter. M3 replaces the Miedema $W_{ij}$ by the temperature-dependent binary
+$L_0$ parameters of FCC\_A1, BCC\_A2, HCP\_A3 and liquid from the MatCalc open databases
+(mc\_ni~2.036, then mc\_fe~2.062, then mc\_al~2.037)\cite{MatCalcDB}, read with pycalphad\cite{Otis2017}, with
+Miedema values where no parameter exists; the B2 ordering energy of a pair is set so that the fully ordered
+excess energy at $x=\tfrac12$ equals the CALPHAD value from the BCC\_B2 split model. M3b uses these data only
+for pairs of Al, Co, Cr, Cu, Fe, Mn, Ni, Ti and V. M4 adds the magnetic Gibbs energy
+$G_\mathrm{mag}=RT\ln(\beta+1)f(T/T_\mathrm{C})$ of the Inden--Hillert--Jarl model\cite{Hillert1978} with the
+SGTE pure-element Curie (N\'eel) temperatures, magnetic moments, antiferromagnetic factors and structure
+factors $p$ from mc\_fe, mixed linearly; it enters every payoff and the certificate, and the parameters $\lambda$
+and $s$ were re-scanned jointly over six settings. The direct CALPHAD baseline computed the full equilibrium
+of mc\_fe and mc\_ni with all phases they define for the alloy's elements at $0.85\,T_\mathrm{m}$. Each
+extension had an adoption rule written before it was run (gain of at least three percentage points with a
+certified fraction not more than five points lower).
+
+\methodhead{External hold-out.}
+Candidate studies (published 2021 or later) were found by literature search for heat-treated HEAs with phase
+identification. An entry was kept only if the full text states the anneal temperature and the phases for that
+condition; time, cooling, processing and a verbatim supporting quote were recorded, and compositions were
+matched against the MPEA dataset after normalization to atomic fractions (a match if every fraction differs by
+less than 0.01). Tiers were assigned by fixed keyword rules (tier A: bulk material without caveats; tier B:
+powder, additive or coating processing, cold rolling before the anneal, phases possibly formed on quenching,
+low temperature or anneals shorter than 1~h; excluded: oxygen-driven decomposition, incipient melting,
+elemental-powder blends; out of scope: intermetallics other than B2 and L1$_2$ or oxygen in the composition).
+Of the extracted evidence quotes, all but nine (table-based or non-English) were verified verbatim against the
+PDF text by script. The observed families BCC + HCP and FCC + FCC were scored as HCP and FCC. The protocol
+(model, temperature, end points and baselines) was written before the single evaluation run.
+
+\methodhead{Statistics and reproducibility.}
+Accuracies are given with Wilson 95\% score intervals\cite{Wilson1927}. The model and the VEC rule were
+compared on the same test alloys with the exact (binomial) McNemar test\cite{McNemar1947}; the two
+alloy-class comparisons were adjusted with the Holm procedure\cite{Holm1979}. AUC confidence intervals are
+percentile intervals from 5,000 bootstrap resamples stratified by class. SAC and TPE were compared with the
+two-sided exact Mann--Whitney $U$ test\cite{Mann1947} on the best reward of $n=8$ independent runs per
+optimizer (random seeds 0--7). On the hold-out, the model and the VEC rule were compared on the same conditions with the exact McNemar test; the hold-out end points were fixed before the run. All tests are two-sided. All exclusion rules are listed above. All random seeds are fixed in the code, and the scripts regenerate
+every number, figure and table from the stored results. The 344-alloy benchmark and the development-alloy checks were rerun with the final code and reproduced all predictions and certificates exactly; the test-split predictions used for the accuracy comparison are identical to those of the final code. Calculations used Python 3.12 with NumPy 2.5, SciPy
+1.18, JAX 0.10, Optuna 4.8 and PySCIPOpt 6.3 (SCIP 10.0) on a four-core Intel Core i5-7400 processor.
+
+\methodhead{Use of large language models.}
+Claude Opus 5.5 (Anthropic) was used to help write and debug the code and to draft the text of this
+manuscript. The author designed the study, checked the code and the results, edited the text, and takes
+full responsibility for the content.
+
+% =====================================================================================
+\section*{Data availability}
+The MPEA dataset is publicly available from its original publication\cite{Borg2020}. The SGTE unary data
+and the Miedema parameters are distributed with ESPEI\cite{Bocklund2019} and matminer\cite{Ward2018}. All
+results generated in this study (benchmark predictions, calibration runs, discovery runs and Laves scores)
+are included in the code repository at \url{https://github.com/mahamudul-hassan/high-entropy-alloys}. The curated hold-out of heat-treated alloys (all extracted conditions with tiers, sources, DOIs and verbatim evidence) is provided as a data file in the same repository. The MatCalc open databases are distributed under the Open Database License\cite{MatCalcDB}.
+
+\section*{Code availability}
+The code for the framework, the benchmarks, the statistics and the figures is available at
+\url{https://github.com/mahamudul-hassan/high-entropy-alloys}. An archived release with a DOI will be
+created on acceptance.
+
+% =====================================================================================
+\bibliographystyle{naturemag}
+\bibliography{refs}
+
+\section*{Acknowledgements}
+This research received no external funding.
+
+\section*{Author contributions}
+M.H.S. conceived the study, developed the framework, performed the calculations, analysed the results
+and wrote the manuscript.
+
+\section*{Competing interests}
+The author declares no competing interests.
+
+% =====================================================================================
+\clearpage
+\section*{Appendix: Algorithms}
+
+Algorithms~\ref{alg:cert}--\ref{alg:outer} implement the flow chart of Fig.~\ref{fig:flow}. All
+quantities are in units of $RT$. $\mathcal{P}$ is the set of candidate phases, $k$ the number of elements,
+$\mathbf{c}$ the overall composition.
+
+\begin{algorithm}[h]
+\caption{Certified game equilibrium (inner loop)}\label{alg:cert}
+\small
+\begin{algorithmic}[1]
+\Require composition $\mathbf{c}$, temperature $T$, Gibbs model $g_p(\mathbf{y})$ with chemical potentials $\boldsymbol{\mu}_p(\mathbf{y})$, rounds $R=6$, tolerances $\varepsilon_\mu=\varepsilon_D=10^{-3}$
+\Ensure equilibrium state $\{(N_p,\mathbf{y}_p,\boldsymbol{\eta}_p)\}$ and flag \textsc{certified}
+\State $\mathcal{S}\gets$ single-phase warm starts \Comment{one start per phase}
+\For{$r=1,\dots,R$}
+  \State solve the MINLP $\min_{N,\mathbf{y},z}\sum_p N_p g_p(\mathbf{y}_p)$ s.t.\ $\sum_p N_p y_{ip}=c_i$, $N_p\le z_p$, $\sum_p z_p\le k$, from starts $\mathcal{S}$
+  \State polish the solution locally on its support (SLSQP; repeat pinned to nearby kinks of $E_p$)
+  \State estimate reference potentials $\boldsymbol{\mu}^\ast$ jointly by bounded least squares over the used phases
+  \State $\sigma\gets\max_{i,p\,\mathrm{used}}|\mu_{ip}-\mu^\ast_i|$ \Comment{equal-payoff spread}
+  \State $\mathcal{I}\gets\{(q,\mathbf{y}^\ast_q): D_q<-\varepsilon_D\}$ using Algorithm~\ref{alg:inv} for every $q\in\mathcal{P}$
+  \If{$\sigma<\varepsilon_\mu$ \textbf{and} $\mathcal{I}=\emptyset$}
+     \State \Return state, \textsc{certified} $=$ true
+  \EndIf
+  \For{each invader $(q,\mathbf{y}^\ast_q)\in\mathcal{I}$}
+     \State add a mutant of composition $\mathbf{y}^\ast_q$ and amount $0.02$ to the state; run the replicator (Algorithm~\ref{alg:rep}) to a nearby equilibrium; add it to $\mathcal{S}$
+  \EndFor
+  \If{$r=1$} add replicator end states from random interior starts to $\mathcal{S}$ \EndIf
+\EndFor
+\State \Return best state found, \textsc{certified} $=$ false
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[h]
+\caption{Invasion (tangent-plane) test for phase $q$}\label{alg:inv}
+\small
+\begin{algorithmic}[1]
+\Require phase $q$, reference potentials $\boldsymbol{\mu}^\ast$, number of starts $n_s=6$
+\Ensure driving force $D_q$ and the most invasive composition $\mathbf{y}^\ast_q$
+\State $D_q\gets+\infty$
+\For{$s=1,\dots,n_s$} \Comment{starts: each pure element, the alloy composition, random points}
+  \State parametrize $\mathbf{y}=\mathrm{softmax}(\boldsymbol{\zeta})$ (and order parameters $\boldsymbol{\eta}$ for BCC, L1$_2$)
+  \State minimize $f(\boldsymbol{\zeta})=g_q(\mathbf{y})-\mathbf{y}\cdot\boldsymbol{\mu}^\ast$ by L-BFGS with analytic gradients
+  \If{$f<D_q$} $D_q\gets f$, $\mathbf{y}^\ast_q\gets\mathbf{y}$ \EndIf
+\EndFor
+\State \Return $D_q$, $\mathbf{y}^\ast_q$ \Comment{$D_q<0$: phase $q$ can invade}
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[h]
+\caption{Exponential replicator dynamics (independent validation)}\label{alg:rep}
+\small
+\begin{algorithmic}[1]
+\Require composition $\mathbf{c}$, number of starts $n=20$, steps $n_t=4000$, step $\Delta t=0.25$, target family
+\Ensure end states, $\min G_\mathrm{rep}$, basin fraction $B$
+\For{$j=1,\dots,n$}
+  \State draw $x_{ip}=c_i w_{ip}$ with $\mathbf{w}_i\sim\mathrm{Dirichlet}(\mathbf{1})$; order parameters $\boldsymbol{\eta}\gets$ small random values
+  \For{$t=1,\dots,n_t$}
+     \State $\pi_{ip}\gets-\mu_{ip}(\mathbf{x})$ for every element $i$ and phase $p$
+     \State $x_{ip}\gets c_i\,x_{ip}e^{\Delta t\,\pi_{ip}}/\sum_{p'}x_{ip'}e^{\Delta t\,\pi_{ip'}}$
+     \State relax $\boldsymbol{\eta}$ by one gradient step on $G$
+  \EndFor
+  \State record the end state and its $G$; it reaches the target if more than 98\% of the alloy is in the target family
+\EndFor
+\State $B\gets$ fraction of starts that reach the target
+\State \Return end states, $\min_j G_j$, $B$ \Comment{consistent if $G_\mathrm{MINLP}\le\min_j G_j+10^{-6}$}
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[h]
+\caption{Outer search for inverse design and discovery}\label{alg:outer}
+\small
+\begin{algorithmic}[1]
+\Require element pool (discovery) or element set (inverse search), target phase, temperatures $\{T_1,T_2\}$, budget $n_e$, random warm-up $n_0$, optimizer TPE or SAC
+\Ensure validated candidate compositions
+\For{$e=1,\dots,n_e$}
+  \If{$e\le n_0$} draw $\mathbf{u}\sim U[-1,1]^d$ \Else\ $\mathbf{u}\gets$ proposal of the optimizer \EndIf
+  \State decode $\mathbf{u}$: choose the five highest-scored elements (discovery) and project their weights onto the capped simplex $\{c_\mathrm{lo}\le c_i\le c_\mathrm{hi},\sum c_i=1\}$; map $T$ into $[0.55,0.95]\,T_\mathrm{m}$
+  \For{each temperature $T_\ell$}
+     \State run Algorithm~\ref{alg:cert}; read the phase family from phases $\ge5\%$; target fraction $\phi$
+     \State invasion margin $m\gets\min_{q\ne\mathrm{target}}D_q$ at the single-phase target state (Algorithm~\ref{alg:inv})
+  \EndFor
+  \State $B\gets$ basin fraction from 10 fresh replicator starts (Algorithm~\ref{alg:rep}) if $\phi>0.99$, else 0
+  \State $r\gets\phi+0.5\tanh(m/0.05)+0.3F(\Omega,\delta,\Delta H_\mathrm{mix})+0.5B$ $\big[+\,0.5/(1+e^{\rho-9})-\mathbb{1}(\text{Laves risk}\ge0.25)\big]$
+  \State give $(\mathbf{u},r)$ to the optimizer (TPE update, or SAC replay buffer with fixed context and $\gamma=0$)
+\EndFor
+\State take the three best distinct element sets of each run; re-run Algorithms~\ref{alg:cert} and \ref{alg:rep} with new seeds at both temperatures; keep those that remain single-phase with $\Omega\ge1.1$ and $\delta\le6.6\%$
+\State \Return validated candidates ranked by Laves-risk score
+\end{algorithmic}
+\end{algorithm}
+
+
+% =====================================================================================
+\clearpage
+\input{generated/table_known.tex}
+\input{generated/table_candidates.tex}
+
+\end{document}

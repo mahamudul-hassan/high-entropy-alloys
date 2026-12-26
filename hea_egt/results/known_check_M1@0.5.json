@@ -1,0 +1,2275 @@
+[
+ {
+  "alloy": "CoCrFeMnNi",
+  "observed": "FCC",
+  "Tm_mix": 1801.2000000000003,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 990.6600000000002,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.02985174802760948,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1080.72,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.04066872156012913,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1170.7800000000002,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.049784845592367066,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1260.8400000000001,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.05757281744354037,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1350.9,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.06430366113626107,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1440.9600000000003,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.07017923415579919,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1531.0200000000002,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.0753530191145777,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1621.0800000000004,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.07994379640448246,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1711.14,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.0840449477745091,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "FCC",
+   "0.6": "FCC",
+   "0.65": "FCC",
+   "0.7": "FCC",
+   "0.75": "FCC",
+   "0.8": "FCC",
+   "0.85": "FCC",
+   "0.9": "FCC",
+   "0.95": "FCC"
+  },
+  "vec": 8.0,
+  "vec_rule": "FCC",
+  "delta": 2.2496395132299942,
+  "Omega": 5.79398037973467,
+  "dH_mix": -4.160000000000001,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "CoCrFeNi",
+  "observed": "FCC",
+  "Tm_mix": 1871.75,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1029.4625,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.027117695309062384,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1123.05,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.03858159688930307,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1216.6375,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.048255948945367555,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1310.225,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.056527891553450615,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1403.8125,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.06368082590822821,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1497.4,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.06992675697342299,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1590.9875,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.07542715452044702,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1684.575,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.08030768144815958,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1778.1625,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.0846671826274239,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "FCC",
+   "0.6": "FCC",
+   "0.65": "FCC",
+   "0.7": "FCC",
+   "0.75": "FCC",
+   "0.8": "FCC",
+   "0.85": "FCC",
+   "0.9": "FCC",
+   "0.95": "FCC"
+  },
+  "vec": 8.25,
+  "vec_rule": "FCC",
+  "delta": 1.629686018030695,
+  "Omega": 5.753156867913763,
+  "dH_mix": -3.75,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "CoCrNi",
+  "observed": "FCC",
+  "Tm_mix": 1892.0,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1040.6000000000001,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.03281142588402797,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1135.2,
+    "predicted": "FCC+HCP",
+    "phases": [
+     [
+      "HCP",
+      0.8570502790866003
+     ],
+     [
+      "FCC",
+      0.14294972091339983
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.0244548731437102,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1229.8,
+    "predicted": "FCC+HCP",
+    "phases": [
+     [
+      "HCP",
+      0.6577571346848822
+     ],
+     [
+      "FCC",
+      0.3422428653151178
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.017395374576996803,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1324.3999999999999,
+    "predicted": "FCC+HCP",
+    "phases": [
+     [
+      "FCC",
+      0.5400337096456791
+     ],
+     [
+      "HCP",
+      0.45996629035432096
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.011353235255038951,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1419.0,
+    "predicted": "FCC+HCP",
+    "phases": [
+     [
+      "FCC",
+      0.7357434396164457
+     ],
+     [
+      "HCP",
+      0.2642565603835542
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.006123725561202775,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1513.6000000000001,
+    "predicted": "FCC+HCP",
+    "phases": [
+     [
+      "FCC",
+      0.9289561150776354
+     ],
+     [
+      "HCP",
+      0.07104388492236452
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.0015535498073557807,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1608.2,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.002474345747321971,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1702.8,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.006050881222249949,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1797.3999999999999,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.009247947803425083,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "HCP",
+   "0.6": "FCC+HCP",
+   "0.65": "FCC+HCP",
+   "0.7": "FCC+HCP",
+   "0.75": "FCC+HCP",
+   "0.8": "FCC+HCP",
+   "0.85": "FCC",
+   "0.9": "FCC",
+   "0.95": "FCC"
+  },
+  "vec": 8.333333333333332,
+  "vec_rule": "FCC",
+  "delta": 1.7009818106057344,
+  "Omega": 3.535001501847086,
+  "dH_mix": -4.888888888888888,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "Al0.3CoCrFeNi",
+  "observed": "FCC",
+  "Tm_mix": 1806.2886046511628,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 993.4587325581397,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9414902434295622
+     ],
+     [
+      "B2",
+      0.05850975657043784
+     ]
+    ],
+    "certified_nash": false,
+    "framework_model_consistent": false,
+    "ess_margin": -0.6512641890299795,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1083.7731627906976,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9418604538940563
+     ],
+     [
+      "B2",
+      0.05813954610594378
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.5014169995086224,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1174.087593023256,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9418604650162696
+     ],
+     [
+      "B2",
+      0.05813953498373028
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.3802868878083512,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1264.402023255814,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9418604651157823
+     ],
+     [
+      "B2",
+      0.05813953488421779
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.2815033444803059,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1354.716453488372,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9522422476786251
+     ],
+     [
+      "B2",
+      0.0477577523213748
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.20036095705424417,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1445.0308837209304,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9647999494730485
+     ],
+     [
+      "B2",
+      0.03520005052695151
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.1333157428081324,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1535.3453139534884,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9773128581984574
+     ],
+     [
+      "B2",
+      0.022687141801542663
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.07763628143252355,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1625.6597441860465,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.9898860325212347
+     ],
+     [
+      "B2",
+      0.010113967478765178
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.03124258819549386,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1715.9741744186047,
+    "predicted": "FCC",
+    "phases": [
+     [
+      "FCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.006880020107677964,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "FCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": false,
+  "n_consistent": 8,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "FCC+B2",
+   "0.6": "FCC+B2",
+   "0.65": "FCC+B2",
+   "0.7": "FCC+B2",
+   "0.75": "FCC+B2",
+   "0.8": "FCC+B2",
+   "0.85": "FCC+B2",
+   "0.9": "FCC+B2",
+   "0.95": "FCC"
+  },
+  "vec": 7.88372093023256,
+  "vec_rule": "FCC+BCC",
+  "delta": 3.2899593233273396,
+  "Omega": 3.1872489875131587,
+  "dH_mix": -7.268793942671715,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "AlCoCrFeNi",
+  "observed": "BCC+B2",
+  "Tm_mix": 1684.094,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 926.2517000000001,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.5999999999856607
+     ],
+     [
+      "B2",
+      0.4000000000143394
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.5999999999856607,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1010.4564,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6000000000031412
+     ],
+     [
+      "B2",
+      0.39999999999685876
+     ]
+    ],
+    "certified_nash": false,
+    "framework_model_consistent": false,
+    "ess_margin": -0.6000000000031412,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1094.6611,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6020483268815583
+     ],
+     [
+      "B2",
+      0.39795167311844165
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6020483268815584,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1178.8658,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6055708567136839
+     ],
+     [
+      "B2",
+      0.39442914328631606
+     ]
+    ],
+    "certified_nash": false,
+    "framework_model_consistent": false,
+    "ess_margin": -0.6055708567136839,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1263.0705,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6095091644635492
+     ],
+     [
+      "B2",
+      0.3904908355364509
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6095091644635491,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1347.2752,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6137771310055897
+     ],
+     [
+      "B2",
+      0.3862228689944103
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6137771310055897,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1431.4799,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6182982858884981
+     ],
+     [
+      "B2",
+      0.3817017141115019
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6182982858884981,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1515.6846,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6230032976988855
+     ],
+     [
+      "B2",
+      0.37699670230111454
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6230032976988855,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1599.8893,
+    "predicted": "FCC+B2",
+    "phases": [
+     [
+      "FCC",
+      0.6254601797017406
+     ],
+     [
+      "B2",
+      0.37453982029825944
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": -0.6254601797017405,
+    "replicator": "0/20",
+    "replicator_outcomes": [
+     "FCC+B2",
+     "FCC+BCC"
+    ],
+    "model_match": false,
+    "strict_ess_match": false
+   }
+  ],
+  "framework_model_consistent_all": false,
+  "n_consistent": 7,
+  "n_T": 9,
+  "match_T_fracs": [],
+  "model_match_any": false,
+  "strict_ess_match_any": false,
+  "predicted_by_T": {
+   "0.55": "FCC+B2",
+   "0.6": "FCC+B2",
+   "0.65": "FCC+B2",
+   "0.7": "FCC+B2",
+   "0.75": "FCC+B2",
+   "0.8": "FCC+B2",
+   "0.85": "FCC+B2",
+   "0.9": "FCC+B2",
+   "0.95": "FCC+B2"
+  },
+  "vec": 7.200000000000001,
+  "vec_rule": "FCC+BCC",
+  "delta": 4.703284097280658,
+  "Omega": 1.8292119642774283,
+  "dH_mix": -12.320000000000004,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "NbMoTaW",
+  "observed": "BCC",
+  "Tm_mix": 3157.75,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1736.7625,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 1.2120559437847171,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1894.6499999999999,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 1.0814440971761612,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 2052.5375,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.8885561001455564,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 2210.4249999999997,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.7222640056502454,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 2368.3125,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.5774343500298664,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 2526.2000000000003,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.4502639749383619,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 2684.0875,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.33789456115660377,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 2841.975,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.2381629811791952,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 2999.8624999999997,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.14941774753436943,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "BCC",
+   "0.6": "BCC",
+   "0.65": "BCC",
+   "0.7": "BCC",
+   "0.75": "BCC",
+   "0.8": "BCC",
+   "0.85": "BCC",
+   "0.9": "BCC",
+   "0.95": "BCC"
+  },
+  "vec": 5.5,
+  "vec_rule": "BCC",
+  "delta": 2.7335038248642656,
+  "Omega": 5.599561629795652,
+  "dH_mix": -6.5,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "NbMoTaVW",
+  "observed": "BCC",
+  "Tm_mix": 2962.8,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1629.5400000000002,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 1.1053851568554747,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1777.68,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.9220674125151734,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1925.8200000000002,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.7623150613829235,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 2073.96,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.6219736997533181,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 2222.1000000000004,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.49762062629632786,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 2370.2400000000002,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.38671050489443215,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 2518.38,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.28738105790586244,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 2666.5200000000004,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.19808847515195582,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 2814.66,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.11757367243187167,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "BCC",
+   "0.6": "BCC",
+   "0.65": "BCC",
+   "0.7": "BCC",
+   "0.75": "BCC",
+   "0.8": "BCC",
+   "0.85": "BCC",
+   "0.9": "BCC",
+   "0.95": "BCC"
+  },
+  "vec": 5.4,
+  "vec_rule": "BCC",
+  "delta": 3.0949223029508617,
+  "Omega": 8.54462028754824,
+  "dH_mix": -4.640000000000001,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "HfNbTaTiZr",
+  "observed": "BCC",
+  "Tm_mix": 2523.0,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1387.65,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.2149326685474835,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1513.8,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.250054922560234,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1639.95,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.27218173539675816,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1766.1,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.2849786423644669,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1892.25,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.2910848055876536,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 2018.4,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.26626831629756365,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 2144.5499999999997,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.18845371887289875,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 2270.7000000000003,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.11657995379011932,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 2396.85,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.050323671199094644,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "BCC",
+   "0.6": "BCC",
+   "0.65": "BCC",
+   "0.7": "BCC",
+   "0.75": "BCC",
+   "0.8": "BCC",
+   "0.85": "BCC",
+   "0.9": "BCC",
+   "0.95": "BCC"
+  },
+  "vec": 4.3999999999999995,
+  "vec_rule": "BCC",
+  "delta": 4.859133769542051,
+  "Omega": 12.41242847741489,
+  "dH_mix": 2.72,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "HfNbTiZr",
+  "observed": "BCC",
+  "Tm_mix": 2331.25,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 1282.1875,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.07036664141573112,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1398.75,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.11441115688163483,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1515.3125,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.14521283353837,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1631.875,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.16613876314681697,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1748.4375,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.1796509576888694,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1865.0,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.18758488257397432,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1981.5625,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.19133366933275187,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 2098.125,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.12888830489749292,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 2214.6875,
+    "predicted": "BCC",
+    "phases": [
+     [
+      "BCC",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.06325146565134454,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "BCC"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "BCC",
+   "0.6": "BCC",
+   "0.65": "BCC",
+   "0.7": "BCC",
+   "0.75": "BCC",
+   "0.8": "BCC",
+   "0.85": "BCC",
+   "0.9": "BCC",
+   "0.95": "BCC"
+  },
+  "vec": 4.25,
+  "vec_rule": "BCC",
+  "delta": 5.163434492240575,
+  "Omega": 10.748267889667925,
+  "dH_mix": 2.5,
+  "dropped_phases": []
+ },
+ {
+  "alloy": "DyGdHoTbY",
+  "observed": "HCP",
+  "Tm_mix": 1689.2,
+  "scan": [
+   {
+    "T_frac": 0.55,
+    "T": 929.0600000000001,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.22228532342757523,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.6,
+    "T": 1013.52,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.18151542222153383,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.65,
+    "T": 1097.98,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.14692688672950238,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.7,
+    "T": 1182.44,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.11706148073851996,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.75,
+    "T": 1266.9,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.09069933924080664,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.8,
+    "T": 1351.3600000000001,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.066942502461107,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.85,
+    "T": 1435.82,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.0452072778714776,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.9,
+    "T": 1520.28,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.025217341552061123,
+    "replicator": "20/20",
+    "replicator_outcomes": [
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": true
+   },
+   {
+    "T_frac": 0.95,
+    "T": 1604.74,
+    "predicted": "HCP",
+    "phases": [
+     [
+      "HCP",
+      1.0
+     ]
+    ],
+    "certified_nash": true,
+    "framework_model_consistent": true,
+    "ess_margin": 0.00697526898159051,
+    "replicator": "9/20",
+    "replicator_outcomes": [
+     "BCC+HCP",
+     "HCP"
+    ],
+    "model_match": true,
+    "strict_ess_match": false
+   }
+  ],
+  "framework_model_consistent_all": true,
+  "n_consistent": 9,
+  "n_T": 9,
+  "match_T_fracs": [
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "model_match_any": true,
+  "strict_ess_match_any": true,
+  "predicted_by_T": {
+   "0.55": "HCP",
+   "0.6": "HCP",
+   "0.65": "HCP",
+   "0.7": "HCP",
+   "0.75": "HCP",
+   "0.8": "HCP",
+   "0.85": "HCP",
+   "0.9": "HCP",
+   "0.95": "HCP"
+  },
+  "vec": 3.0000000000000004,
+  "vec_rule": "BCC",
+  "delta": 0.7681007908409125,
+  "Omega": 1000.0,
+  "dH_mix": 0.0,
+  "dropped_phases": [
+   "FCC"
+  ]
+ }
+]

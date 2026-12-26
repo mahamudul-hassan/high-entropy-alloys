@@ -1,0 +1,10 @@
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+matplotlib==3.11.2
+jax==0.10.1
+optuna==4.8.0
+pyscipopt==6.3.0
+pycalphad==0.11.2
+espei==0.9.1
+matminer==0.10.1

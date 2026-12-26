@@ -1,0 +1,1750 @@
+{
+ "Miracle2016": {
+  "bib_title": "A critical review of high entropy alloys and related concepts",
+  "bib_year": "2016",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "A critical review of high entropy alloys and related concepts",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2016.08.081",
+  "volume": "122",
+  "page": "448-511",
+  "year": 2017,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Miracle",
+    "D.B."
+   ],
+   [
+    "Senkov",
+    "O.N."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "George2019": {
+  "bib_title": "High-entropy alloys",
+  "bib_year": "2019",
+  "bib_journal": "Nat. Rev. Mater.",
+  "cr_title": "High-entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1038/s41578-019-0121-4",
+  "volume": "4",
+  "page": "515-534",
+  "year": 2019,
+  "journal": "Nature Reviews Materials",
+  "authors": [
+   [
+    "George",
+    "Easo P."
+   ],
+   [
+    "Raabe",
+    "Dierk"
+   ],
+   [
+    "Ritchie",
+    "Robert O."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ZhangY2013": {
+  "bib_title": "Microstructures and properties of high-entropy alloys",
+  "bib_year": "2013",
+  "bib_journal": "Prog. Mater. Sci.",
+  "cr_title": "Simulation and Calculation for Predicting Structures and Properties of High-Entropy Alloys",
+  "similarity": 0.713,
+  "doi": "10.5772/intechopen.105963",
+  "volume": null,
+  "page": null,
+  "year": 2023,
+  "journal": "High Entropy Materials - Microstructures and Properties",
+  "authors": [
+   [
+    "Zhang",
+    "Yong"
+   ],
+   [
+    "Yue",
+    "Yuanying"
+   ]
+  ],
+  "type": "book-chapter"
+ },
+ "Pickering2016": {
+  "bib_title": "High-entropy alloys: a critical assessment of their founding principles and future prospects",
+  "bib_year": "2016",
+  "bib_journal": "Int. Mater. Rev.",
+  "cr_title": "High-entropy alloys: a critical assessment of their founding principles and future prospects",
+  "similarity": 1.0,
+  "doi": "10.1080/09506608.2016.1180020",
+  "volume": "61",
+  "page": "183-202",
+  "year": 2016,
+  "journal": "International Materials Reviews",
+  "authors": [
+   [
+    "Pickering",
+    "E. J."
+   ],
+   [
+    "Jones",
+    "N. G."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ZhangY2008": {
+  "bib_title": "Solid-solution phase formation rules for multi-component alloys",
+  "bib_year": "2008",
+  "bib_journal": "Adv. Eng. Mater.",
+  "cr_title": "Solid‐Solution Phase Formation Rules for Multi‐component Alloys",
+  "similarity": 1.0,
+  "doi": "10.1002/adem.200700240",
+  "volume": "10",
+  "page": "534-538",
+  "year": 2008,
+  "journal": "Advanced Engineering Materials",
+  "authors": [
+   [
+    "Zhang",
+    "Y."
+   ],
+   [
+    "Zhou",
+    "Y. J."
+   ],
+   [
+    "Lin",
+    "J. P."
+   ],
+   [
+    "Chen",
+    "G. L."
+   ],
+   [
+    "Liaw",
+    "P. K."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Yang2012": {
+  "bib_title": "Prediction of high-entropy stabilized solid-solution in multi-component alloys",
+  "bib_year": "2012",
+  "bib_journal": "Mater. Chem. Phys.",
+  "cr_title": "Prediction of high-entropy stabilized solid-solution in multi-component alloys",
+  "similarity": 1.0,
+  "doi": "10.1016/j.matchemphys.2011.11.021",
+  "volume": "132",
+  "page": "233-238",
+  "year": 2012,
+  "journal": "Materials Chemistry and Physics",
+  "authors": [
+   [
+    "Yang",
+    "X."
+   ],
+   [
+    "Zhang",
+    "Y."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Guo2011PNS": {
+  "bib_title": "Phase stability in high entropy alloys: formation of solid-solution phase or amorphous phase",
+  "bib_year": "2011",
+  "bib_journal": "Prog. Nat. Sci. Mater. Int.",
+  "cr_title": "Phase stability in high entropy alloys: Formation of solid-solution phase or amorphous phase",
+  "similarity": 1.0,
+  "doi": "10.1016/s1002-0071(12)60080-x",
+  "volume": "21",
+  "page": "433-446",
+  "year": 2011,
+  "journal": "Progress in Natural Science: Materials International",
+  "authors": [
+   [
+    "GUO",
+    "Sheng"
+   ],
+   [
+    "LIU",
+    "C.T."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Poletti2014": {
+  "bib_title": "Electronic and thermodynamic criteria for the occurrence of high entropy alloys in metallic systems",
+  "bib_year": "2014",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Electronic and thermodynamic criteria for the occurrence of high entropy alloys in metallic systems",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2014.04.033",
+  "volume": "75",
+  "page": "297-306",
+  "year": 2014,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Poletti",
+    "M.G."
+   ],
+   [
+    "Battezzati",
+    "L."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ChenW2023": {
+  "bib_title": "A map of single-phase high-entropy alloys",
+  "bib_year": "2023",
+  "bib_journal": "Nat. Commun.",
+  "cr_title": "A map of single-phase high-entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1038/s41467-023-38423-7",
+  "volume": "14",
+  "page": "2856",
+  "year": 2023,
+  "journal": "Nature Communications",
+  "authors": [
+   [
+    "Chen",
+    "Wei"
+   ],
+   [
+    "Hilhorst",
+    "Antoine"
+   ],
+   [
+    "Bokas",
+    "Georgios"
+   ],
+   [
+    "Gorsse",
+    "Stéphane"
+   ],
+   [
+    "Jacques",
+    "Pascal J."
+   ],
+   [
+    "Hautier",
+    "Geoffroy"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ChenHL2017": {
+  "bib_title": "Database development and Calphad calculations for high entropy alloys: challenges, strategies, and tips",
+  "bib_year": "2017",
+  "bib_journal": "Mater. Chem. Phys.",
+  "cr_title": "Database development and Calphad calculations for high entropy alloys: Challenges, strategies, and tips",
+  "similarity": 1.0,
+  "doi": "10.1016/j.matchemphys.2017.07.082",
+  "volume": "210",
+  "page": "279-290",
+  "year": 2018,
+  "journal": "Materials Chemistry and Physics",
+  "authors": [
+   [
+    "Chen",
+    "Hai-Lin"
+   ],
+   [
+    "Mao",
+    "Huahai"
+   ],
+   [
+    "Chen",
+    "Qing"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "AbuOdeh2018": {
+  "bib_title": "Efficient exploration of the high entropy alloy composition-phase space",
+  "bib_year": "2018",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Efficient exploration of the High Entropy Alloy composition-phase space",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2018.04.012",
+  "volume": "152",
+  "page": "41-57",
+  "year": 2018,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Abu-Odeh",
+    "A."
+   ],
+   [
+    "Galvan",
+    "E."
+   ],
+   [
+    "Kirk",
+    "T."
+   ],
+   [
+    "Mao",
+    "H."
+   ],
+   [
+    "Chen",
+    "Q."
+   ],
+   [
+    "Mason",
+    "P."
+   ],
+   [
+    "Malak",
+    "R."
+   ],
+   [
+    "Arróyave",
+    "R."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Feng2021": {
+  "bib_title": "High-throughput design of high-performance lightweight high-entropy alloys",
+  "bib_year": "2021",
+  "bib_journal": "Nat. Commun.",
+  "cr_title": "High-throughput design of high-performance lightweight high-entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1038/s41467-021-24523-9",
+  "volume": "12",
+  "page": "4329",
+  "year": 2021,
+  "journal": "Nature Communications",
+  "authors": [
+   [
+    "Feng",
+    "Rui"
+   ],
+   [
+    "Zhang",
+    "Chuan"
+   ],
+   [
+    "Gao",
+    "Michael C."
+   ],
+   [
+    "Pei",
+    "Zongrui"
+   ],
+   [
+    "Zhang",
+    "Fan"
+   ],
+   [
+    "Chen",
+    "Yan"
+   ],
+   [
+    "Ma",
+    "Dong"
+   ],
+   [
+    "An",
+    "Ke"
+   ],
+   [
+    "Poplawsky",
+    "Jonathan D."
+   ],
+   [
+    "Ouyang",
+    "Lizhi"
+   ],
+   [
+    "Ren",
+    "Yang"
+   ],
+   [
+    "Hawk",
+    "Jeffrey A."
+   ],
+   [
+    "Widom",
+    "Michael"
+   ],
+   [
+    "Liaw",
+    "Peter K."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Zeng2021": {
+  "bib_title": "Revealing high-fidelity phase selection rules for high entropy alloys: a combined CALPHAD and machine learning study",
+  "bib_year": "2021",
+  "bib_journal": "Mater. Des.",
+  "cr_title": "Revealing high-fidelity phase selection rules for high entropy alloys: A combined CALPHAD and machine learning study",
+  "similarity": 1.0,
+  "doi": "10.1016/j.matdes.2021.109532",
+  "volume": "202",
+  "page": "109532",
+  "year": 2021,
+  "journal": "Materials &amp; Design",
+  "authors": [
+   [
+    "Zeng",
+    "Yingzhi"
+   ],
+   [
+    "Man",
+    "Mengren"
+   ],
+   [
+    "Bai",
+    "Kewu"
+   ],
+   [
+    "Zhang",
+    "Yong-Wei"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Huang2019": {
+  "bib_title": "Machine-learning phase prediction of high-entropy alloys",
+  "bib_year": "2019",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Machine-learning phase prediction of high-entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2019.03.012",
+  "volume": "169",
+  "page": "225-236",
+  "year": 2019,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Huang",
+    "Wenjiang"
+   ],
+   [
+    "Martin",
+    "Pedro"
+   ],
+   [
+    "Zhuang",
+    "Houlong L."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Pei2020": {
+  "bib_title": "Machine-learning informed prediction of high-entropy solid solution formation: beyond the Hume-Rothery rules",
+  "bib_year": "2020",
+  "bib_journal": "npj Comput. Mater.",
+  "cr_title": "Machine-learning informed prediction of high-entropy solid solution formation: Beyond the Hume-Rothery rules",
+  "similarity": 1.0,
+  "doi": "10.1038/s41524-020-0308-7",
+  "volume": "6",
+  "page": "50",
+  "year": 2020,
+  "journal": "npj Computational Materials",
+  "authors": [
+   [
+    "Pei",
+    "Zongrui"
+   ],
+   [
+    "Yin",
+    "Junqi"
+   ],
+   [
+    "Hawk",
+    "Jeffrey A."
+   ],
+   [
+    "Alman",
+    "David E."
+   ],
+   [
+    "Gao",
+    "Michael C."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "LiuX2022": {
+  "bib_title": "Machine learning for high-entropy alloys: progress, challenges and opportunities",
+  "bib_year": "2022",
+  "bib_journal": "Prog. Mater. Sci.",
+  "cr_title": "Machine learning for high-entropy alloys: Progress, challenges and opportunities",
+  "similarity": 1.0,
+  "doi": "10.1016/j.pmatsci.2022.101018",
+  "volume": "131",
+  "page": "101018",
+  "year": 2023,
+  "journal": "Progress in Materials Science",
+  "authors": [
+   [
+    "Liu",
+    "Xianglin"
+   ],
+   [
+    "Zhang",
+    "Jiaxin"
+   ],
+   [
+    "Pei",
+    "Zongrui"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Singh2013": {
+  "bib_title": "On the formation of disordered solid solutions in multi-component alloys",
+  "bib_year": "2013",
+  "bib_journal": "J. Alloys Compd.",
+  "cr_title": "On the formation of disordered solid solutions in multi-component alloys",
+  "similarity": 1.0,
+  "doi": "10.1016/j.jallcom.2013.10.133",
+  "volume": "587",
+  "page": "113-119",
+  "year": 2014,
+  "journal": "Journal of Alloys and Compounds",
+  "authors": [
+   [
+    "Singh",
+    "Anil Kumar"
+   ],
+   [
+    "Subramaniam",
+    "Anandh"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Conway2021": {
+  "bib_title": "High entropy alloys towards industrial applications: high-throughput screening and experimental investigation",
+  "bib_year": "2021",
+  "bib_journal": "Mater. Sci. Eng. A",
+  "cr_title": "High entropy alloys towards industrial applications: High-throughput screening and experimental investigation",
+  "similarity": 1.0,
+  "doi": "10.1016/j.msea.2021.142297",
+  "volume": "830",
+  "page": "142297",
+  "year": 2022,
+  "journal": "Materials Science and Engineering: A",
+  "authors": [
+   [
+    "Conway",
+    "Patrick L.J."
+   ],
+   [
+    "Klaver",
+    "T.P.C."
+   ],
+   [
+    "Steggo",
+    "Jacob"
+   ],
+   [
+    "Ghassemali",
+    "Ehsan"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Alam2023": {
+  "bib_title": "Revisiting the phase stability rules in the design of high-entropy alloys: a case study of quaternary alloys produced by mechanical alloying",
+  "bib_year": "2023",
+  "bib_journal": "Intermetallics",
+  "cr_title": "Revisiting the phase stability rules in the design of high-entropy alloys: A case study of quaternary alloys produced by mechanical alloying",
+  "similarity": 1.0,
+  "doi": "10.1016/j.intermet.2023.107919",
+  "volume": "159",
+  "page": "107919",
+  "year": 2023,
+  "journal": "Intermetallics",
+  "authors": [
+   [
+    "Alam",
+    "Intekhab"
+   ],
+   [
+    "Adaan-Nyiak",
+    "Moses A."
+   ],
+   [
+    "Tiamiyu",
+    "Ahmed A."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Hofbauer2003": {
+  "bib_title": "Evolutionary game dynamics",
+  "bib_year": "2003",
+  "bib_journal": "Bull. Am. Math. Soc.",
+  "cr_title": "Evolutionary game dynamics",
+  "similarity": 1.0,
+  "doi": "10.1090/s0273-0979-03-00988-1",
+  "volume": "40",
+  "page": "479-519",
+  "year": 2003,
+  "journal": "Bulletin of the American Mathematical Society",
+  "authors": [
+   [
+    "Hofbauer",
+    "Josef"
+   ],
+   [
+    "Sigmund",
+    "Karl"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Martins2025": {
+  "bib_title": "Counterclockwise dissipativity, potential games, and evolutionary Nash equilibrium learning",
+  "bib_year": "2025",
+  "bib_journal": "IEEE Trans. Autom. Control",
+  "cr_title": "Counterclockwise Dissipativity, Potential Games, and Evolutionary Nash Equilibrium Learning",
+  "similarity": 1.0,
+  "doi": "10.1109/tac.2025.3603006",
+  "volume": "71",
+  "page": "652-659",
+  "year": 2026,
+  "journal": "IEEE Transactions on Automatic Control",
+  "authors": [
+   [
+    "Martins",
+    "Nuno C."
+   ],
+   [
+    "Certório",
+    "Jair"
+   ],
+   [
+    "Hankins",
+    "Matthew S."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "MartinezPiazuelo2022": {
+  "bib_title": "Nash equilibrium seeking in full-potential population games under capacity and migration constraints",
+  "bib_year": "2022",
+  "bib_journal": "Automatica",
+  "cr_title": "Nash equilibrium seeking in full-potential population games under capacity and migration constraints",
+  "similarity": 1.0,
+  "doi": "10.1016/j.automatica.2022.110285",
+  "volume": "141",
+  "page": "110285",
+  "year": 2022,
+  "journal": "Automatica",
+  "authors": [
+   [
+    "Martinez-Piazuelo",
+    "Juan"
+   ],
+   [
+    "Quijano",
+    "Nicanor"
+   ],
+   [
+    "Ocampo-Martinez",
+    "Carlos"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Rao2022": {
+  "bib_title": "Machine learning--enabled high-entropy alloy discovery",
+  "bib_year": "2022",
+  "bib_journal": "Science",
+  "cr_title": "Machine learning–enabled high-entropy alloy discovery",
+  "similarity": 1.0,
+  "doi": "10.1126/science.abo4940",
+  "volume": "378",
+  "page": "78-85",
+  "year": 2022,
+  "journal": "Science",
+  "authors": [
+   [
+    "Rao",
+    "Ziyuan"
+   ],
+   [
+    "Tung",
+    "Po-Yen"
+   ],
+   [
+    "Xie",
+    "Ruiwen"
+   ],
+   [
+    "Wei",
+    "Ye"
+   ],
+   [
+    "Zhang",
+    "Hongbin"
+   ],
+   [
+    "Ferrari",
+    "Alberto"
+   ],
+   [
+    "Klaver",
+    "T.P.C."
+   ],
+   [
+    "Körmann",
+    "Fritz"
+   ],
+   [
+    "Sukumar",
+    "Prithiv Thoudden"
+   ],
+   [
+    "Kwiatkowski da Silva",
+    "Alisson"
+   ],
+   [
+    "Chen",
+    "Yao"
+   ],
+   [
+    "Li",
+    "Zhiming"
+   ],
+   [
+    "Ponge",
+    "Dirk"
+   ],
+   [
+    "Neugebauer",
+    "Jörg"
+   ],
+   [
+    "Gutfleisch",
+    "Oliver"
+   ],
+   [
+    "Bauer",
+    "Stefan"
+   ],
+   [
+    "Raabe",
+    "Dierk"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Wen2019": {
+  "bib_title": "Machine learning assisted design of high entropy alloys with desired property",
+  "bib_year": "2019",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Machine learning assisted design of high entropy alloys with desired property",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2019.03.010",
+  "volume": "170",
+  "page": "109-117",
+  "year": 2019,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Wen",
+    "Cheng"
+   ],
+   [
+    "Zhang",
+    "Yan"
+   ],
+   [
+    "Wang",
+    "Changxin"
+   ],
+   [
+    "Xue",
+    "Dezhen"
+   ],
+   [
+    "Bai",
+    "Yang"
+   ],
+   [
+    "Antonov",
+    "Stoichko"
+   ],
+   [
+    "Dai",
+    "Lanhong"
+   ],
+   [
+    "Lookman",
+    "Turab"
+   ],
+   [
+    "Su",
+    "Yanjing"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Khatamsaz2023": {
+  "bib_title": "Bayesian optimization with active learning of design constraints using an entropy-based approach",
+  "bib_year": "2023",
+  "bib_journal": "npj Comput. Mater.",
+  "cr_title": "Bayesian optimization with active learning of design constraints using an entropy-based approach",
+  "similarity": 1.0,
+  "doi": "10.1038/s41524-023-01006-7",
+  "volume": "9",
+  "page": "49",
+  "year": 2023,
+  "journal": "npj Computational Materials",
+  "authors": [
+   [
+    "Khatamsaz",
+    "Danial"
+   ],
+   [
+    "Vela",
+    "Brent"
+   ],
+   [
+    "Singh",
+    "Prashant"
+   ],
+   [
+    "Johnson",
+    "Duane D."
+   ],
+   [
+    "Allaire",
+    "Douglas"
+   ],
+   [
+    "Arróyave",
+    "Raymundo"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Paramore2025": {
+  "bib_title": "Two-shot optimization of compositionally complex refractory alloys",
+  "bib_year": "2025",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Two-Shot Optimization of Compositionally Complex Refractory Alloys",
+  "similarity": 1.0,
+  "doi": "10.2139/ssrn.5000547",
+  "volume": null,
+  "page": null,
+  "year": 2024,
+  "journal": "",
+  "authors": [
+   [
+    "Paramore",
+    "James"
+   ],
+   [
+    "Hastings",
+    "Trevor"
+   ],
+   [
+    "Butler",
+    "Brady"
+   ],
+   [
+    "Hurst",
+    "Michael"
+   ],
+   [
+    "Lewis",
+    "Daniel"
+   ],
+   [
+    "Norris",
+    "Eli"
+   ],
+   [
+    "Barkai",
+    "Benjamin"
+   ],
+   [
+    "Cline",
+    "Joshua"
+   ],
+   [
+    "Miller",
+    "Braden"
+   ],
+   [
+    "Cortes",
+    "Jose"
+   ],
+   [
+    "Karaman",
+    "Ibrahim"
+   ],
+   [
+    "Pharr",
+    "George"
+   ],
+   [
+    "Arroyave",
+    "R."
+   ]
+  ],
+  "type": "posted-content"
+ },
+ "Sulley2024": {
+  "bib_title": "Accelerating high-entropy alloy discovery: efficient exploration via active learning",
+  "bib_year": "2024",
+  "bib_journal": "Scr. Mater.",
+  "cr_title": "Accelerating High-Entropy Alloy Discovery: Efficient Exploration Via Active Learning",
+  "similarity": 1.0,
+  "doi": "10.2139/ssrn.4747000",
+  "volume": null,
+  "page": null,
+  "year": 2024,
+  "journal": "",
+  "authors": [
+   [
+    "Sulley",
+    "Gloria  A."
+   ],
+   [
+    "Raush",
+    "Jonathan"
+   ],
+   [
+    "Montemore",
+    "Matthew  M."
+   ],
+   [
+    "Hamm",
+    "Jihun"
+   ]
+  ],
+  "type": "posted-content"
+ },
+ "XiongW2022": {
+  "bib_title": "Refractory high-entropy alloys: a focused review of preparation methods and properties",
+  "bib_year": "2022",
+  "bib_journal": "J. Mater. Sci. Technol.",
+  "cr_title": "Refractory high-entropy alloys: A focused review of preparation methods and properties",
+  "similarity": 1.0,
+  "doi": "10.1016/j.jmst.2022.08.046",
+  "volume": "142",
+  "page": "196-215",
+  "year": 2023,
+  "journal": "Journal of Materials Science &amp; Technology",
+  "authors": [
+   [
+    "Xiong",
+    "Wei"
+   ],
+   [
+    "Guo",
+    "Amy X.Y."
+   ],
+   [
+    "Zhan",
+    "Shuai"
+   ],
+   [
+    "Liu",
+    "Chain-Tsuan"
+   ],
+   [
+    "Cao",
+    "Shan Cecilia"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "LiG2025": {
+  "bib_title": "Microstructures, properties and preparations of lightweight refractory high-entropy alloys: a review",
+  "bib_year": "2025",
+  "bib_journal": "J. Mater. Res. Technol.",
+  "cr_title": "Microstructures, properties and preparations of lightweight refractory high-entropy alloys: A review",
+  "similarity": 1.0,
+  "doi": "10.1016/j.jmrt.2025.02.003",
+  "volume": "35",
+  "page": "3183-3204",
+  "year": 2025,
+  "journal": "Journal of Materials Research and Technology",
+  "authors": [
+   [
+    "Li",
+    "Gengchen"
+   ],
+   [
+    "Wu",
+    "Zhibin"
+   ],
+   [
+    "Dong",
+    "Yajing"
+   ],
+   [
+    "Hu",
+    "Zhen"
+   ],
+   [
+    "Jia",
+    "Yuefei"
+   ],
+   [
+    "Wu",
+    "Shiwei"
+   ],
+   [
+    "Mu",
+    "Yongkun"
+   ],
+   [
+    "Sun",
+    "Kang"
+   ],
+   [
+    "Jia",
+    "Yandong"
+   ],
+   [
+    "Wang",
+    "Gang"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Zareipour2024": {
+  "bib_title": "Formation and significance of topologically close-packed Laves phases in refractory high-entropy alloys",
+  "bib_year": "2024",
+  "bib_journal": "J. Alloys Compd.",
+  "cr_title": "Formation and significance of topologically close-packed Laves phases in refractory high-entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1016/j.jallcom.2024.174148",
+  "volume": "986",
+  "page": "174148",
+  "year": 2024,
+  "journal": "Journal of Alloys and Compounds",
+  "authors": [
+   [
+    "Zareipour",
+    "Farzaneh"
+   ],
+   [
+    "Shahmir",
+    "Hamed"
+   ],
+   [
+    "Huang",
+    "Yi"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Coury2018": {
+  "bib_title": "Phase equilibria, mechanical properties and design of quaternary refractory high entropy alloys",
+  "bib_year": "2018",
+  "bib_journal": "Mater. Des.",
+  "cr_title": "Phase equilibria, mechanical properties and design of quaternary refractory high entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1016/j.matdes.2018.06.003",
+  "volume": "155",
+  "page": "244-256",
+  "year": 2018,
+  "journal": "Materials &amp; Design",
+  "authors": [
+   [
+    "Coury",
+    "Francisco Gil"
+   ],
+   [
+    "Butler",
+    "Todd"
+   ],
+   [
+    "Chaput",
+    "Kevin"
+   ],
+   [
+    "Saville",
+    "Alec"
+   ],
+   [
+    "Copley",
+    "John"
+   ],
+   [
+    "Foltz",
+    "John"
+   ],
+   [
+    "Mason",
+    "Paul"
+   ],
+   [
+    "Clarke",
+    "Kester"
+   ],
+   [
+    "Kaufman",
+    "Michael"
+   ],
+   [
+    "Clarke",
+    "Amy"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "GaoT2024": {
+  "bib_title": "Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance",
+  "bib_year": "2024",
+  "bib_journal": "npj Comput. Mater.",
+  "cr_title": "Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance",
+  "similarity": 1.0,
+  "doi": "10.1038/s41524-024-01457-6",
+  "volume": "10",
+  "page": "256",
+  "year": 2024,
+  "journal": "npj Computational Materials",
+  "authors": [
+   [
+    "Gao",
+    "Tianchuang"
+   ],
+   [
+    "Gao",
+    "Jianbao"
+   ],
+   [
+    "Yang",
+    "Shenglan"
+   ],
+   [
+    "Zhang",
+    "Lijun"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Muller2020": {
+  "error": "no result"
+ },
+ "Borg2020": {
+  "bib_title": "Expanded dataset of mechanical properties and observed phases of multi-principal element alloys",
+  "bib_year": "2020",
+  "bib_journal": "Sci. Data",
+  "cr_title": "Expanded dataset of mechanical properties and observed phases of multi-principal element alloys",
+  "similarity": 1.0,
+  "doi": "10.1038/s41597-020-00768-9",
+  "volume": "7",
+  "page": "430",
+  "year": 2020,
+  "journal": "Scientific Data",
+  "authors": [
+   [
+    "Borg",
+    "Christopher K. H."
+   ],
+   [
+    "Frey",
+    "Carolina"
+   ],
+   [
+    "Moh",
+    "Jasper"
+   ],
+   [
+    "Pollock",
+    "Tresa M."
+   ],
+   [
+    "Gorsse",
+    "Stéphane"
+   ],
+   [
+    "Miracle",
+    "Daniel B."
+   ],
+   [
+    "Senkov",
+    "Oleg N."
+   ],
+   [
+    "Meredig",
+    "Bryce"
+   ],
+   [
+    "Saal",
+    "James E."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "YangS2020": {
+  "bib_title": "Revisit the VEC rule in high entropy alloys (HEAs) with high-throughput CALPHAD approach and its applications for material design: a case study with Al--Co--Cr--Fe--Ni system",
+  "bib_year": "2020",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Revisit the VEC Rule in High Entropy Alloys (HEAs) With High-Throughput CALPHAD Approach and Its Applications for Material Design-A Case Study With Al-Co-Cr-Fe-Ni System",
+  "similarity": 1.0,
+  "doi": "10.2139/ssrn.3513105",
+  "volume": null,
+  "page": null,
+  "year": 2020,
+  "journal": "SSRN Electronic Journal",
+  "authors": [
+   [
+    "Yang",
+    "Songge"
+   ],
+   [
+    "Lu",
+    "Jun"
+   ],
+   [
+    "Xing",
+    "Fangzhou"
+   ],
+   [
+    "Zhang",
+    "Lijun"
+   ],
+   [
+    "Zhong",
+    "Yu"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ChenR2017": {
+  "bib_title": "Composition design of high entropy alloys using the valence electron concentration to balance strength and ductility",
+  "bib_year": "2017",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Composition design of high entropy alloys using the valence electron concentration to balance strength and ductility",
+  "similarity": 1.0,
+  "doi": "10.1016/j.actamat.2017.10.058",
+  "volume": "144",
+  "page": "129-137",
+  "year": 2018,
+  "journal": "Acta Materialia",
+  "authors": [
+   [
+    "Chen",
+    "Ruirun"
+   ],
+   [
+    "Qin",
+    "Gang"
+   ],
+   [
+    "Zheng",
+    "Huiting"
+   ],
+   [
+    "Wang",
+    "Liang"
+   ],
+   [
+    "Su",
+    "Yanqing"
+   ],
+   [
+    "Chiu",
+    "YuLung"
+   ],
+   [
+    "Ding",
+    "Hongsheng"
+   ],
+   [
+    "Guo",
+    "Jingjie"
+   ],
+   [
+    "Fu",
+    "Hengzhi"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "ZhuS2025": {
+  "bib_title": "Accelerating CALPHAD-based phase diagram predictions in complex alloys using universal machine learning potentials: opportunities and challenges",
+  "bib_year": "2025",
+  "bib_journal": "Acta Mater.",
+  "cr_title": "Accelerating CALPHAD-Based Phase Diagram Predictions in Complex Alloys Using Universal Machine Learning Potentials: Opportunities and Challenges",
+  "similarity": 1.0,
+  "doi": "10.2139/ssrn.5043251",
+  "volume": null,
+  "page": null,
+  "year": 2024,
+  "journal": "",
+  "authors": [
+   [
+    "Zhu",
+    "Siya"
+   ],
+   [
+    "Sarıtürk",
+    "Doğuhan"
+   ],
+   [
+    "Arroyave",
+    "R."
+   ]
+  ],
+  "type": "posted-content"
+ },
+ "Risal2021": {
+  "bib_title": "Improving phase prediction accuracy for high entropy alloys with machine learning",
+  "bib_year": "2021",
+  "bib_journal": "Comput. Mater. Sci.",
+  "cr_title": "Improving phase prediction accuracy for high entropy alloys with Machine learning",
+  "similarity": 1.0,
+  "doi": "10.1016/j.commatsci.2021.110389",
+  "volume": "192",
+  "page": "110389",
+  "year": 2021,
+  "journal": "Computational Materials Science",
+  "authors": [
+   [
+    "Risal",
+    "Sandesh"
+   ],
+   [
+    "Zhu",
+    "Weihang"
+   ],
+   [
+    "Guillen",
+    "Pablo"
+   ],
+   [
+    "Sun",
+    "Li"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Guo2011JAP": {
+  "bib_title": "Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys",
+  "bib_year": "2011",
+  "bib_journal": "J. Appl. Phys.",
+  "cr_title": "Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys",
+  "similarity": 1.0,
+  "doi": "10.1063/1.3587228",
+  "volume": "109",
+  "page": "103505",
+  "year": 2011,
+  "journal": "Journal of Applied Physics",
+  "authors": [
+   [
+    "Guo",
+    "Sheng"
+   ],
+   [
+    "Ng",
+    "Chun"
+   ],
+   [
+    "Lu",
+    "Jian"
+   ],
+   [
+    "Liu",
+    "C. T."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Dinsdale1991": {
+  "bib_title": "SGTE data for pure elements",
+  "bib_year": "1991",
+  "bib_journal": "Calphad",
+  "cr_title": "SGTE data for pure elements",
+  "similarity": 1.0,
+  "doi": "10.1016/0364-5916(91)90030-n",
+  "volume": "15",
+  "page": "317-425",
+  "year": 1991,
+  "journal": "Calphad",
+  "authors": [
+   [
+    "Dinsdale",
+    "A.T."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Takeuchi2005": {
+  "bib_title": "Classification of bulk metallic glasses by atomic size difference, heat of mixing and period of constituent elements and its application to characterization of the main alloying element",
+  "bib_year": "2005",
+  "bib_journal": "Mater. Trans.",
+  "cr_title": "Classification of Bulk Metallic Glasses by Atomic Size Difference, Heat of Mixing and Period of Constituent Elements and Its Application to Characterization of the Main Alloying Element",
+  "similarity": 1.0,
+  "doi": "10.2320/matertrans.46.2817",
+  "volume": "46",
+  "page": "2817-2829",
+  "year": 2005,
+  "journal": "MATERIALS TRANSACTIONS",
+  "authors": [
+   [
+    "Takeuchi",
+    "Akira"
+   ],
+   [
+    "Inoue",
+    "Akihisa"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Achterberg2009": {
+  "bib_title": "SCIP: solving constraint integer programs",
+  "bib_year": "2009",
+  "bib_journal": "Math. Program. Comput.",
+  "cr_title": "SCIP: solving constraint integer programs",
+  "similarity": 1.0,
+  "doi": "10.1007/s12532-008-0001-1",
+  "volume": "1",
+  "page": "1-41",
+  "year": 2009,
+  "journal": "Mathematical Programming Computation",
+  "authors": [
+   [
+    "Achterberg",
+    "Tobias"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Haarnoja2018": {
+  "bib_title": "Soft actor-critic: off-policy maximum entropy deep reinforcement learning with a stochastic actor",
+  "bib_year": "2018",
+  "bib_journal": null,
+  "cr_title": "Composable Deep Reinforcement Learning for Robotic Manipulation",
+  "similarity": 0.541,
+  "doi": "10.1109/icra.2018.8460756",
+  "volume": null,
+  "page": "6244-6251",
+  "year": 2018,
+  "journal": "2018 IEEE International Conference on Robotics and Automation (ICRA)",
+  "authors": [
+   [
+    "Haarnoja",
+    "Tuomas"
+   ],
+   [
+    "Pong",
+    "Vitchyr"
+   ],
+   [
+    "Zhou",
+    "Aurick"
+   ],
+   [
+    "Dalal",
+    "Murtaza"
+   ],
+   [
+    "Abbeel",
+    "Pieter"
+   ],
+   [
+    "Levine",
+    "Sergey"
+   ]
+  ],
+  "type": "proceedings-article"
+ },
+ "Bergstra2011": {
+  "bib_title": "Algorithms for hyper-parameter optimization",
+  "bib_year": "2011",
+  "bib_journal": null,
+  "cr_title": "Hyperopt: a Python library for model selection and hyperparameter optimization",
+  "similarity": 0.583,
+  "doi": "10.1088/1749-4699/8/1/014008",
+  "volume": "8",
+  "page": "014008",
+  "year": 2015,
+  "journal": "Computational Science &amp; Discovery",
+  "authors": [
+   [
+    "Bergstra",
+    "James"
+   ],
+   [
+    "Komer",
+    "Brent"
+   ],
+   [
+    "Eliasmith",
+    "Chris"
+   ],
+   [
+    "Yamins",
+    "Dan"
+   ],
+   [
+    "Cox",
+    "David D"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Akiba2019": {
+  "bib_title": "Optuna: a next-generation hyperparameter optimization framework",
+  "bib_year": "2019",
+  "bib_journal": null,
+  "cr_title": "Direction change motion generation of peristaltic robot by numerical optimization",
+  "similarity": 0.503,
+  "doi": "10.1299/jsmermd.2021.2a1-i17",
+  "volume": "2021",
+  "page": "2A1-I17",
+  "year": 2021,
+  "journal": "The Proceedings of JSME annual Conference on Robotics and Mechatronics (Robomec)",
+  "authors": [
+   [
+    "AKIBA",
+    "Tomoki"
+   ],
+   [
+    "KAMAMICHI",
+    "Norihiro"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Siddique2026": {
+  "bib_title": "A computational framework for solving analytically intractable high-dimensional evolutionary games and applications in production",
+  "bib_year": "2026",
+  "bib_journal": "Int. J. Prod. Res.",
+  "cr_title": "A computational framework for solving analytically intractable high-dimensional evolutionary games and applications in production",
+  "similarity": 1.0,
+  "doi": "10.1080/00207543.2026.2762315",
+  "volume": null,
+  "page": "1-41",
+  "year": 2026,
+  "journal": "International Journal of Production Research",
+  "authors": [
+   [
+    "Siddique",
+    "Mahamudul Hassan"
+   ],
+   [
+    "Haque",
+    "Fahimul"
+   ],
+   [
+    "Aziz",
+    "Ridwan Al"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Ward2018": {
+  "bib_title": "Matminer: an open source toolkit for materials data mining",
+  "bib_year": "2018",
+  "bib_journal": "Comput. Mater. Sci.",
+  "cr_title": "Matminer: An open source toolkit for materials data mining",
+  "similarity": 1.0,
+  "doi": "10.1016/j.commatsci.2018.05.018",
+  "volume": "152",
+  "page": "60-69",
+  "year": 2018,
+  "journal": "Computational Materials Science",
+  "authors": [
+   [
+    "Ward",
+    "Logan"
+   ],
+   [
+    "Dunn",
+    "Alexander"
+   ],
+   [
+    "Faghaninia",
+    "Alireza"
+   ],
+   [
+    "Zimmermann",
+    "Nils E.R."
+   ],
+   [
+    "Bajaj",
+    "Saurabh"
+   ],
+   [
+    "Wang",
+    "Qi"
+   ],
+   [
+    "Montoya",
+    "Joseph"
+   ],
+   [
+    "Chen",
+    "Jiming"
+   ],
+   [
+    "Bystrom",
+    "Kyle"
+   ],
+   [
+    "Dylla",
+    "Maxwell"
+   ],
+   [
+    "Chard",
+    "Kyle"
+   ],
+   [
+    "Asta",
+    "Mark"
+   ],
+   [
+    "Persson",
+    "Kristin A."
+   ],
+   [
+    "Snyder",
+    "G. Jeffrey"
+   ],
+   [
+    "Foster",
+    "Ian"
+   ],
+   [
+    "Jain",
+    "Anubhav"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Bocklund2019": {
+  "bib_title": "ESPEI for efficient thermodynamic database development, modification, and uncertainty quantification: application to Cu--Mg",
+  "bib_year": "2019",
+  "bib_journal": "MRS Commun.",
+  "cr_title": "ESPEI for Efficient Thermodynamic Database Development, Modification, and Uncertainty Quantification: Application to Cu–Mg",
+  "similarity": 1.0,
+  "doi": "10.1201/9781003514466-19",
+  "volume": null,
+  "page": "393-416",
+  "year": 2024,
+  "journal": "Zentropy",
+  "authors": [
+   [
+    "Bocklund",
+    "Brandon"
+   ],
+   [
+    "Otis",
+    "Richard"
+   ],
+   [
+    "Egorov",
+    "Aleksei"
+   ],
+   [
+    "Obaied",
+    "Abdulmonem"
+   ],
+   [
+    "Roslyakova",
+    "Irina"
+   ],
+   [
+    "Liu",
+    "Zi-Kui"
+   ]
+  ],
+  "type": "book-chapter"
+ },
+ "Wilson1927": {
+  "bib_title": "Probable inference, the law of succession, and statistical inference",
+  "bib_year": "1927",
+  "bib_journal": "J. Am. Stat. Assoc.",
+  "cr_title": "Probable Inference, the Law of Succession, and Statistical Inference",
+  "similarity": 1.0,
+  "doi": "10.1080/01621459.1927.10502953",
+  "volume": "22",
+  "page": "209-212",
+  "year": 1927,
+  "journal": "Journal of the American Statistical Association",
+  "authors": [
+   [
+    "Wilson",
+    "Edwin B."
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "McNemar1947": {
+  "bib_title": "Note on the sampling error of the difference between correlated proportions or percentages",
+  "bib_year": "1947",
+  "bib_journal": "Psychometrika",
+  "cr_title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+  "similarity": 1.0,
+  "doi": "10.1007/bf02295996",
+  "volume": "12",
+  "page": "153-157",
+  "year": 1947,
+  "journal": "Psychometrika",
+  "authors": [
+   [
+    "McNemar",
+    "Quinn"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Holm1979": {
+  "bib_title": "A simple sequentially rejective multiple test procedure",
+  "bib_year": "1979",
+  "bib_journal": "Scand. J. Stat.",
+  "cr_title": "On multiple test procedures",
+  "similarity": 0.61,
+  "doi": "10.4064/-6-1-159-168",
+  "volume": "6",
+  "page": "159-168",
+  "year": 1980,
+  "journal": "Banach Center Publications",
+  "authors": [
+   [
+    "Holm",
+    "Sture"
+   ]
+  ],
+  "type": "journal-article"
+ },
+ "Mann1947": {
+  "bib_title": "On a test of whether one of two random variables is stochastically larger than the other",
+  "bib_year": "1947",
+  "bib_journal": "Ann. Math. Stat.",
+  "cr_title": "On a Test of Whether one of Two Random Variables is Stochastically Larger than the Other",
+  "similarity": 1.0,
+  "doi": "10.1214/aoms/1177730491",
+  "volume": "18",
+  "page": "50-60",
+  "year": 1947,
+  "journal": "The Annals of Mathematical Statistics",
+  "authors": [
+   [
+    "Mann",
+    "H. B."
+   ],
+   [
+    "Whitney",
+    "D. R."
+   ]
+  ],
+  "type": "journal-article"
+ }
+}
