@@ -80,4 +80,5 @@ Random seeds are fixed in the code. Runtimes on a four-core desktop processor ra
 
 ## Licence
 
-[Choose a licence, e.g. MIT, before publication.]
+The code is released under the MIT licence (see `LICENSE`). Third-party data keep their own licences:
+the MatCalc databases and the files derived from them are under the ODbL v1.0 (see *Data*).
